@@ -328,17 +328,16 @@ class AjustesScreen extends StatelessWidget {
               },
             ),
             const Text(
-              'O app prepara os próximos áudios quando é aberto. '
-              'Se o Android adiar essa preparação, o áudio será criado '
-              'quando você tocar na oração. Os arquivos antigos são '
-              'apagados automaticamente.',
+              'A oração é lida na hora pela voz do celular, sem internet. '
+              'Se não ouvir nada, instale a voz em português em '
+              'Configurações > Acessibilidade > Saída de texto em voz.',
             ),
             const SizedBox(height: 8),
             Align(
               alignment: Alignment.centerLeft,
               child: TextButton.icon(
                 icon: const Icon(Icons.delete_outline),
-                label: const Text('Limpar áudios de oração'),
+                label: const Text('Apagar áudios antigos de oração'),
                 onPressed: () async {
                   try {
                     final result =

@@ -189,9 +189,9 @@ class _VersePage extends StatelessWidget {
                         '“${v.text}”',
                         textAlign: TextAlign.center,
                         style: TextStyle(
-                          fontFamily: 'Fraunces',
-                          fontStyle: FontStyle.italic,
-                          fontSize: long ? 25 : 31,
+                          fontFamily: 'Manrope',
+                          fontWeight: FontWeight.w500,
+                          fontSize: long ? 23 : 28,
                           height: 1.4,
                           color: const Color(0xFFFFF8EA),
                         ),

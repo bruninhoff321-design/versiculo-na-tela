@@ -17,7 +17,8 @@
         android:maxLines="1"
         android:textColor="#FFFFFFFF"
         android:textSize="13sp"
-        android:textStyle="bold|italic"
+        android:fontFamily="sans-serif-medium"
+        android:textStyle="bold"
         android:shadowColor="#CC000000"
         android:shadowRadius="5"
         android:text="" />

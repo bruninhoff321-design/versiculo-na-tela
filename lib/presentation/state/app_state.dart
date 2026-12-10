@@ -7,12 +7,12 @@ import 'package:flutter/services.dart' show rootBundle;
 
 import '../../data/ativacao/activation_service.dart';
 import '../../data/local/app_local_store.dart';
-import '../../data/audio/prayer_audio_player.dart';
 import '../../data/notifications/notification_service.dart';
 import '../../data/widget_bridge/native_scheduler.dart';
 import '../../data/widget_bridge/lock_wallpaper_service.dart';
 import '../../data/widget_bridge/widget_sync_service.dart';
 import '../../domain/bible/bible_book.dart';
+import '../../domain/models/comfort_words.dart';
 import '../../domain/models/app_settings.dart';
 import '../../domain/models/history_entry.dart';
 import '../../domain/models/verse.dart';
@@ -34,6 +34,9 @@ class AppState extends ChangeNotifier {
   final MatchVerseForInputUseCase matchVerseForInput;
   final NativeWidgetScheduler scheduler;
 
+  /// Carrega as palavras de conforto. Nos testes é trocado por um mapa fixo.
+  final Future<ComfortWords> Function()? comfortLoader;
+
   /// Liberação do app para quem comprou na Cakto.
   final ActivationService activation;
 
@@ -42,6 +45,7 @@ class AppState extends ChangeNotifier {
 
   AppState({
     this.themeVersesLoader,
+    this.comfortLoader,
     ActivationService? activation,
     required this.verseRepository,
     required this.taxonomyRepository,
@@ -82,6 +86,7 @@ class AppState extends ChangeNotifier {
   int bestStreak = 0;
   bool activeToday = false;
   Map<String, List<String>> themeVerseIds = {};
+  ComfortWords comfort = const ComfortWords.empty();
 
   bool get isCatholic => tradition == 'catolico';
 
@@ -98,6 +103,7 @@ class AppState extends ChangeNotifier {
     _synonyms = await taxonomyRepository.loadSynonyms();
     bible = BibleIndex.build(_allVerses);
     themeVerseIds = await (themeVersesLoader ?? _loadThemeVerses)();
+    comfort = await (comfortLoader ?? _loadComfort)();
     highlights = localStore.readHighlights();
     chaptersRead = localStore.readChaptersRead();
     lastRead = localStore.readLastRead();
@@ -131,9 +137,6 @@ class AppState extends ChangeNotifier {
     unawaited(_restoreWidgetVerseAndSync());
     unawaited(_loadLockWallpaperPreference());
     unawaited(_syncNotifications());
-    if (settings.prayerRemindersEnabled) {
-      unawaited(_prewarmPrayerAudio());
-    }
     unawaited(_runOptional(
         'agendamento do widget', () => scheduler.apply(settings.frequency)));
   }
@@ -256,19 +259,7 @@ class AppState extends ChangeNotifier {
   Future<bool> setPrayerRemindersEnabled(bool enabled) async {
     if (enabled && !await _prepareNotifications()) return false;
     await updateSettings((s) => s.copyWith(prayerRemindersEnabled: enabled));
-    if (enabled) {
-      unawaited(_prewarmPrayerAudio());
-    }
     return true;
-  }
-
-  Future<void> _prewarmPrayerAudio() async {
-    try {
-      await PrayerAudioPlayer.instance.prewarmNextTwo(prayerThemeIds);
-    } catch (error) {
-      // A voz instalada no aparelho é opcional; nunca bloqueia o app.
-      debugPrint('Não foi possível preparar o áudio antecipado: $error');
-    }
   }
 
   Future<bool> _prepareNotifications() async {
@@ -336,9 +327,6 @@ class AppState extends ChangeNotifier {
   Future<void> setPrayerThemes(Iterable<String> ids) async {
     prayerThemeIds = ids.toSet().toList();
     await localStore.writePrayerThemeIds(prayerThemeIds);
-    if (settings.prayerRemindersEnabled) {
-      unawaited(_prewarmPrayerAudio());
-    }
     notifyListeners();
   }
 
@@ -398,6 +386,26 @@ class AppState extends ChangeNotifier {
   }
 
   // ---------------- Bíblia ----------------
+
+  Future<ComfortWords> _loadComfort() async {
+    try {
+      final raw =
+          await rootBundle.loadString('assets/palavras_conforto.json');
+      return ComfortWords.fromJson(jsonDecode(raw) as Map<String, dynamic>);
+    } catch (_) {
+      return const ComfortWords.empty();
+    }
+  }
+
+  /// Mensagens de conforto de um tema (textos próprios do app).
+  List<String> comfortMessages(String themeId) =>
+      comfort.messages[themeId] ?? const [];
+
+  /// Falas de Jesus ligadas a um tema.
+  List<Verse> jesusWords(String themeId) => [
+        for (final id in comfort.jesus[themeId] ?? const <String>[])
+          if (_byId[id] != null) _byId[id]!,
+      ];
 
   Future<Map<String, List<String>>> _loadThemeVerses() async {
     try {

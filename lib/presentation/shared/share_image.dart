@@ -58,8 +58,8 @@ Future<Uint8List> _renderVerseImage({
     style: TextStyle(
       color: textColor,
       fontSize: text.length > 220 ? 54 : 66,
-      fontStyle: FontStyle.italic,
-      fontFamily: 'Fraunces',
+      fontWeight: FontWeight.w500,
+      fontFamily: 'Manrope',
       height: 1.35,
     ),
   );

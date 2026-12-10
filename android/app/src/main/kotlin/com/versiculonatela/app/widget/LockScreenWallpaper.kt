@@ -46,7 +46,7 @@ object LockScreenWallpaper {
         val versePaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
             color = Color.WHITE
             textSize = width * if (data.verseText.length > 180) 0.047f else 0.057f
-            typeface = android.graphics.Typeface.create("serif", android.graphics.Typeface.NORMAL)
+            typeface = android.graphics.Typeface.create("sans-serif", android.graphics.Typeface.NORMAL)
         }
         val verse = StaticLayout.Builder.obtain(
             "“${data.verseText}”", 0, data.verseText.length + 2, versePaint, available

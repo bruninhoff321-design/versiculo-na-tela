@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../../data/audio/music_service.dart';
 import '../../domain/models/verse.dart';
 import '../state/app_state.dart';
 
@@ -39,6 +40,7 @@ class _BreathingScreenState extends State<BreathingScreen>
       ...app.versesForTheme('paz'),
     ];
     _controller.addListener(_onTick);
+    unawaited(MusicService.instance.play('aguas', volume: 0.5));
     _verseTimer = Timer.periodic(const Duration(seconds: _cycle * 2), (_) {
       if (!mounted || _verses.isEmpty) return;
       setState(() => _verseIndex = (_verseIndex + 1) % _verses.length);
@@ -53,6 +55,7 @@ class _BreathingScreenState extends State<BreathingScreen>
 
   @override
   void dispose() {
+    unawaited(MusicService.instance.stop());
     _verseTimer?.cancel();
     _controller.dispose();
     super.dispose();
@@ -147,8 +150,8 @@ class _BreathingScreenState extends State<BreathingScreen>
                       Text('“${verse.text}”',
                           textAlign: TextAlign.center,
                           style: const TextStyle(
-                              fontFamily: 'Fraunces',
-                              fontStyle: FontStyle.italic,
+                              fontFamily: 'Manrope',
+                              fontWeight: FontWeight.w500,
                               color: Color(0xFFF4FFFA),
                               fontSize: 20,
                               height: 1.45)),

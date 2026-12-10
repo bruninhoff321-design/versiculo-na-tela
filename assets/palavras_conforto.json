@@ -1,0 +1,296 @@
+{
+ "_descricao": "Palavras de conforto (mensagens próprias do app) e falas de Jesus (referências; o texto vem de verses.json) por tema.",
+ "mensagens": {
+  "ansiedade": [
+   "Respire. Você não precisa resolver tudo hoje. Deus já está no amanhã que tanto te preocupa.",
+   "A ansiedade grita que tudo depende de você. A fé sussurra: entregue, Deus cuida.",
+   "Coloque cada preocupação nas mãos de Deus, uma por uma. Ele não se cansa de te ouvir.",
+   "O seu coração acelerado não assusta Deus. Ele te conhece por inteiro e continua perto.",
+   "Hoje, faça só o próximo passo. A graça de Deus é suficiente para este dia.",
+   "Jesus dormiu no barco durante a tempestade. Com Ele a bordo, o seu barco não afunda."
+  ],
+  "tristeza": [
+   "Deus não se afasta de quem chora. Ele se aproxima dos corações quebrados.",
+   "Pode chorar. Cada lágrima sua é vista e guardada por Deus. Nenhuma dor passa despercebida por Ele.",
+   "A noite pode ser longa, mas a alegria vem pela manhã. Esse peso não vai durar para sempre.",
+   "Jesus também chorou. Ele entende o que você sente e caminha com você nessa tristeza.",
+   "Você não está sendo fraco por sentir. Está sendo humano, e Deus ama você assim.",
+   "Hoje, deixe Deus te abraçar através da Palavra. Um versículo de cada vez, o coração se acalma."
+  ],
+  "medo": [
+   "O medo pode até bater na porta, mas quem atende é a fé. Deus está com você.",
+   "Mais de trezentas vezes a Bíblia repete: não temas. Deus sabia que você precisaria ouvir isso.",
+   "Você não enfrenta nada sozinho. O Senhor vai à sua frente e guarda as suas costas.",
+   "Deus é o seu refúgio. Esconda-se nEle até a tempestade passar.",
+   "Coragem não é não sentir medo. É dar o passo sabendo que Deus segura a sua mão.",
+   "O mesmo Deus que abriu o mar abre caminhos onde você só vê muralhas."
+  ],
+  "cansaco": [
+   "Jesus não pede que você chegue forte. Ele chama os cansados para descansar nEle.",
+   "Descansar também é confiar. Deus continua trabalhando enquanto você dorme.",
+   "Você não precisa carregar o mundo nas costas. Esse peso nunca foi seu.",
+   "Os que esperam no Senhor renovam as forças. Hoje, espere nEle um pouco.",
+   "Pare um minuto, respire e lembre: o amor de Deus por você não depende do quanto você produz."
+  ],
+  "paz": [
+   "A paz de Deus não depende das circunstâncias. Ela guarda o coração mesmo no meio do barulho.",
+   "Silencie um instante. Deus fala na brisa suave, não só no terremoto.",
+   "Onde Jesus entra, a tempestade obedece. Convide-O para o seu dia.",
+   "Paz não é ausência de problemas. É a presença de Deus no meio deles.",
+   "Entregue o que você não controla. A paz chega quando a gente solta."
+  ],
+  "dinheiro": [
+   "Deus conhece cada conta que você tem. Ele é o seu provedor, e não vai te abandonar.",
+   "As aves não plantam nem colhem, e o Pai as alimenta. Você vale muito mais do que elas.",
+   "Faça a sua parte com diligência e deixe com Deus a parte que só Ele pode fazer.",
+   "A falta de hoje não define o seu amanhã. Deus abre portas que ninguém fecha.",
+   "Gratidão pelo pouco prepara o coração para o muito. Agradeça pelo pão de hoje."
+  ],
+  "luto": [
+   "A saudade é o amor que continua. Deus acolhe essa dor com ternura.",
+   "Jesus chorou diante do túmulo do amigo. Ele entende a sua perda.",
+   "Não há pressa para o luto. Deus caminha no seu ritmo, um dia de cada vez.",
+   "A morte não tem a última palavra. Em Cristo, há esperança de reencontro e vida eterna.",
+   "Deus enxugará toda lágrima. Hoje, deixe que Ele comece por esta."
+  ],
+  "solidao": [
+   "Você pode até se sentir só, mas nunca está sozinho. Deus prometeu: não te deixarei.",
+   "Mesmo que todos se afastem, o Senhor te acolhe. Você tem um lugar no coração dEle.",
+   "Deus conhece o seu nome e conta até os fios do seu cabelo. Você é visto e amado.",
+   "Converse com Deus como quem fala com um amigo. Ele está ouvindo agora.",
+   "Peça a Deus pessoas boas para caminhar com você. Ele faz o solitário habitar em família."
+  ],
+  "familia": [
+   "Entregue a sua família a Deus. Ele ama a sua casa mais do que você.",
+   "Nenhuma família é perfeita, mas toda família pode ser restaurada pelo amor de Deus.",
+   "Ore pelos seus todos os dias. A oração de quem ama alcança onde a gente não alcança.",
+   "Perdão e paciência constroem um lar. Peça a Deus um coração manso hoje.",
+   "Eu e a minha casa serviremos ao Senhor. Essa decisão começa com você."
+  ],
+  "forca": [
+   "Quando você está fraco, aí é que o poder de Deus se mostra forte em você.",
+   "Tudo você pode naquele que te fortalece. Não pela sua força, mas pela dEle.",
+   "Levante a cabeça. O Deus que te trouxe até aqui não vai te largar no meio do caminho.",
+   "A alegria do Senhor é a sua força. Busque essa alegria hoje.",
+   "Você já venceu outras batalhas com Deus. Esta também vai passar."
+  ],
+  "esperanca": [
+   "Deus tem planos de paz para você, não de mal. O seu futuro está nas mãos dEle.",
+   "Enquanto houver Deus, há esperança. E Deus nunca deixa de existir.",
+   "O que parece o fim pode ser o começo de algo que só Deus sabe fazer.",
+   "A esperança em Deus não decepciona. Ele cumpre o que promete.",
+   "Hoje, mesmo sem ver, escolha acreditar. A fé enxerga antes dos olhos."
+  ],
+  "gratidao": [
+   "Agradecer muda o olhar. Conte três bênçãos de hoje e entregue a Deus.",
+   "Toda boa dádiva vem do alto. Até o ar que você respira é um presente.",
+   "Grato é quem percebe Deus nos detalhes. Ele está em cada um deles.",
+   "Em tudo dai graças. Gratidão é oração que abre portas.",
+   "Obrigado, Senhor, pelo que tenho, pelo que sou e pelo que ainda vais fazer."
+  ],
+  "fe": [
+   "Fé é dar o primeiro passo mesmo sem ver a escada inteira.",
+   "Uma fé do tamanho de um grão de mostarda já move montanhas. Comece com a que você tem.",
+   "Quando a dúvida vier, diga como aquele pai: Senhor, eu creio, ajuda a minha falta de fé.",
+   "Deus não pede uma fé perfeita, pede uma fé verdadeira.",
+   "A fé vem pelo ouvir a Palavra. Leia um versículo e deixe Deus falar."
+  ],
+  "trabalho": [
+   "Faça o seu trabalho como para o Senhor. Ele vê o esforço que ninguém vê.",
+   "Entregue a Deus os seus planos, e eles serão bem-sucedidos.",
+   "O seu valor não está no cargo, está em ser filho de Deus.",
+   "Peça sabedoria para as decisões de hoje. Deus dá a quem pede.",
+   "Descanse também. Até Deus descansou no sétimo dia."
+  ],
+  "relacionamento": [
+   "O amor é paciente e bondoso. Peça a Deus esse amor para a sua relação.",
+   "Antes de responder no impulso, ore. Uma palavra branda acalma a ira.",
+   "Deus pode curar o que parece quebrado. Entregue o seu relacionamento a Ele.",
+   "Ame como Cristo amou: com perdão, verdade e cuidado.",
+   "Você merece um amor que te aproxime de Deus, não que te afaste dEle."
+  ],
+  "perdao": [
+   "Perdoar não é dizer que não doeu. É decidir não deixar a dor governar a sua vida.",
+   "Deus perdoou você por completo. Com a ajuda dEle, você também consegue perdoar.",
+   "Perdoe a si mesmo também. Deus já jogou seus pecados no fundo do mar.",
+   "O perdão liberta primeiro quem perdoa. Dê esse presente ao seu coração.",
+   "Se ainda não consegue perdoar, ore: Senhor, me ajuda a querer perdoar."
+  ],
+  "recomeco": [
+   "As misericórdias de Deus se renovam a cada manhã. Hoje é dia de recomeçar.",
+   "Em Cristo você é nova criatura. O passado não tem a palavra final.",
+   "Deus está fazendo uma coisa nova. Ela já está brotando, você não percebe?",
+   "Cair faz parte. Levantar com Deus é o que transforma a história.",
+   "Não olhe para trás com culpa. Olhe para frente com fé."
+  ],
+  "decisao": [
+   "Antes de decidir, consulte a Deus. Ele promete guiar os seus passos.",
+   "Na dúvida, espere a paz de Deus. Ela é sinal de que o caminho é seguro.",
+   "Confie no Senhor de todo o coração, e Ele endireitará as suas veredas.",
+   "Peça sabedoria. Deus dá com generosidade, sem humilhar quem pede.",
+   "A Palavra é lâmpada para os seus pés. Leia antes de dar o próximo passo."
+  ],
+  "proposito": [
+   "Você não é um acaso. Deus te formou com cuidado e com um propósito.",
+   "Deus vai completar a boa obra que começou em você.",
+   "Mesmo o que parece perdido, Deus faz cooperar para o bem de quem O ama.",
+   "Você foi criado para boas obras que Deus preparou de antemão.",
+   "Busque primeiro o Reino de Deus. O resto encontra o seu lugar."
+  ],
+  "amor_sofrimento": [
+   "O seu coração ferido é precioso para Deus. Ele cura as feridas com cuidado.",
+   "Você é amado com amor eterno. Nenhuma rejeição muda o que Deus sente por você.",
+   "Não se defina por quem não soube te amar. Deus diz que você tem valor.",
+   "Deixe Deus preencher o vazio. Só o amor dEle não falha.",
+   "Um dia você vai olhar para trás e ver como Deus te sustentou nesta fase."
+  ],
+  "fase_dificil": [
+   "No mundo teremos aflições, mas Jesus venceu o mundo. Você não luta sozinho.",
+   "Essa fase difícil é uma estação, não o seu destino.",
+   "Quando passar pelas águas, Deus estará com você. Elas não vão te afogar.",
+   "Deus usa até o deserto para formar algo bonito em você.",
+   "Aguente firme mais um dia. A resposta pode estar mais perto do que parece."
+  ],
+  "aproximar_de_deus": [
+   "Chegue-se a Deus, e Ele se chegará a você. É simples assim.",
+   "Deus não está distante. Ele está a uma oração de você.",
+   "Comece com cinco minutos por dia: uma leitura, uma oração, um momento de silêncio.",
+   "Jesus está à porta e bate. Abra o seu coração hoje.",
+   "Você não precisa de palavras bonitas. Deus entende até o silêncio."
+  ]
+ },
+ "jesus": {
+  "ansiedade": [
+   "mat.6.34",
+   "joa.14.1",
+   "mat.6.27",
+   "luc.12.32"
+  ],
+  "tristeza": [
+   "mat.5.4",
+   "joa.16.22",
+   "joa.16.20",
+   "mat.11.28"
+  ],
+  "medo": [
+   "mar.5.36",
+   "mat.14.27",
+   "joa.14.27",
+   "luc.12.32"
+  ],
+  "cansaco": [
+   "mat.11.28",
+   "mat.11.29",
+   "mat.11.30",
+   "mar.6.31"
+  ],
+  "paz": [
+   "joa.14.27",
+   "joa.16.33",
+   "mar.4.39",
+   "joa.20.21"
+  ],
+  "dinheiro": [
+   "mat.6.26",
+   "mat.6.33",
+   "mat.6.31",
+   "luc.12.24"
+  ],
+  "luto": [
+   "joa.11.25",
+   "joa.11.26",
+   "joa.14.2",
+   "mat.5.4"
+  ],
+  "solidao": [
+   "mat.28.20",
+   "joa.14.18",
+   "joa.15.15",
+   "joa.6.37"
+  ],
+  "familia": [
+   "joa.13.34",
+   "mar.10.9",
+   "mat.19.14",
+   "luc.6.31"
+  ],
+  "forca": [
+   "mar.9.23",
+   "mat.19.26",
+   "joa.15.5",
+   "joa.16.33"
+  ],
+  "esperanca": [
+   "joa.14.2",
+   "joa.11.25",
+   "mat.19.26",
+   "joa.16.22"
+  ],
+  "gratidao": [
+   "joa.10.10",
+   "mat.6.11",
+   "joa.6.35",
+   "mat.5.16"
+  ],
+  "fe": [
+   "mar.9.23",
+   "mat.17.20",
+   "mar.11.24",
+   "joa.20.29"
+  ],
+  "trabalho": [
+   "mat.5.16",
+   "joa.15.5",
+   "mat.6.33",
+   "mat.7.7"
+  ],
+  "relacionamento": [
+   "joa.13.34",
+   "joa.15.12",
+   "luc.6.31",
+   "mat.5.9"
+  ],
+  "perdao": [
+   "mat.6.14",
+   "mar.11.25",
+   "luc.6.37",
+   "luc.23.34"
+  ],
+  "recomeco": [
+   "joa.8.11",
+   "joa.3.3",
+   "joa.7.37",
+   "luc.5.32"
+  ],
+  "decisao": [
+   "joa.14.6",
+   "mat.7.7",
+   "joa.8.12",
+   "mat.6.33"
+  ],
+  "proposito": [
+   "joa.15.16",
+   "mat.5.14",
+   "joa.10.10",
+   "mat.28.19"
+  ],
+  "amor_sofrimento": [
+   "joa.15.9",
+   "joa.15.13",
+   "joa.3.16",
+   "mat.11.28"
+  ],
+  "fase_dificil": [
+   "joa.16.33",
+   "mat.11.28",
+   "joa.14.1",
+   "mat.28.20"
+  ],
+  "aproximar_de_deus": [
+   "apo.3.20",
+   "mat.7.7",
+   "joa.6.37",
+   "joa.14.23"
+  ]
+ }
+}

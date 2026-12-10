@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../../domain/models/situation.dart';
+import '../musicas/music_list.dart';
 import '../sos/breathing_screen.dart';
 import '../state/app_state.dart';
 import 'prayer_screen.dart';
@@ -75,7 +76,13 @@ class OrarScreen extends StatelessWidget {
           onTap: () => Navigator.of(context).push(
               MaterialPageRoute(builder: (_) => const BreathingScreen())),
         ),
-        const SizedBox(height: 12),
+        const SizedBox(height: 16),
+        const Text('Músicas para orar e descansar',
+            style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800)),
+        const Text('Instrumentais próprias do app, livres de direitos autorais.'),
+        const SizedBox(height: 4),
+        const MusicList(),
+        const SizedBox(height: 16),
         const Text('Orar por uma necessidade',
             style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800)),
         const SizedBox(height: 8),

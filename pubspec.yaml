@@ -53,13 +53,10 @@ flutter:
     - family: Manrope
       fonts:
         - asset: assets/fonts/Manrope.ttf
-    - family: Fraunces
-      fonts:
-        - asset: assets/fonts/Fraunces-Italic.ttf
-          style: italic
   assets:
     - assets/brand_icon.png
     - assets/verses.json
     - assets/taxonomia_temas.json
     - assets/temas_versiculos.json
-    - assets/prayer_demo.mp3
+    - assets/musicas/
+    - assets/palavras_conforto.json

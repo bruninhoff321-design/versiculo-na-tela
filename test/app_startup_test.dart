@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:versiculo_na_tela/domain/models/comfort_words.dart';
 import 'package:provider/provider.dart';
 import 'package:versiculo_na_tela/data/local/app_local_store.dart';
 import 'package:versiculo_na_tela/data/notifications/notification_service.dart';
@@ -177,6 +178,7 @@ AppState _app(_Store store, _Widget widget, _Notifications notifications,
       notifications: notifications,
       scheduler: scheduler,
       themeVersesLoader: () async => const {},
+      comfortLoader: () async => const ComfortWords.empty(),
     );
 
 void main() {

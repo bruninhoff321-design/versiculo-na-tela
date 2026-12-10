@@ -16,7 +16,8 @@
         android:text="@string/compact_widget_preview_reference"
         android:textColor="#FFFFFFFF"
         android:textSize="13sp"
-        android:textStyle="bold|italic"
+        android:fontFamily="sans-serif-medium"
+        android:textStyle="bold"
         android:shadowColor="#CC000000"
         android:shadowRadius="5" />
 

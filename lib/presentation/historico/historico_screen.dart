@@ -36,7 +36,6 @@ class HistoricoScreen extends StatelessWidget {
         return ListTile(
           title: Text('“$preview”',
               style: TextStyle(
-                fontStyle: FontStyle.italic,
                 fontSize: 16 * app.settings.readingTextSize.scale,
               )),
           subtitle: Text(
