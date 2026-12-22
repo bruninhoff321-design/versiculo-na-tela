@@ -30,4 +30,23 @@ void main() {
     expect({for (final p in book.all) p.sentences.join(' ')}.length,
         book.all.length);
   });
+
+  test('toda oração tem áudio e tempos nas duas vozes', () {
+    for (final voice in ['homem', 'mulher']) {
+      for (final p in book.all) {
+        expect(File('assets/oracoes/$voice/${p.id}.m4a').existsSync(), isTrue,
+            reason: '$voice/${p.id}');
+        expect(p.timesFor(voice).length, p.sentences.length);
+      }
+      final comfort = (jsonDecode(File('assets/palavras_conforto.json')
+          .readAsStringSync()) as Map)['mensagens'] as Map;
+      comfort.forEach((theme, list) {
+        for (var i = 0; i < (list as List).length; i++) {
+          expect(File('assets/conforto/$voice/${theme}_$i.m4a').existsSync(),
+              isTrue,
+              reason: '$voice/${theme}_$i');
+        }
+      });
+    }
+  });
 }

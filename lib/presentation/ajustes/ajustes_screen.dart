@@ -376,7 +376,8 @@ class AjustesScreen extends StatelessWidget {
               'Licença Creative Commons Atribuição 3.0 Brasil '
               '(CC BY 3.0 BR). Neste app o texto teve só ajustes de '
               'formatação: sem colchetes e com os títulos dos Salmos '
-              'separados.',
+              'separados. Narração feita com inteligência artificial '
+              '(Qwen3-TTS, licença Apache 2.0).',
               style: TextStyle(fontSize: 13, height: 1.5),
             ),
           ],
