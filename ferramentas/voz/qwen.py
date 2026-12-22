@@ -12,9 +12,13 @@ def norm(t):
     return re.sub(r"[^a-z0-9 ]", "", t).split()
 
 class Voz:
-    def __init__(self, nome, modelo="1.7B", conferir=True):
+    def __init__(self, nome, modelo="1.7B", conferir=True, leve=False):
         self.m = Qwen3TTSModel.from_pretrained(f"Qwen/Qwen3-TTS-12Hz-{modelo}-Base", device_map="cpu", dtype=torch.float32)
         self.p = self.m.create_voice_clone_prompt(ref_audio=f"{AQUI}/ref/{nome}.wav", ref_text=REF)
+        if leve:
+            for n in leve.split(","):
+                alvo = self.m.model.talker if n == "talker" else self.m.model
+                torch.ao.quantization.quantize_dynamic(alvo, {torch.nn.Linear}, dtype=torch.qint8, inplace=True)
         self.w = None
         if conferir:
             from faster_whisper import WhisperModel
