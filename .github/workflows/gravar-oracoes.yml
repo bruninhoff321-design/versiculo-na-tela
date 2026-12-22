@@ -2,6 +2,9 @@ name: Gravar orações
 on:
   push:
     branches: [ vozes/oracoes ]
+concurrency:
+  group: oracoes
+  cancel-in-progress: true
 permissions:
   contents: write
 jobs:
@@ -20,8 +23,10 @@ jobs:
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox libsndfile1
           pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
-          pip install -q qwen-tts soundfile faster-whisper
-      - run: python ferramentas/voz/oracoes.py ${{ matrix.voz }} ${{ matrix.parte }} 8
+          pip install -q qwen-tts soundfile faster-whisper num2words
+          sudo fallocate -l 12G /mnt/sw && sudo chmod 600 /mnt/sw && sudo mkswap /mnt/sw && sudo swapon /mnt/sw
+      - env: { MALLOC_ARENA_MAX: 2 }
+        run: python ferramentas/voz/oracoes.py ${{ matrix.voz }} ${{ matrix.parte }} 8
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "oracoes-${{ matrix.voz }}-${{ matrix.parte }}", path: saida }

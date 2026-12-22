@@ -1,9 +1,14 @@
 """Grava orações (com música) e palavras de conforto. Uso: oracoes.py <voz> <parte> <total>"""
-import json, os, re, subprocess, sys, time, numpy as np
+import gc, json, os, re, subprocess, sys, time, numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from qwen import Voz
 nome, parte, total = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
-sent = lambda t: [s.strip() for s in re.split(r"(?<=[.!?])\s+", t) if s.strip()]
+def sent(t):
+    out = []
+    for f in re.split(r"(?<=[.!?])\s+", t.strip()):
+        if out and (len(f) < 16 or len(out[-1]) < 16): out[-1] += " " + f
+        else: out.append(f)
+    return out
 fila = []
 cont = {}
 for o in json.load(open("assets/oracoes.json")):
@@ -17,10 +22,13 @@ carga = [0] * total; minha = []
 for f in sorted(fila, key=lambda f: -sum(map(len, f[2]))):
     k = carga.index(min(carga)); carga[k] += sum(map(len, f[2])) + 20
     if k == parte: minha.append(f)
-v = Voz(nome); t0 = time.time(); seg = 0
+v = Voz(nome, leve="bf16"); t0 = time.time(); seg = 0
 for tipo, id, frases, mus in minha:
     os.makedirs(f"saida/{tipo}/{nome}", exist_ok=True); os.makedirs(f"saida/tempos/{nome}", exist_ok=True)
-    aud, notas = v.falar(frases)
+    aud, notas = [], []
+    for k in range(0, len(frases), 4):
+        a, n = v.falar(frases[k:k + 4], minimo=.93); aud += a; notas += n
+    gc.collect()
     ini, gap, fim = (1.8, .75, 4) if mus else (.2, .45, .4)
     sil = lambda s: np.zeros(int(v.sr * s), np.float32)
     out, pos, tempos = [sil(ini)], ini, []
