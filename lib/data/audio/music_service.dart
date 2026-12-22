@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:just_audio/just_audio.dart';
 import 'package:just_audio_background/just_audio_background.dart';
 
+import 'narration_service.dart';
 import 'prayer_audio_player.dart';
 
 /// Uma música instrumental do app. Todas foram compostas e geradas para o
@@ -57,7 +58,9 @@ class MusicService {
 
   Future<void> play(String id, {double volume = 1.0}) async {
     final track = trackById(id);
+    await NarrationService.instance.stop();
     try {
+      await _player.setSpeed(1);
       if (_loaded != track.id) {
         await _player.setAudioSource(AudioSource.asset(
           track.asset,
@@ -80,6 +83,12 @@ class MusicService {
     }
   }
 
+  /// A narração vai usar o player: a música carregada deixa de valer.
+  void release() {
+    _loaded = null;
+    current.value = null;
+  }
+
   Future<void> setVolume(double volume) async {
     try {
       await _player.setVolume(volume);
@@ -87,6 +96,7 @@ class MusicService {
   }
 
   Future<void> stop() async {
+    if (current.value == null) return;
     try {
       await _player.pause();
     } catch (_) {}

@@ -33,11 +33,11 @@ class MaisScreen extends StatelessWidget {
             child: Row(
               mainAxisAlignment: MainAxisAlignment.spaceAround,
               children: [
-                _Stat(value: '🔥 ${app.streak}', label: 'dias seguidos'),
-                _Stat(value: '🏆 ${app.bestStreak}', label: 'recorde'),
+                _Stat(value: '${app.streak}', label: 'dias seguidos'),
+                _Stat(value: '${app.bestStreak}', label: 'recorde'),
                 _Stat(
-                    value: '📖 ${app.chaptersRead.length}', label: 'capítulos'),
-                _Stat(value: '❤️ ${app.favoriteIds.length}', label: 'favoritos'),
+                    value: '${app.chaptersRead.length}', label: 'capítulos'),
+                _Stat(value: '${app.favoriteIds.length}', label: 'favoritos'),
               ],
             ),
           ),
@@ -104,9 +104,9 @@ class _Stat extends StatelessWidget {
     return Column(
       children: [
         Text(value,
-            style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800)),
+            style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w700)),
         const SizedBox(height: 4),
-        Text(label, style: const TextStyle(fontSize: 12)),
+        Text(label, style: Theme.of(context).textTheme.bodySmall),
       ],
     );
   }

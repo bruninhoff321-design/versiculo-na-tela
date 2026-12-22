@@ -13,6 +13,7 @@ import '../../data/widget_bridge/lock_wallpaper_service.dart';
 import '../../data/widget_bridge/widget_sync_service.dart';
 import '../../domain/bible/bible_book.dart';
 import '../../domain/models/comfort_words.dart';
+import '../../domain/prayer/prayer_book.dart';
 import '../../domain/models/app_settings.dart';
 import '../../domain/models/history_entry.dart';
 import '../../domain/models/verse.dart';
@@ -37,6 +38,9 @@ class AppState extends ChangeNotifier {
   /// Carrega as palavras de conforto. Nos testes é trocado por um mapa fixo.
   final Future<ComfortWords> Function()? comfortLoader;
 
+  /// Carrega as orações. Nos testes é trocado por uma lista fixa.
+  final Future<PrayerBook> Function()? prayerLoader;
+
   /// Liberação do app para quem comprou na Cakto.
   final ActivationService activation;
 
@@ -46,6 +50,7 @@ class AppState extends ChangeNotifier {
   AppState({
     this.themeVersesLoader,
     this.comfortLoader,
+    this.prayerLoader,
     ActivationService? activation,
     required this.verseRepository,
     required this.taxonomyRepository,
@@ -87,6 +92,7 @@ class AppState extends ChangeNotifier {
   bool activeToday = false;
   Map<String, List<String>> themeVerseIds = {};
   ComfortWords comfort = const ComfortWords.empty();
+  PrayerBook prayers = const PrayerBook.empty();
 
   bool get isCatholic => tradition == 'catolico';
 
@@ -104,6 +110,7 @@ class AppState extends ChangeNotifier {
     bible = BibleIndex.build(_allVerses);
     themeVerseIds = await (themeVersesLoader ?? _loadThemeVerses)();
     comfort = await (comfortLoader ?? _loadComfort)();
+    prayers = await (prayerLoader ?? _loadPrayers)();
     highlights = localStore.readHighlights();
     chaptersRead = localStore.readChaptersRead();
     lastRead = localStore.readLastRead();
@@ -396,6 +403,28 @@ class AppState extends ChangeNotifier {
       return const ComfortWords.empty();
     }
   }
+
+  Future<PrayerBook> _loadPrayers() async {
+    try {
+      final raw = await rootBundle.loadString('assets/oracoes.json');
+      return PrayerBook.fromJson(jsonDecode(raw) as List<dynamic>);
+    } catch (error) {
+      debugPrint('Não foi possível carregar as orações: $error');
+      return const PrayerBook.empty();
+    }
+  }
+
+  /// Oração de hoje. Muda todo dia e não repete até a lista acabar.
+  Prayer? prayerOfDay({required bool morning}) {
+    final list = prayers.daily(morning: morning);
+    if (list.isEmpty) return null;
+    return list[PrayerBook.indexForDay(DateTime.now(), list.length)];
+  }
+
+  /// Posição do versículo dentro do capítulo (para recortar o áudio).
+  int verseIndex(Verse verse) => bible
+      .chapter(verse.bookAbbr, verse.chapter)
+      .indexWhere((v) => v.id == verse.id);
 
   /// Mensagens de conforto de um tema (textos próprios do app).
   List<String> comfortMessages(String themeId) =>

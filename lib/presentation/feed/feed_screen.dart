@@ -3,10 +3,11 @@ import 'dart:async' show unawaited;
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
-import '../../data/audio/speech_service.dart';
+import '../../data/audio/narration_service.dart';
 import '../../domain/models/verse.dart';
 import '../oracao/prayer_screen.dart';
 import '../shared/share_image.dart';
+import '../shared/ui.dart';
 import '../shared/verse_actions.dart';
 import '../state/app_state.dart';
 import 'quiz_data.dart';
@@ -97,13 +98,13 @@ class _FeedScreenState extends State<FeedScreen> {
         unawaited(context.read<AppState>().registerActivity());
       }
       if (_autoNarrate) {
-        unawaited(SpeechService.instance.toggle(
-            item.verse.id, '${item.verse.text}. ${item.verse.reference}.'));
+        unawaited(NarrationService.instance.toggleVerse(item.verse,
+            context.read<AppState>().verseIndex(item.verse)));
       } else {
-        unawaited(SpeechService.instance.stop());
+        unawaited(NarrationService.instance.stop());
       }
     } else {
-      unawaited(SpeechService.instance.stop());
+      unawaited(NarrationService.instance.stop());
     }
   }
 
@@ -139,7 +140,7 @@ class _FeedScreenState extends State<FeedScreen> {
                   : 'Ligar narração automática',
               onPressed: () {
                 setState(() => _autoNarrate = !_autoNarrate);
-                if (!_autoNarrate) unawaited(SpeechService.instance.stop());
+                if (!_autoNarrate) unawaited(NarrationService.instance.stop());
               },
               icon: Icon(_autoNarrate
                   ? Icons.record_voice_over_rounded
@@ -220,15 +221,23 @@ class _VersePage extends StatelessWidget {
                       color: favorite ? const Color(0xFFF4A3C4) : null,
                       onTap: () => app.toggleFavorite(v.id),
                     ),
-                    ValueListenableBuilder<String?>(
-                      valueListenable: SpeechService.instance.speaking,
-                      builder: (_, speaking, __) => _SideButton(
-                        icon: speaking == v.id
-                            ? Icons.stop_rounded
-                            : Icons.volume_up_rounded,
-                        label: 'Ouvir',
-                        onTap: () => SpeechService.instance
-                            .toggle(v.id, '${v.text}. ${v.reference}.'),
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 18),
+                      child: Column(
+                        children: [
+                          ListenButton(
+                            id: v.id,
+                            size: 32,
+                            color: Colors.white,
+                            onPressed: () => NarrationService.instance
+                                .toggleVerse(v, app.verseIndex(v)),
+                          ),
+                          const Text('Ouvir',
+                              style: TextStyle(
+                                  color: Colors.white,
+                                  fontSize: 12,
+                                  fontWeight: FontWeight.w700)),
+                        ],
                       ),
                     ),
                     _SideButton(
@@ -313,7 +322,6 @@ class _PausePage extends StatelessWidget {
       onAction: () => Navigator.of(context).push(MaterialPageRoute(
         builder: (_) => PrayerScreen(
           morning: morning,
-          themeIds: context.read<AppState>().prayerThemeIds,
         ),
       )),
     );
@@ -470,7 +478,7 @@ class _QuizPageState extends State<_QuizPage> {
                 if (_picked != null) ...[
                   const SizedBox(height: 12),
                   Text(
-                    _picked == q.answer ? 'Isso mesmo! 🙌' : 'Quase!',
+                    _picked == q.answer ? 'Isso mesmo!' : 'Quase!',
                     textAlign: TextAlign.center,
                     style: const TextStyle(
                         color: Colors.white,

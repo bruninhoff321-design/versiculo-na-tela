@@ -3,7 +3,7 @@ import 'dart:async' show unawaited;
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
-import '../../data/audio/speech_service.dart';
+import '../../data/audio/narration_service.dart';
 import '../biblia/biblia_screen.dart';
 import '../feed/feed_screen.dart';
 import '../home/home_screen.dart';
@@ -41,10 +41,7 @@ class _AppShellState extends State<AppShell> {
     if (payload != 'prayer:morning' && payload != 'prayer:evening') return;
     _openedPrayer.value = null;
     Navigator.of(context).push(MaterialPageRoute<void>(
-      builder: (_) => PrayerScreen(
-        morning: payload == 'prayer:morning',
-        themeIds: context.read<AppState>().prayerThemeIds,
-      ),
+      builder: (_) => PrayerScreen(morning: payload == 'prayer:morning'),
     ));
   }
 
@@ -65,14 +62,18 @@ class _AppShellState extends State<AppShell> {
 
   @override
   Widget build(BuildContext context) {
-    final feed = _index == 2;
+    final ownHeader = _index == 0 || _index == 2;
     return Scaffold(
-      appBar: feed ? null : AppBar(title: Text(_titles[_index])),
+      appBar: ownHeader ? null : AppBar(title: Text(_titles[_index])),
       body: IndexedStack(index: _index, children: _screens),
-      bottomNavigationBar: NavigationBar(
+      bottomNavigationBar: DecoratedBox(
+        decoration: BoxDecoration(
+            border: Border(
+                top: BorderSide(color: Theme.of(context).dividerColor))),
+        child: NavigationBar(
         selectedIndex: _index,
         onDestinationSelected: (i) {
-          if (i != _index) unawaited(SpeechService.instance.stop());
+          if (i != _index) unawaited(NarrationService.instance.stop());
           setState(() => _index = i);
         },
         destinations: const [
@@ -97,7 +98,7 @@ class _AppShellState extends State<AppShell> {
               selectedIcon: Icon(Icons.person_rounded),
               label: 'Mais'),
         ],
-      ),
+      )),
     );
   }
 }

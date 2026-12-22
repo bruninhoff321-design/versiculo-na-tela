@@ -1,114 +1,189 @@
 import 'package:flutter/material.dart';
 
-/// Azul quase preto e dourado quente para uma leitura calma e acessível.
+/// Paleta: azul-noite, marfim e um dourado discreto. O dourado marca só o
+/// que é ação ou referência bíblica.
 class AppColors {
-  static const claroBg = Color(0xFFEDE9E1);
-  static const claroSurface = Color(0xFFFFFFFF);
-  static const claroSurface2 = Color(0xFFF5F2EB);
-  static const claroInk = Color(0xFF20242B);
-  static const claroMuted = Color(0xFF6B6A62);
-
-  static const escuroBg = Color(0xFF0D141E);
-  static const escuroSurface = Color(0xFF17212E);
-  static const escuroSurface2 = Color(0xFF202D3B);
-  static const escuroInk = Color(0xFFFFF8EA);
-  static const escuroMuted = Color(0xFFB8C0C8);
-
-  static const accentClaro = Color(0xFFA8763A);
-  static const accentEscuro = Color(0xFFF3C55E);
+  static const night = Color(0xFF0B1118);
+  static const surface = Color(0xFF131C27);
+  static const surfaceHigh = Color(0xFF1C2735);
+  static const line = Color(0xFF263241);
+  static const ink = Color(0xFFF3F0E9);
+  static const muted = Color(0xFF9DA9B8);
+  static const gold = Color(0xFFE2BB6B);
+  static const onGold = Color(0xFF1B160A);
 }
 
 class AppTheme {
-  static ThemeData light() {
-    final base = ThemeData.light(useMaterial3: true);
-    return base.copyWith(
-      scaffoldBackgroundColor: AppColors.claroBg,
-      colorScheme: base.colorScheme.copyWith(
-        primary: AppColors.accentClaro,
-        surface: AppColors.claroSurface,
-      ),
-      textTheme: base.textTheme.apply(fontFamily: 'Manrope').copyWith(
-            bodyMedium: const TextStyle(
-                fontFamily: 'Manrope', fontSize: 16, height: 1.4),
-            bodyLarge: const TextStyle(
-                fontFamily: 'Manrope', fontSize: 18, height: 1.4),
-            labelLarge: const TextStyle(
-                fontFamily: 'Manrope',
-                fontSize: 16,
-                fontWeight: FontWeight.w700),
-            displayLarge: const TextStyle(
-              fontFamily: 'Manrope',
-              fontSize: 26,
-              fontWeight: FontWeight.w500,
-              letterSpacing: -0.2,
-              color: AppColors.claroInk,
-              height: 1.4,
-            ),
-          ),
-      appBarTheme: const AppBarTheme(
-        backgroundColor: AppColors.claroBg,
-        foregroundColor: AppColors.claroInk,
-        elevation: 0,
-      ),
-    );
-  }
-
   static ThemeData dark() {
-    final base = ThemeData.dark(useMaterial3: true);
+    const scheme = ColorScheme.dark(
+      primary: AppColors.gold,
+      onPrimary: AppColors.onGold,
+      secondary: AppColors.gold,
+      onSecondary: AppColors.onGold,
+      secondaryContainer: Color(0xFF3A3220),
+      onSecondaryContainer: AppColors.gold,
+      surface: AppColors.surface,
+      onSurface: AppColors.ink,
+      onSurfaceVariant: AppColors.muted,
+      surfaceContainerLow: AppColors.surface,
+      surfaceContainerHigh: AppColors.surfaceHigh,
+      surfaceContainerHighest: AppColors.surfaceHigh,
+      outline: Color(0xFF465468),
+      outlineVariant: AppColors.line,
+      error: Color(0xFFF2A79B),
+    );
+    final base = ThemeData(
+      useMaterial3: true,
+      colorScheme: scheme,
+      fontFamily: 'Manrope',
+      scaffoldBackgroundColor: AppColors.night,
+    );
+    RoundedRectangleBorder rounded(double r) =>
+        RoundedRectangleBorder(borderRadius: BorderRadius.circular(r));
+    const label = TextStyle(
+        fontFamily: 'Manrope', fontSize: 16, fontWeight: FontWeight.w700);
+
     return base.copyWith(
-      scaffoldBackgroundColor: AppColors.escuroBg,
-      colorScheme: base.colorScheme.copyWith(
-        primary: AppColors.accentEscuro,
-        onPrimary: const Color(0xFF1C1A15),
-        surface: AppColors.escuroSurface,
-        surfaceContainerHighest: AppColors.escuroSurface2,
-        onSurface: AppColors.escuroInk,
+      dividerColor: AppColors.line,
+      hintColor: AppColors.muted,
+      dividerTheme:
+          const DividerThemeData(color: AppColors.line, thickness: 1, space: 1),
+      textTheme: base.textTheme.copyWith(
+        displayLarge: const TextStyle(
+            fontFamily: 'Manrope',
+            fontSize: 24,
+            height: 1.5,
+            fontWeight: FontWeight.w500,
+            letterSpacing: -.2,
+            color: AppColors.ink),
+        headlineSmall: const TextStyle(
+            fontFamily: 'Manrope',
+            fontSize: 26,
+            height: 1.25,
+            fontWeight: FontWeight.w700,
+            letterSpacing: -.5,
+            color: AppColors.ink),
+        bodyLarge: const TextStyle(
+            fontFamily: 'Manrope',
+            fontSize: 17,
+            height: 1.5,
+            color: AppColors.ink),
+        bodyMedium: const TextStyle(
+            fontFamily: 'Manrope',
+            fontSize: 15,
+            height: 1.5,
+            color: AppColors.ink),
+        bodySmall: const TextStyle(
+            fontFamily: 'Manrope',
+            fontSize: 13,
+            height: 1.45,
+            color: AppColors.muted),
+        labelLarge: label,
       ),
-      textTheme: base.textTheme.apply(fontFamily: 'Manrope').copyWith(
-            bodyMedium: const TextStyle(
-                fontFamily: 'Manrope',
-                fontSize: 16,
-                height: 1.5,
-                color: AppColors.escuroInk),
-            bodyLarge: const TextStyle(
-                fontFamily: 'Manrope',
-                fontSize: 18,
-                height: 1.5,
-                color: AppColors.escuroInk),
-            labelLarge: const TextStyle(
-                fontFamily: 'Manrope',
-                fontSize: 16,
-                fontWeight: FontWeight.w700),
-            displayLarge: const TextStyle(
-              fontFamily: 'Manrope',
-              fontSize: 26,
-              fontWeight: FontWeight.w500,
-              letterSpacing: -0.2,
-              color: AppColors.escuroInk,
-              height: 1.4,
-            ),
-          ),
       appBarTheme: const AppBarTheme(
-        backgroundColor: AppColors.escuroBg,
-        foregroundColor: AppColors.escuroInk,
+        backgroundColor: AppColors.night,
+        surfaceTintColor: Colors.transparent,
+        foregroundColor: AppColors.ink,
         elevation: 0,
+        centerTitle: false,
+        titleTextStyle: TextStyle(
+            fontFamily: 'Manrope',
+            fontSize: 20,
+            fontWeight: FontWeight.w700,
+            letterSpacing: -.3,
+            color: AppColors.ink),
+      ),
+      cardTheme: CardTheme(
+        color: AppColors.surface,
+        elevation: 0,
+        margin: EdgeInsets.zero,
+        clipBehavior: Clip.antiAlias,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(18),
+          side: const BorderSide(color: AppColors.line),
+        ),
+      ),
+      listTileTheme: const ListTileThemeData(
+        iconColor: AppColors.muted,
+        titleTextStyle: TextStyle(
+            fontFamily: 'Manrope',
+            fontSize: 16,
+            fontWeight: FontWeight.w600,
+            color: AppColors.ink),
+        subtitleTextStyle: TextStyle(
+            fontFamily: 'Manrope',
+            fontSize: 13.5,
+            height: 1.4,
+            color: AppColors.muted),
+      ),
+      chipTheme: ChipThemeData(
+        backgroundColor: AppColors.surface,
+        selectedColor: const Color(0xFF3A3220),
+        side: const BorderSide(color: AppColors.line),
+        shape: rounded(12),
+        labelStyle: const TextStyle(
+            fontFamily: 'Manrope',
+            fontSize: 14,
+            fontWeight: FontWeight.w600,
+            color: AppColors.ink),
+      ),
+      bottomSheetTheme: const BottomSheetThemeData(
+        backgroundColor: AppColors.surface,
+        surfaceTintColor: Colors.transparent,
+        dragHandleColor: Color(0xFF465468),
+      ),
+      snackBarTheme: SnackBarThemeData(
+        behavior: SnackBarBehavior.floating,
+        backgroundColor: AppColors.surfaceHigh,
+        contentTextStyle: const TextStyle(
+            fontFamily: 'Manrope', fontSize: 14.5, color: AppColors.ink),
+        shape: rounded(14),
+      ),
+      tabBarTheme: const TabBarTheme(
+        labelColor: AppColors.ink,
+        unselectedLabelColor: AppColors.muted,
+        indicatorColor: AppColors.gold,
+        dividerColor: AppColors.line,
+        labelStyle: TextStyle(
+            fontFamily: 'Manrope', fontSize: 15, fontWeight: FontWeight.w700),
+        unselectedLabelStyle: TextStyle(
+            fontFamily: 'Manrope', fontSize: 15, fontWeight: FontWeight.w600),
       ),
       navigationBarTheme: NavigationBarThemeData(
-        backgroundColor: AppColors.escuroBg,
-        indicatorColor: AppColors.accentEscuro.withOpacity(.17),
-        labelTextStyle: WidgetStateProperty.all(
-          const TextStyle(
-              fontFamily: 'Manrope', fontSize: 12, fontWeight: FontWeight.w700),
-        ),
+        height: 68,
+        elevation: 0,
+        backgroundColor: AppColors.night,
+        surfaceTintColor: Colors.transparent,
+        indicatorColor: Colors.transparent,
+        iconTheme: WidgetStateProperty.resolveWith((states) => IconThemeData(
+            size: 25,
+            color: states.contains(WidgetState.selected)
+                ? AppColors.gold
+                : AppColors.muted)),
+        labelTextStyle: WidgetStateProperty.resolveWith((states) => TextStyle(
+            fontFamily: 'Manrope',
+            fontSize: 12,
+            fontWeight: FontWeight.w700,
+            color: states.contains(WidgetState.selected)
+                ? AppColors.gold
+                : AppColors.muted)),
       ),
       filledButtonTheme: FilledButtonThemeData(
         style: FilledButton.styleFrom(
-          backgroundColor: AppColors.accentEscuro,
-          foregroundColor: const Color(0xFF1C1A15),
-          shape:
-              RoundedRectangleBorder(borderRadius: BorderRadius.circular(18)),
-          textStyle: const TextStyle(
-              fontFamily: 'Manrope', fontSize: 17, fontWeight: FontWeight.w800),
+          backgroundColor: AppColors.gold,
+          foregroundColor: AppColors.onGold,
+          minimumSize: const Size(0, 50),
+          shape: rounded(14),
+          textStyle: label,
+        ),
+      ),
+      outlinedButtonTheme: OutlinedButtonThemeData(
+        style: OutlinedButton.styleFrom(
+          foregroundColor: AppColors.ink,
+          side: const BorderSide(color: Color(0xFF38465A)),
+          minimumSize: const Size(0, 48),
+          shape: rounded(14),
+          textStyle: label.copyWith(fontSize: 15),
         ),
       ),
     );

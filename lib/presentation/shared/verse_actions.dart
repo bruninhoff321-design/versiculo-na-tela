@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
-import '../../data/audio/speech_service.dart';
+import '../../data/audio/narration_service.dart';
 import '../../domain/models/verse.dart';
 import '../state/app_state.dart';
 import 'share_image.dart';
@@ -102,16 +102,28 @@ Future<void> showVerseActions(BuildContext context, Verse verse) {
                       reference: verse.reference,
                     ),
                   ),
-                  ValueListenableBuilder<String?>(
-                    valueListenable: SpeechService.instance.speaking,
-                    builder: (_, speaking, __) => _ActionChip(
-                      icon: speaking == verse.id
-                          ? Icons.stop_rounded
-                          : Icons.volume_up_rounded,
-                      label: speaking == verse.id ? 'Parar' : 'Ouvir',
-                      onTap: () => SpeechService.instance.toggle(
-                          verse.id, '${verse.text}. ${verse.reference}.'),
-                    ),
+                  ListenableBuilder(
+                    listenable: Listenable.merge([
+                      NarrationService.instance.speaking,
+                      NarrationService.instance.loading,
+                    ]),
+                    builder: (_, __) {
+                      final narration = NarrationService.instance;
+                      final playing = narration.speaking.value == verse.id;
+                      final loading = narration.loading.value == verse.id;
+                      return _ActionChip(
+                        icon: playing
+                            ? Icons.stop_rounded
+                            : Icons.volume_up_outlined,
+                        label: loading
+                            ? 'Baixando…'
+                            : playing
+                                ? 'Parar'
+                                : 'Ouvir',
+                        onTap: () => narration.toggleVerse(
+                            verse, app.verseIndex(verse)),
+                      );
+                    },
                   ),
                   _ActionChip(
                     icon: Icons.widgets_outlined,

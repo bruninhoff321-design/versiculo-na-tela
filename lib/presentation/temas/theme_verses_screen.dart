@@ -3,11 +3,12 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
-import '../../data/audio/speech_service.dart';
+import '../../data/audio/narration_service.dart';
 import '../../domain/models/situation.dart';
 import '../../domain/models/verse.dart';
 import '../oracao/prayer_screen.dart';
 import '../shared/share_image.dart';
+import '../shared/ui.dart';
 import '../shared/verse_actions.dart';
 import '../sos/breathing_screen.dart';
 import '../state/app_state.dart';
@@ -28,7 +29,6 @@ class _ThemeVersesScreenState extends State<ThemeVersesScreen> {
   @override
   Widget build(BuildContext context) {
     final app = context.watch<AppState>();
-    final gold = Theme.of(context).colorScheme.primary;
     final themes = widget.situation.themeIds;
     final messages = [for (final t in themes) ...app.comfortMessages(t)];
     final jesus = [for (final t in themes) ...app.jesusWords(t)];
@@ -43,13 +43,15 @@ class _ThemeVersesScreenState extends State<ThemeVersesScreen> {
 
     return Scaffold(
       appBar: AppBar(
-          title: Text('${widget.situation.emoji} ${widget.situation.label}')),
+          title: Text(widget.situation.label)),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 4, 16, 32),
         children: [
           if (message != null)
             _ComfortCard(
               message: message,
+              themeId: themes.first,
+              index: _message % messages.length,
               onNext: messages.length < 2
                   ? null
                   : () => setState(() => _message++),
@@ -58,7 +60,7 @@ class _ThemeVersesScreenState extends State<ThemeVersesScreen> {
           FilledButton.icon(
             style: FilledButton.styleFrom(
                 minimumSize: const Size.fromHeight(52)),
-            onPressed: () => Navigator.of(context).push(MaterialPageRoute(
+            onPressed: () => Navigator.of(context).push(MaterialPageRoute<void>(
               builder: (_) => PrayerScreen(
                 morning: hour >= 3 && hour < 15,
                 themeIds: themes,
@@ -80,12 +82,12 @@ class _ThemeVersesScreenState extends State<ThemeVersesScreen> {
           ],
           if (jesus.isNotEmpty) ...[
             const SizedBox(height: 26),
-            _SectionTitle('Jesus disse', color: gold),
+            const _SectionTitle('Jesus disse'),
             for (final v in jesus) _VerseCard(verse: v, highlight: true),
           ],
           if (verses.isNotEmpty) ...[
             const SizedBox(height: 22),
-            _SectionTitle('Palavra de Deus para você', color: gold),
+            const _SectionTitle('Palavra de Deus para você'),
             for (final v in verses) _VerseCard(verse: v),
           ],
         ],
@@ -96,25 +98,30 @@ class _ThemeVersesScreenState extends State<ThemeVersesScreen> {
 
 class _SectionTitle extends StatelessWidget {
   final String text;
-  final Color color;
-  const _SectionTitle(this.text, {required this.color});
+  const _SectionTitle(this.text);
 
   @override
   Widget build(BuildContext context) => Padding(
         padding: const EdgeInsets.only(bottom: 10, left: 4),
-        child: Text(text.toUpperCase(),
-            style: TextStyle(
-                color: color,
-                fontSize: 13,
-                letterSpacing: 1.4,
-                fontWeight: FontWeight.w800)),
+        child: Text(text,
+            style: const TextStyle(
+                fontSize: 19,
+                letterSpacing: -.3,
+                fontWeight: FontWeight.w700)),
       );
 }
 
 class _ComfortCard extends StatelessWidget {
   final String message;
+  final String themeId;
+  final int index;
   final VoidCallback? onNext;
-  const _ComfortCard({required this.message, required this.onNext});
+  const _ComfortCard({
+    required this.message,
+    required this.themeId,
+    required this.index,
+    required this.onNext,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -125,18 +132,14 @@ class _ComfortCard extends StatelessWidget {
         gradient: const LinearGradient(
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
-          colors: [Color(0xFF2A2360), Color(0xFF7A3E6B), Color(0xFFC9714E)],
+          colors: [Color(0xFF27305E), Color(0xFF6B4566), Color(0xFFB0704F)],
         ),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Text('UMA PALAVRA PARA O SEU CORAÇÃO',
-              style: TextStyle(
-                  color: Color(0xFFFFE6A3),
-                  fontSize: 12,
-                  letterSpacing: 1.4,
-                  fontWeight: FontWeight.w800)),
+          const Text('Uma palavra para o seu coração',
+              style: TextStyle(color: Color(0xFFF3DDB0), fontSize: 14)),
           const SizedBox(height: 12),
           AnimatedSwitcher(
             duration: const Duration(milliseconds: 350),
@@ -153,17 +156,11 @@ class _ComfortCard extends StatelessWidget {
           const SizedBox(height: 6),
           Row(
             children: [
-              ValueListenableBuilder<String?>(
-                valueListenable: SpeechService.instance.speaking,
-                builder: (_, speaking, __) => IconButton(
-                  color: Colors.white,
-                  tooltip: 'Ouvir',
-                  icon: Icon(speaking == 'conforto'
-                      ? Icons.stop_rounded
-                      : Icons.volume_up_rounded),
-                  onPressed: () =>
-                      SpeechService.instance.toggle('conforto', message),
-                ),
+              ListenButton(
+                id: 'conforto:$themeId.$index',
+                color: Colors.white,
+                onPressed: () =>
+                    NarrationService.instance.toggleComfort(themeId, index),
               ),
               IconButton(
                 color: Colors.white,
@@ -226,15 +223,10 @@ class _VerseCard extends StatelessWidget {
                         style: TextStyle(
                             color: gold, fontWeight: FontWeight.w800)),
                   ),
-                  ValueListenableBuilder<String?>(
-                    valueListenable: SpeechService.instance.speaking,
-                    builder: (_, speaking, __) => IconButton(
-                      icon: Icon(speaking == v.id
-                          ? Icons.stop_rounded
-                          : Icons.volume_up_rounded),
-                      onPressed: () => SpeechService.instance
-                          .toggle(v.id, '${v.text}. ${v.reference}.'),
-                    ),
+                  ListenButton(
+                    id: v.id,
+                    onPressed: () => NarrationService.instance
+                        .toggleVerse(v, app.verseIndex(v)),
                   ),
                   IconButton(
                     icon: Icon(app.favoriteIds.contains(v.id)

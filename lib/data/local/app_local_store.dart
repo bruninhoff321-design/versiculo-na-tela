@@ -91,6 +91,13 @@ class AppLocalStore {
     await _settingsBox.put('chaptersRead', set.toList());
   }
 
+  /// Fundo da leitura: "escuro", "sepia" ou "claro".
+  String readPaper() => (_settingsBox.get('paper') as String?) ?? 'escuro';
+
+  Future<void> writePaper(String value) async {
+    await _settingsBox.put('paper', value);
+  }
+
   // ---------------- Tradição ----------------
 
   /// "evangelico" ou "catolico". Nulo enquanto a pessoa não escolheu.

@@ -1,23 +1,38 @@
 import 'dart:async' show unawaited;
 
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
 
-import '../../data/audio/music_service.dart';
-import '../../data/audio/speech_service.dart';
-import '../../domain/prayer/prayer_composer.dart';
+import '../../data/audio/narration_service.dart';
+import '../../domain/models/app_settings.dart';
+import '../../domain/prayer/prayer_book.dart';
+import '../shared/ui.dart';
+import '../state/app_state.dart';
 
-/// Oração do dia (ou por necessidade): o texto aparece na tela e é lido ao
-/// vivo pela voz do celular, com música instrumental suave ao fundo.
+LinearGradient prayerGradient(bool morning) => LinearGradient(
+      begin: Alignment.topLeft,
+      end: Alignment.bottomRight,
+      colors: morning
+          ? const [Color(0xFF27305E), Color(0xFF7A4A66), Color(0xFFC98256)]
+          : const [Color(0xFF101A33), Color(0xFF232B57), Color(0xFF443A72)],
+    );
+
+/// Uma oração em tela cheia: o texto acompanha o áudio gravado, e dá para
+/// passar para a próxima quando a pessoa quiser.
 class PrayerScreen extends StatefulWidget {
   final bool morning;
+
+  /// Necessidades escolhidas. Vazio = orações do dia.
   final List<String> themeIds;
-  final String? verseReference;
+
+  /// Abre direto nesta oração.
+  final String? prayerId;
 
   const PrayerScreen({
     super.key,
     required this.morning,
     this.themeIds = const [],
-    this.verseReference,
+    this.prayerId,
   });
 
   @override
@@ -25,186 +40,194 @@ class PrayerScreen extends StatefulWidget {
 }
 
 class _PrayerScreenState extends State<PrayerScreen> {
-  static const _composer = PrayerComposer();
-  late final String _text;
-  late final String _id;
-  late final List<String> _sentences;
-  bool _withMusic = true;
-  bool _started = false;
+  late List<Prayer> _list;
+  late int _index;
+  final _scroll = ScrollController();
+  final _currentKey = GlobalKey();
+  NarrationService get _narration => NarrationService.instance;
 
   @override
   void initState() {
     super.initState();
-    final today = DateTime.now();
-    _text = _composer.compose(
-      day: today,
-      morning: widget.morning,
-      themeIds: widget.themeIds,
-      verseReference: widget.verseReference,
-    );
-    _id = 'oracao:${_composer.idFor(
-      day: today,
-      morning: widget.morning,
-      themeIds: widget.themeIds,
-      verseReference: widget.verseReference,
-    )}';
-    _sentences = SpeechService.sentences(_text);
-    SpeechService.instance.speaking.addListener(_onSpeaking);
+    final book = context.read<AppState>().prayers;
+    _list = widget.themeIds.isEmpty
+        ? book.daily(morning: widget.morning)
+        : book.forThemes(widget.themeIds);
+    if (_list.isEmpty) _list = book.daily(morning: widget.morning);
+    final wanted = _list.indexWhere((p) => p.id == widget.prayerId);
+    _index = wanted >= 0
+        ? wanted
+        : PrayerBook.indexForDay(DateTime.now(), _list.length);
+    _narration.partIndex.addListener(_follow);
   }
 
   @override
   void dispose() {
-    SpeechService.instance.speaking.removeListener(_onSpeaking);
-    if (SpeechService.instance.speaking.value == _id) {
-      unawaited(SpeechService.instance.stop());
+    _narration.partIndex.removeListener(_follow);
+    if ((_narration.speaking.value ?? _narration.loading.value ?? '')
+        .startsWith('oracao:')) {
+      unawaited(_narration.stop());
     }
-    if (_started) unawaited(MusicService.instance.stop());
+    _scroll.dispose();
     super.dispose();
   }
 
-  /// Quando a leitura termina, a música vai baixando e para.
-  void _onSpeaking() {
-    if (_started && SpeechService.instance.speaking.value != _id) {
-      _started = false;
-      unawaited(_fadeOutMusic());
-    }
+  /// Mantém a frase que está sendo lida visível.
+  void _follow() {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      final target = _currentKey.currentContext;
+      if (!mounted || target == null) return;
+      unawaited(Scrollable.ensureVisible(target,
+          alignment: .35, duration: const Duration(milliseconds: 450)));
+    });
   }
 
-  Future<void> _fadeOutMusic() async {
-    for (var v = 0.25; v > 0; v -= 0.05) {
-      await MusicService.instance.setVolume(v);
-      await Future<void>.delayed(const Duration(milliseconds: 300));
-    }
-    await MusicService.instance.stop();
-  }
-
-  Future<void> _toggle() async {
-    final speech = SpeechService.instance;
-    if (speech.speaking.value == _id) {
-      await speech.stop();
-      return;
-    }
-    if (_withMusic) {
-      await MusicService.instance.play(
-        widget.morning ? 'amanhecer' : 'presenca',
-        volume: 0.25,
-      );
-    }
-    _started = true;
-    unawaited(speech.toggleParts(_id, _sentences));
-    // Dá tempo de saber se o celular tem voz em português.
-    await Future<void>.delayed(const Duration(milliseconds: 600));
+  Future<void> _move(int delta) async {
+    final wasPlaying = _narration.speaking.value == _id;
+    await _narration.stop();
     if (!mounted) return;
-    if (speech.hasPortugueseVoice == false) {
-      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
-        duration: Duration(seconds: 8),
-        content: Text(
-            'Seu celular não tem a voz em português instalada. Vá em '
-            'Configurações > Acessibilidade > Saída de texto em voz e '
-            'baixe "Português (Brasil)".'),
-      ));
-    }
+    setState(() => _index = (_index + delta) % _list.length);
+    if (_scroll.hasClients) _scroll.jumpTo(0);
+    if (wasPlaying) unawaited(_narration.togglePrayer(_list[_index]));
   }
+
+  String get _id => 'oracao:${_list[_index].id}';
 
   @override
   Widget build(BuildContext context) {
-    final gold = Theme.of(context).colorScheme.primary;
-    final title = widget.themeIds.isNotEmpty
-        ? 'Oração: ${_composer.labelFor(widget.themeIds.first) ?? 'para você'}'
+    const light = Color(0xFFFFF4DC);
+    if (_list.isEmpty) {
+      return Scaffold(
+        appBar: AppBar(title: const Text('Oração')),
+        body: const Center(child: Text('As orações não puderam ser abertas.')),
+      );
+    }
+    final prayer = _list[_index];
+    final scale = context.watch<AppState>().settings.readingTextSize.scale;
+    final kind = widget.themeIds.isNotEmpty
+        ? themeName(widget.themeIds.first)
         : widget.morning
             ? 'Oração da manhã'
             : 'Oração da noite';
 
-    return Scaffold(
-      appBar: AppBar(title: Text(title)),
-      body: SafeArea(
-        child: ValueListenableBuilder<String?>(
-          valueListenable: SpeechService.instance.speaking,
-          builder: (context, speaking, _) {
-            final playing = speaking == _id;
+    return DecoratedBox(
+      decoration: BoxDecoration(gradient: prayerGradient(widget.morning)),
+      child: Scaffold(
+        backgroundColor: Colors.transparent,
+        appBar: AppBar(
+          backgroundColor: Colors.transparent,
+          foregroundColor: light,
+          title: Text(kind,
+              style: const TextStyle(
+                  fontSize: 16, fontWeight: FontWeight.w600, color: light)),
+          actions: [
+            Center(
+              child: Padding(
+                padding: const EdgeInsets.only(right: 20),
+                child: Text('${_index + 1} de ${_list.length}',
+                    style: TextStyle(color: light.withOpacity(.8))),
+              ),
+            ),
+          ],
+        ),
+        body: ListenableBuilder(
+          listenable: Listenable.merge(
+              [_narration.speaking, _narration.loading, _narration.partIndex]),
+          builder: (context, _) {
+            final playing = _narration.speaking.value == _id;
+            final loading = _narration.loading.value == _id;
+            final part = playing ? _narration.partIndex.value : -1;
             return Column(
               children: [
                 Expanded(
-                  child: ValueListenableBuilder<int>(
-                    valueListenable: SpeechService.instance.partIndex,
-                    builder: (context, part, _) => ListView(
-                      padding: const EdgeInsets.fromLTRB(24, 16, 24, 24),
+                  child: SingleChildScrollView(
+                    controller: _scroll,
+                    padding: const EdgeInsets.fromLTRB(28, 20, 28, 40),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Icon(
-                            widget.morning
-                                ? Icons.wb_twilight_rounded
-                                : Icons.nightlight_round,
-                            color: gold,
-                            size: 40),
-                        const SizedBox(height: 12),
-                        Text(
-                          widget.morning
-                              ? 'Comece o dia com Deus'
-                              : 'Termine o dia em paz',
-                          textAlign: TextAlign.center,
-                          style: const TextStyle(
-                              fontSize: 22, fontWeight: FontWeight.w800),
-                        ),
-                        const SizedBox(height: 20),
-                        Text.rich(
-                          TextSpan(children: [
-                            for (var i = 0; i < _sentences.length; i++)
-                              TextSpan(
-                                text: '${_sentences[i]} ',
-                                style: TextStyle(
-                                  color: playing && i == part ? gold : null,
-                                  fontWeight: playing && i == part
-                                      ? FontWeight.w700
-                                      : FontWeight.w400,
-                                ),
+                        Text(prayer.title,
+                            style: const TextStyle(
+                                color: light,
+                                fontSize: 32,
+                                height: 1.15,
+                                letterSpacing: -.8,
+                                fontWeight: FontWeight.w700)),
+                        const SizedBox(height: 26),
+                        for (var i = 0; i < prayer.sentences.length; i++)
+                          Padding(
+                            key: i == part ? _currentKey : null,
+                            padding: const EdgeInsets.only(bottom: 14),
+                            child: AnimatedDefaultTextStyle(
+                              duration: const Duration(milliseconds: 300),
+                              style: TextStyle(
+                                fontFamily: 'Manrope',
+                                fontSize: 20 * scale,
+                                height: 1.5,
+                                fontWeight: FontWeight.w500,
+                                color: part < 0 || i == part
+                                    ? light
+                                    : light.withOpacity(.55),
                               ),
-                          ]),
-                          style: const TextStyle(fontSize: 19, height: 1.75),
-                        ),
-                        const SizedBox(height: 12),
-                        Text('Amém.',
-                            style: TextStyle(
-                                fontSize: 19,
-                                fontWeight: FontWeight.w800,
-                                color: gold)),
+                              child: Text(prayer.sentences[i]),
+                            ),
+                          ),
                       ],
                     ),
                   ),
                 ),
-                Container(
-                  padding: const EdgeInsets.fromLTRB(20, 10, 20, 16),
-                  decoration: BoxDecoration(
-                    color: Theme.of(context).colorScheme.surface,
-                    border: Border(
-                        top: BorderSide(color: Theme.of(context).dividerColor)),
-                  ),
-                  child: Column(
-                    children: [
-                      SwitchListTile(
-                        dense: true,
-                        contentPadding: EdgeInsets.zero,
-                        secondary: const Icon(Icons.music_note_rounded),
-                        title: const Text('Música suave ao fundo'),
-                        value: _withMusic,
-                        onChanged: playing
-                            ? null
-                            : (v) => setState(() => _withMusic = v),
-                      ),
-                      SizedBox(
-                        width: double.infinity,
-                        height: 56,
-                        child: FilledButton.icon(
-                          onPressed: _toggle,
-                          icon: Icon(playing
-                              ? Icons.stop_rounded
-                              : Icons.play_arrow_rounded),
-                          label: Text(
-                            playing ? 'Parar oração' : 'Ouvir oração',
-                            style: const TextStyle(fontSize: 17),
+                SafeArea(
+                  top: false,
+                  child: Padding(
+                    padding: const EdgeInsets.fromLTRB(24, 8, 24, 20),
+                    child: Row(
+                      mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                      children: [
+                        IconButton(
+                          tooltip: 'Oração anterior',
+                          color: light,
+                          iconSize: 34,
+                          onPressed: () => _move(-1),
+                          icon: const Icon(Icons.skip_previous_rounded),
+                        ),
+                        Semantics(
+                          button: true,
+                          label: playing ? 'Parar oração' : 'Ouvir oração',
+                          child: Material(
+                            color: light,
+                            shape: const CircleBorder(),
+                            child: InkWell(
+                              customBorder: const CircleBorder(),
+                              onTap: () => _narration.togglePrayer(prayer),
+                              child: SizedBox(
+                                width: 76,
+                                height: 76,
+                                child: loading
+                                    ? const Padding(
+                                        padding: EdgeInsets.all(24),
+                                        child: CircularProgressIndicator(
+                                            strokeWidth: 3,
+                                            color: Color(0xFF1C1830)),
+                                      )
+                                    : Icon(
+                                        playing
+                                            ? Icons.stop_rounded
+                                            : Icons.play_arrow_rounded,
+                                        size: 44,
+                                        color: const Color(0xFF1C1830)),
+                              ),
+                            ),
                           ),
                         ),
-                      ),
-                    ],
+                        IconButton(
+                          tooltip: 'Próxima oração',
+                          color: light,
+                          iconSize: 34,
+                          onPressed: () => _move(1),
+                          icon: const Icon(Icons.skip_next_rounded),
+                        ),
+                      ],
+                    ),
                   ),
                 ),
               ],

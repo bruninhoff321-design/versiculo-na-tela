@@ -9,6 +9,22 @@ class BibleBook {
   final bool deuterocanonical;
   final int chapterCount;
 
+  /// Grupo tradicional do livro (Lei, Evangelhos, Cartas...).
+  String get group => switch (abbr) {
+        'gen' || 'exo' || 'lev' || 'num' || 'deu' => 'Lei',
+        'job' || 'sal' || 'pro' || 'ecl' || 'can' || 'sab' || 'eclo' =>
+          'Poesia e sabedoria',
+        'isa' || 'jer' || 'lam' || 'bar' || 'eze' || 'dan' =>
+          'Profetas maiores',
+        'ose' || 'joe' || 'amo' || 'oba' || 'jon' || 'miq' || //
+        'nau' || 'hab' || 'sof' || 'age' || 'zac' || 'mal' =>
+          'Profetas menores',
+        'mat' || 'mar' || 'luc' || 'joa' => 'Evangelhos',
+        'ato' => 'História da igreja',
+        'apo' => 'Profecia',
+        _ => oldTestament ? 'História' : 'Cartas',
+      };
+
   const BibleBook({
     required this.abbr,
     required this.name,

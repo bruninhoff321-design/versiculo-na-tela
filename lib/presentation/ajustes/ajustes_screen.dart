@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../../core/theme/app_theme.dart';
-import '../../data/audio/prayer_audio_player.dart';
+import '../../data/audio/narration_service.dart';
 import '../../domain/models/app_settings.dart';
 import '../state/app_state.dart';
 import '../shared/widget_setup.dart';
@@ -327,39 +327,30 @@ class AjustesScreen extends StatelessWidget {
                 }
               },
             ),
-            const Text(
-              'A oração é lida na hora pela voz do celular, sem internet. '
-              'Se não ouvir nada, instale a voz em português em '
-              'Configurações > Acessibilidade > Saída de texto em voz.',
-            ),
-            const SizedBox(height: 8),
+          ],
+        ),
+        section(
+          title: 'Áudio da Bíblia',
+          subtitle: 'Capítulos baixados neste celular',
+          icon: Icons.headphones_outlined,
+          children: [
+            const Text('Cada capítulo que você ouve é baixado uma vez e fica '
+                'guardado para tocar sem internet.'),
+            const SizedBox(height: 12),
             Align(
               alignment: Alignment.centerLeft,
-              child: TextButton.icon(
-                icon: const Icon(Icons.delete_outline),
-                label: const Text('Apagar áudios antigos de oração'),
+              child: OutlinedButton(
                 onPressed: () async {
-                  try {
-                    final result =
-                        await PrayerAudioPlayer.instance.clearGeneratedAudio();
-                    if (context.mounted) {
-                      ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-                        content: Text(result.files == 0
-                            ? 'Nenhum áudio de oração para limpar.'
-                            : '${result.files} áudio(s) apagado(s). '
-                                'Eles serão refeitos quando necessário.'),
-                      ));
-                    }
-                  } catch (_) {
-                    if (context.mounted) {
-                      ScaffoldMessenger.of(context).showSnackBar(
-                        const SnackBar(
-                            content:
-                                Text('Não foi possível limpar os áudios.')),
-                      );
-                    }
-                  }
+                  final messenger = ScaffoldMessenger.of(context);
+                  final freed =
+                      await NarrationService.instance.clearDownloads();
+                  messenger.showSnackBar(SnackBar(
+                    content: Text(freed < .1
+                        ? 'Não há áudios baixados.'
+                        : '${freed.toStringAsFixed(1)} MB liberados.'),
+                  ));
                 },
+                child: const Text('Apagar áudios baixados'),
               ),
             ),
           ],

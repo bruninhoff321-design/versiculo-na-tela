@@ -10,6 +10,7 @@ import 'package:versiculo_na_tela/data/widget_bridge/native_scheduler.dart';
 import 'package:versiculo_na_tela/data/widget_bridge/widget_sync_service.dart';
 import 'package:versiculo_na_tela/domain/models/app_settings.dart';
 import 'package:versiculo_na_tela/domain/models/history_entry.dart';
+import 'package:versiculo_na_tela/domain/prayer/prayer_book.dart';
 import 'package:versiculo_na_tela/domain/models/verse.dart';
 import 'package:versiculo_na_tela/domain/repositories/verse_repository.dart';
 import 'package:versiculo_na_tela/presentation/ajustes/ajustes_screen.dart';
@@ -179,6 +180,7 @@ AppState _app(_Store store, _Widget widget, _Notifications notifications,
       scheduler: scheduler,
       themeVersesLoader: () async => const {},
       comfortLoader: () async => const ComfortWords.empty(),
+      prayerLoader: () async => const PrayerBook.empty(),
     );
 
 void main() {

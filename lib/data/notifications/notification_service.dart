@@ -80,7 +80,7 @@ class NotificationService {
     await _plugin.zonedSchedule(
       _dailyNotificationId,
       'Bíblia e Oração',
-      'Seu versículo de hoje está esperando por você 📖',
+      'Seu versículo de hoje está esperando por você',
       scheduled,
       const NotificationDetails(
         android: AndroidNotificationDetails(
