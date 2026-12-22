@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        voz: [ vox_homem, vox_mulher, pocket_rafael ]
+        voz: [ vox_homem, vox_mulher ]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -24,7 +24,7 @@ jobs:
             vox*) pip install -q voxcpm ;;
             *) pip install -q pocket-tts ;;
           esac
-          pip install -q soundfile "tokenizers<0.23"
+          pip install -q soundfile
       - run: python ferramentas/voz/teste.py ${{ matrix.voz }}
       - uses: actions/upload-artifact@v4
         with: { name: "voz-${{ matrix.voz }}", path: saida }
@@ -36,6 +36,6 @@ jobs:
       - uses: actions/download-artifact@v4
         with: { path: saida, merge-multiple: true }
       - run: |
-          cd saida && git init -q -b vozes/amostras2 && git add . 
+          cd saida && git init -q -b vozes/amostras3 && git add . 
           git -c user.name=robo -c user.email=robo@users.noreply.github.com commit -qm "Amostras de voz"
-          git push -f https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} vozes/amostras2
+          git push -f https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} vozes/amostras3
