@@ -7,6 +7,7 @@ concurrency:
   cancel-in-progress: true
 permissions:
   contents: write
+  actions: read
 jobs:
   gravar:
     runs-on: ubuntu-latest
@@ -14,8 +15,12 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        voz: [ homem, mulher ]
-        parte: [ 0, 1, 2, 3, 4, 5, 6, 7 ]
+        include:
+          - { voz: homem, parte: 0 }
+          - { voz: mulher, parte: 2 }
+          - { voz: mulher, parte: 3 }
+          - { voz: mulher, parte: 5 }
+          - { voz: mulher, parte: 6 }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -37,6 +42,8 @@ jobs:
     steps:
       - uses: actions/download-artifact@v4
         with: { path: saida, merge-multiple: true }
+      - uses: actions/download-artifact@v4
+        with: { path: saida, merge-multiple: true, run-id: '51165711441', github-token: '${{ github.token }}' }
       - run: |
           cd saida && git init -q -b audio/oracoes && git add .
           git -c user.name=robo -c user.email=robo@users.noreply.github.com commit -qm "Orações gravadas"
