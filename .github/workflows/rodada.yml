@@ -38,4 +38,6 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox libsndfile1
           pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q qwen-tts soundfile faster-whisper num2words
-      - run: python ferramentas/voz/biblia.py ${{ inputs.voz }} ${{ matrix.parte }} 15 4.9
+          sudo fallocate -l 12G /mnt/sw && sudo chmod 600 /mnt/sw && sudo mkswap /mnt/sw && sudo swapon /mnt/sw
+      - env: { MALLOC_ARENA_MAX: 2 }
+        run: python ferramentas/voz/biblia.py ${{ inputs.voz }} ${{ matrix.parte }} 15 4.9

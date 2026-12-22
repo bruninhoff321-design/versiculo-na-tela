@@ -13,9 +13,9 @@ def norm(t):
 
 class Voz:
     def __init__(self, nome, modelo="1.7B", conferir=True, leve=False):
-        self.m = Qwen3TTSModel.from_pretrained(f"Qwen/Qwen3-TTS-12Hz-{modelo}-Base", device_map="cpu", dtype=torch.float32)
+        self.m = Qwen3TTSModel.from_pretrained(f"Qwen/Qwen3-TTS-12Hz-{modelo}-Base", device_map="cpu", dtype=torch.bfloat16 if leve == "bf16" and "avx512_bf16" in open("/proc/cpuinfo").read() else torch.float32, attn_implementation="sdpa")
         self.p = self.m.create_voice_clone_prompt(ref_audio=f"{AQUI}/ref/{nome}.wav", ref_text=REF)
-        if leve:
+        if leve and leve != "bf16":
             for n in leve.split(","):
                 alvo = self.m.model.talker if n == "talker" else self.m.model
                 torch.ao.quantization.quantize_dynamic(alvo, {torch.nn.Linear}, dtype=torch.qint8, inplace=True)

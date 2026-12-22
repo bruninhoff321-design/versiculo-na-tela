@@ -1,5 +1,5 @@
 """Grava capítulos e publica nas releases. Uso: biblia.py <voz> <parte> <total> <horas>"""
-import json, os, re, subprocess, sys, time, numpy as np
+import gc, json, os, re, subprocess, sys, time, numpy as np
 from num2words import num2words
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from qwen import Voz
@@ -25,7 +25,7 @@ def titulo(b, c):
         masc = m[2] in ("Samuel", "Reis", "Crônicas"); n = (["Primeiro", "Segundo", "Terceiro"] if masc else ["Primeira", "Segunda", "Terceira"])[int(m[1]) - 1] + " " + m[2]
     return f"{n}." if qtd[b] == 1 else f"{n}, capítulo {x}."
 
-v = Voz(nome); seg = 0
+v = Voz(nome, modelo="0.6B", leve="bf16"); seg = 0
 for b, c in fila:
     if time.time() - t0 > horas * 3600: print("tempo esgotado"); break
     try:
@@ -33,7 +33,7 @@ for b, c in fila:
         # agrupa tamanhos parecidos: menos sobra no lote
         ordem = sorted(range(len(txt)), key=lambda i: len(txt[i])); aud, nota = [None] * len(txt), [0] * len(txt); k = 0
         while k < len(ordem):
-            n = max(1, min(12, 1800 // max(1, len(txt[ordem[min(k + 11, len(ordem) - 1)]])))); g = ordem[k:k + n]; k += n
+            n = max(1, min(6, 1000 // max(1, len(txt[ordem[min(k + 5, len(ordem) - 1)]])))); g = ordem[k:k + n]; k += n
             for i, a, q in zip(g, *v.falar([txt[i] for i in g], minimo=.85, tentativas=3)): aud[i], nota[i] = a, q
         sil = lambda s: np.zeros(int(v.sr * s), np.float32); out, pos, tempos = [sil(.3)], .3, []
         for i, a in enumerate(aud):
@@ -46,4 +46,5 @@ for b, c in fila:
             if subprocess.run(["gh", "release", "upload", f"audio-{nome}-{b}", f"{b}.{c}.m4a", f"{b}.{c}.json", "--clobber"]).returncode == 0: break
             time.sleep(60 * (t + 1))
         print(f"FEITO {b}.{c} {len(x)/v.sr:.0f}s nota min={min(nota):.2f} media={np.mean(nota):.3f} total x{(time.time()-t0)/seg:.1f}", flush=True)
+        gc.collect()
     except Exception as e: print(f"FALHOU {b}.{c}: {e!r}", flush=True)
