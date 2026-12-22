@@ -19,8 +19,8 @@ if qual.startswith("qwen"):
     a = np.asarray(w[0])
 elif qual.startswith("vox"):
     from voxcpm import VoxCPM
-    m = VoxCPM.from_pretrained("openbmb/VoxCPM2", load_denoiser=False); t = time.time()
-    a = m.generate(text=f"({HOMEM if qual.endswith('homem') else MULHER}){TEXTO}", cfg_value=2.0, inference_timesteps=10, seed=42)
+    m = VoxCPM.from_pretrained("openbmb/VoxCPM2", load_denoiser=False); __import__("torch").manual_seed(7); t = time.time()
+    a = m.generate(text=f"({HOMEM if qual.endswith('homem') else MULHER}){TEXTO}", cfg_value=2.0, inference_timesteps=10)
     a = np.asarray(a); sr = m.tts_model.sample_rate
 else:
     from pocket_tts import TTSModel

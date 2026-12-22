@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        voz: [ vox_homem, vox_mulher ]
+        voz: [ vox_homem, vox_mulher, pocket_rafael ]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -22,7 +22,7 @@ jobs:
           case ${{ matrix.voz }} in
             qwen*) pip install -q qwen-tts ;;
             vox*) pip install -q voxcpm ;;
-            *) pip install -q pocket-tts ;;
+            *) pip install -q pocket-tts "tokenizers<0.23" ;;
           esac
           pip install -q soundfile
       - run: python ferramentas/voz/teste.py ${{ matrix.voz }}
@@ -36,6 +36,17 @@ jobs:
       - uses: actions/download-artifact@v4
         with: { path: saida, merge-multiple: true }
       - run: |
+          pip install -q faster-whisper
+          for q in qwen_homem qwen_mulher; do curl -sfL -o saida/$q.mp3 https://raw.githubusercontent.com/${{ github.repository }}/vozes/amostras/$q.mp3; done
+          python - <<'PY'
+          import glob
+          from faster_whisper import WhisperModel
+          m = WhisperModel('medium', device='cpu', compute_type='int8')
+          with open('saida/transcricao.txt', 'w') as o:
+              for f in sorted(glob.glob('saida/*.mp3')):
+                  s, i = m.transcribe(f, language='pt')
+                  o.write(f + ': ' + ' '.join(x.text.strip() for x in s) + '\n')
+          PY
           cd saida && git init -q -b vozes/amostras3 && git add . 
           git -c user.name=robo -c user.email=robo@users.noreply.github.com commit -qm "Amostras de voz"
           git push -f https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} vozes/amostras3
