@@ -11,6 +11,7 @@ class Verse {
   final int chapter;
   final int verseNumber;
   final String text;
+  final String? heading; // título do Salmo, ex: "Salmo de Davi"
   final String translationId; // ex: "blivre-tr" — permite trocar de tradução no futuro
   final List<String> themes;
   final List<String> keywords;
@@ -22,6 +23,7 @@ class Verse {
     required this.chapter,
     required this.verseNumber,
     required this.text,
+    this.heading,
     required this.translationId,
     required this.themes,
     required this.keywords,
@@ -37,6 +39,7 @@ class Verse {
       chapter: json['chapter'] as int,
       verseNumber: json['verse'] as int,
       text: json['text'] as String,
+      heading: json['heading'] as String?,
       translationId: (json['translationId'] as String?) ?? 'desconhecida',
       themes: (json['themes'] as List<dynamic>? ?? const [])
           .map((e) => e.toString())

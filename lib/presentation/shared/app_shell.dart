@@ -82,12 +82,12 @@ class _AppShellState extends State<AppShell> {
               selectedIcon: Icon(Icons.wb_sunny_rounded),
               label: 'Hoje'),
           NavigationDestination(
-              icon: Icon(Icons.menu_book_outlined),
-              selectedIcon: Icon(Icons.menu_book_rounded),
+              icon: Icon(Icons.import_contacts_outlined),
+              selectedIcon: Icon(Icons.import_contacts_rounded),
               label: 'Bíblia'),
           NavigationDestination(
-              icon: Icon(Icons.swipe_up_alt_outlined),
-              selectedIcon: Icon(Icons.swipe_up_alt_rounded),
+              icon: Icon(Icons.auto_stories_outlined),
+              selectedIcon: Icon(Icons.auto_stories_rounded),
               label: 'Palavra'),
           NavigationDestination(
               icon: Icon(Icons.volunteer_activism_outlined),

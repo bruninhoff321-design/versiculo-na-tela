@@ -310,7 +310,7 @@ class _ChapterReaderScreenState extends State<ChapterReaderScreen> {
                 final focused = widget.highlightVerse == v.verseNumber &&
                     _abbr == widget.abbr &&
                     _chapter == widget.chapter;
-                return InkWell(
+                final verse = InkWell(
                   key: index == spoken
                       ? _spokenKey
                       : focused
@@ -357,6 +357,21 @@ class _ChapterReaderScreenState extends State<ChapterReaderScreen> {
                     ),
                   ),
                 );
+                if (v.heading == null) return verse;
+                return Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    Padding(
+                      padding: const EdgeInsets.fromLTRB(8, 10, 8, 6),
+                      child: Text(v.heading!,
+                          style: TextStyle(
+                              color: paper.ink.withOpacity(.7),
+                              fontSize: 14.5 * scale,
+                              height: 1.45)),
+                    ),
+                    verse,
+                  ],
+                );
               },
             );
           },
@@ -394,7 +409,7 @@ class _ChapterReaderScreenState extends State<ChapterReaderScreen> {
                     fontSize: 54,
                     height: 1,
                     letterSpacing: -2,
-                    fontWeight: FontWeight.w300)),
+                    fontWeight: FontWeight.w400)),
           ],
         ),
       );

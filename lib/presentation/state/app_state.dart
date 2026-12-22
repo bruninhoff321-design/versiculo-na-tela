@@ -13,6 +13,7 @@ import '../../data/widget_bridge/lock_wallpaper_service.dart';
 import '../../data/widget_bridge/widget_sync_service.dart';
 import '../../domain/bible/bible_book.dart';
 import '../../domain/models/comfort_words.dart';
+import '../../domain/models/daily_verses.dart';
 import '../../domain/prayer/prayer_book.dart';
 import '../../domain/models/app_settings.dart';
 import '../../domain/models/history_entry.dart';
@@ -537,7 +538,7 @@ class AppState extends ChangeNotifier {
 
   /// Versículo do dia: o mesmo para todo mundo no mesmo dia.
   Verse? get verseOfTheDay {
-    final known = <String>[for (final l in themeVerseIds.values) ...l];
+    final known = kDailyVerseIds.where(_byId.containsKey).toList();
     if (known.isEmpty) return currentVerse;
     final now = DateTime.now();
     final dayNumber =

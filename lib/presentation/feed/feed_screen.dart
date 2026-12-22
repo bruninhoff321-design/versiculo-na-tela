@@ -42,12 +42,12 @@ class _MindfulItem extends _FeedItem {
 }
 
 const _palettes = <List<Color>>[
-  [Color(0xFF0B1433), Color(0xFF2A2360), Color(0xFFB8566B)],
-  [Color(0xFF0F2027), Color(0xFF203A43), Color(0xFF2C5364)],
-  [Color(0xFF1F1C2C), Color(0xFF4B3B6B), Color(0xFF928DAB)],
-  [Color(0xFF2B1A12), Color(0xFF6B3E26), Color(0xFFD9A441)],
-  [Color(0xFF0A2E2A), Color(0xFF13544E), Color(0xFF6FB3A0)],
-  [Color(0xFF231942), Color(0xFF5E548E), Color(0xFFE0B1CB)],
+  [Color(0xFF0E1530), Color(0xFF1E2350), Color(0xFF4A3558)],
+  [Color(0xFF0C1A22), Color(0xFF17303A), Color(0xFF264A57)],
+  [Color(0xFF16131F), Color(0xFF2C2542), Color(0xFF4B4263)],
+  [Color(0xFF1C130E), Color(0xFF43291C), Color(0xFF77502C)],
+  [Color(0xFF08211F), Color(0xFF103E3A), Color(0xFF2C655B)],
+  [Color(0xFF181430), Color(0xFF383158), Color(0xFF6B5272)],
 ];
 
 class _FeedScreenState extends State<FeedScreen> {

@@ -371,7 +371,9 @@ class AjustesScreen extends StatelessWidget {
               'Santos, Mario Sérgio e Marco Teles — edição de fevereiro '
               'de 2018. https://sites.google.com/site/biblialivre/. '
               'Licença Creative Commons Atribuição 3.0 Brasil '
-              '(CC BY 3.0 BR).',
+              '(CC BY 3.0 BR). Neste app o texto teve só ajustes de '
+              'formatação: sem colchetes e com os títulos dos Salmos '
+              'separados.',
               style: TextStyle(fontSize: 13, height: 1.5),
             ),
           ],
