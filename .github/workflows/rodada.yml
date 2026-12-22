@@ -14,7 +14,7 @@ jobs:
       - id: f
         run: |
           python3 ferramentas/voz/biblia_fila.py ${{ inputs.voz }}
-          python3 -c "import json;print('partes='+json.dumps(list(range(min(18,len(json.load(open('fila.json'))))))))" >> $GITHUB_OUTPUT
+          python3 -c "import json;print('partes='+json.dumps(list(range(min(15,len(json.load(open('fila.json'))))))))" >> $GITHUB_OUTPUT
       - uses: actions/upload-artifact@v4
         with: { name: 'fila-${{ inputs.voz }}', path: fila.json, overwrite: true }
   gravar:
@@ -38,4 +38,4 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox libsndfile1
           pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q qwen-tts soundfile faster-whisper num2words
-      - run: python ferramentas/voz/biblia.py ${{ inputs.voz }} ${{ matrix.parte }} 18 4.9
+      - run: python ferramentas/voz/biblia.py ${{ inputs.voz }} ${{ matrix.parte }} 15 4.9

@@ -30,28 +30,8 @@ jobs:
     if: ${{ !cancelled() }}
     uses: ./.github/workflows/rodada.yml
     with: { voz: mulher }
-  homem1:
+  mulher6:
     needs: mulher5
     if: ${{ !cancelled() }}
     uses: ./.github/workflows/rodada.yml
-    with: { voz: homem }
-  homem2:
-    needs: homem1
-    if: ${{ !cancelled() }}
-    uses: ./.github/workflows/rodada.yml
-    with: { voz: homem }
-  homem3:
-    needs: homem2
-    if: ${{ !cancelled() }}
-    uses: ./.github/workflows/rodada.yml
-    with: { voz: homem }
-  homem4:
-    needs: homem3
-    if: ${{ !cancelled() }}
-    uses: ./.github/workflows/rodada.yml
-    with: { voz: homem }
-  homem5:
-    needs: homem4
-    if: ${{ !cancelled() }}
-    uses: ./.github/workflows/rodada.yml
-    with: { voz: homem }
+    with: { voz: mulher }
