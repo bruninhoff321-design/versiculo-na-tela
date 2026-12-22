@@ -13,7 +13,17 @@
 "Caminha comigo hoje, e que a tua paz chegue antes de mim em cada lugar onde eu entrar.",
 "Em nome de Jesus, amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.11,
+10.42,
+16.22,
+18.91,
+22.11,
+27.21
+]
+}
 },
 {
 "id": "manha_02",
@@ -29,7 +39,17 @@
 "Dá-me olhos novos para enxergar as pessoas e um coração leve para recomeçar.",
 "Que este dia não seja a repetição do anterior, mas uma página que tu escreves comigo. Amém."
 ],
-"tempos": {}
+"tempos": {
+"mulher": [
+1.8,
+7.3,
+10.64,
+14.44,
+17.5,
+20.64,
+25.78
+]
+}
 },
 {
 "id": "manha_03",
@@ -45,7 +65,17 @@
 "Eu confio que tu sabes do que nós precisamos.",
 "Em nome de Jesus, amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+8.02,
+10.61,
+15.01,
+17.98,
+23.71,
+26.92
+]
+}
 },
 {
 "id": "manha_04",
@@ -60,7 +90,24 @@
 "Tira de mim a reclamação que virou costume e coloca um louvor no lugar dela.",
 "Que as pessoas saiam melhores depois de conversar comigo. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.21,
+8.66,
+12.88,
+17.08,
+21.51
+],
+"mulher": [
+1.8,
+5.63,
+9.6,
+14.55,
+18.84,
+24.09
+]
+}
 },
 {
 "id": "manha_05",
@@ -76,7 +123,26 @@
 "E, se eu tiver que esperar, que eu espere em paz, sabendo que tu não te atrasas.",
 "Em nome de Jesus, amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.69,
+10.17,
+12.51,
+17.26,
+20.31,
+26.57
+],
+"mulher": [
+1.8,
+6.28,
+11.09,
+13.99,
+18.92,
+22.29,
+28.12
+]
+}
 },
 {
 "id": "manha_06",
@@ -93,7 +159,18 @@
 "Faz da nossa casa um lugar onde tu gostas de morar.",
 "Em nome de Jesus, amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.88,
+11.14,
+13.3,
+15.52,
+18.51,
+23.68,
+27.16
+]
+}
 },
 {
 "id": "manha_07",
@@ -109,7 +186,26 @@
 "Diz isso de novo ao meu coração.",
 "Contigo, eu dou mais um passo. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.63,
+10.84,
+13.67,
+16.31,
+21.85,
+24.6
+],
+"mulher": [
+1.8,
+5.92,
+11.32,
+14.3,
+17.42,
+22.95,
+26.14
+]
+}
 },
 {
 "id": "manha_08",
@@ -125,7 +221,26 @@
 "Ensina-me a ser grato pelo que eu tenho enquanto espero pelo que ainda falta.",
 "Em nome de Jesus, amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+6.88,
+12.02,
+17.09,
+20.13,
+22.41,
+26.83
+],
+"mulher": [
+1.8,
+7.0,
+11.91,
+17.02,
+20.31,
+22.89,
+27.53
+]
+}
 },
 {
 "id": "manha_09",
@@ -139,7 +254,22 @@
 "Se eu ainda procuro emprego, sustenta a minha esperança e guia os meus passos até a porta certa.",
 "Que o cansaço de hoje tenha sentido, e que eu volte para casa em paz. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.33,
+8.66,
+13.9,
+19.94
+],
+"mulher": [
+1.8,
+5.41,
+8.85,
+14.51,
+20.81
+]
+}
 },
 {
 "id": "manha_10",
@@ -155,7 +285,26 @@
 "Só fica perto de mim.",
 "Isso já me basta para começar o dia. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+8.04,
+11.3,
+14.82,
+19.49,
+23.2,
+25.31
+],
+"mulher": [
+1.8,
+8.48,
+12.06,
+16.04,
+21.04,
+24.88,
+27.28
+]
+}
 },
 {
 "id": "manha_11",
@@ -171,7 +320,26 @@
 "De quem terei medo?",
 "Em nome de Jesus, amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.51,
+10.33,
+16.85,
+22.05,
+25.26,
+27.02
+],
+"mulher": [
+1.8,
+5.57,
+10.85,
+17.58,
+22.65,
+25.89,
+28.0
+]
+}
 },
 {
 "id": "manha_12",
@@ -187,7 +355,26 @@
 "Que eu não perca a beleza deste dia por causa de um problema que talvez nem aconteça.",
 "Eu escolho viver um dia de cada vez, com a tua graça. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+6.83,
+9.82,
+12.3,
+15.45,
+19.31,
+24.21
+],
+"mulher": [
+1.8,
+6.74,
+10.23,
+12.93,
+16.33,
+20.38,
+25.77
+]
+}
 },
 {
 "id": "manha_13",
@@ -204,7 +391,28 @@
 "Usa a minha vida do jeito que ela é.",
 "Em nome de Jesus, amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+4.71,
+6.72,
+10.18,
+14.16,
+19.93,
+24.02,
+26.83
+],
+"mulher": [
+1.8,
+5.29,
+7.38,
+11.16,
+15.68,
+21.34,
+25.68,
+28.79
+]
+}
 },
 {
 "id": "manha_14",
@@ -220,7 +428,26 @@
 "Ele é presente teu.",
 "Em nome de Jesus, amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.74,
+9.58,
+15.29,
+20.15,
+24.83,
+26.74
+],
+"mulher": [
+1.8,
+5.81,
+9.72,
+14.81,
+20.07,
+24.75,
+26.88
+]
+}
 },
 {
 "id": "manha_15",
@@ -236,7 +463,26 @@
 "Coloca perto de mim alguém com quem eu possa conversar.",
 "E me lembra, bem baixinho, que tu não desististe de mim. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.21,
+9.15,
+12.06,
+16.88,
+21.55,
+25.45
+],
+"mulher": [
+1.8,
+5.51,
+9.38,
+12.46,
+17.41,
+22.16,
+26.12
+]
+}
 },
 {
 "id": "manha_16",
@@ -253,7 +499,28 @@
 "A tua Palavra promete sabedoria a quem pede, e eu estou pedindo.",
 "Em nome de Jesus, amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.75,
+10.78,
+14.22,
+16.98,
+19.55,
+23.59,
+27.93
+],
+"mulher": [
+1.8,
+5.99,
+11.32,
+15.01,
+17.9,
+20.91,
+25.02,
+29.81
+]
+}
 },
 {
 "id": "manha_17",
@@ -268,7 +535,24 @@
 "Que quem me encontrar hoje sinta um pouco da tua calma.",
 "Tu és a minha paz no meio da pressa. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.93,
+8.61,
+12.28,
+19.24,
+22.75
+],
+"mulher": [
+1.8,
+6.15,
+9.19,
+13.54,
+20.54,
+24.35
+]
+}
 },
 {
 "id": "manha_18",
@@ -284,7 +568,17 @@
 "Que eles aprendam sobre ti mais pelo meu jeito de viver do que pelos meus conselhos.",
 "Em nome de Jesus, amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+6.56,
+9.43,
+11.8,
+16.98,
+21.41,
+26.34
+]
+}
 },
 {
 "id": "manha_19",
@@ -300,7 +594,17 @@
 "Bondade e misericórdia me seguirão.",
 "É assim que eu quero viver hoje. Amém."
 ],
-"tempos": {}
+"tempos": {
+"mulher": [
+1.8,
+6.41,
+9.37,
+15.75,
+18.24,
+24.57,
+27.82
+]
+}
 },
 {
 "id": "manha_20",
@@ -317,7 +621,18 @@
 "Obrigado por não te cansares de mim.",
 "Em nome de Jesus, amém."
 ],
-"tempos": {}
+"tempos": {
+"mulher": [
+1.8,
+6.35,
+10.09,
+15.59,
+20.95,
+25.72,
+28.47,
+31.42
+]
+}
 },
 {
 "id": "manha_21",
@@ -333,7 +648,26 @@
 "Cura a nossa divisão.",
 "E que a mudança que eu peço comece pelo meu jeito de tratar o meu vizinho. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.21,
+10.23,
+12.48,
+16.25,
+20.97,
+23.1
+],
+"mulher": [
+1.8,
+5.39,
+11.95,
+14.7,
+18.71,
+23.32,
+25.68
+]
+}
 },
 {
 "id": "manha_22",
@@ -349,7 +683,17 @@
 "Isso é suficiente.",
 "Em nome de Jesus, amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+8.28,
+10.61,
+13.48,
+16.21,
+23.91,
+26.02
+]
+}
 },
 {
 "id": "manha_23",
@@ -364,7 +708,16 @@
 "E, quando tu falares, dá-me a coragem de obedecer, mesmo que seja num detalhe pequeno.",
 "Eu deixo a porta aberta. Podes entrar. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.02,
+12.34,
+14.8,
+19.65,
+26.26
+]
+}
 },
 {
 "id": "manha_24",
@@ -379,7 +732,24 @@
 "Mesmo com lutas, eu tenho motivos, porque tu estás comigo.",
 "A alegria do Senhor é a minha força. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+6.65,
+12.59,
+15.52,
+19.94,
+24.71
+],
+"mulher": [
+1.8,
+7.22,
+13.06,
+16.19,
+20.48,
+25.04
+]
+}
 },
 {
 "id": "manha_25",
@@ -396,7 +766,28 @@
 "Dá-me sabedoria para colocar limites sem colocar ódio.",
 "E, se eu for a pessoa difícil de alguém, perdoa-me e ensina-me a mudar. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.41,
+7.9,
+11.0,
+14.08,
+16.51,
+20.28,
+24.05
+],
+"mulher": [
+1.8,
+5.72,
+8.42,
+12.01,
+14.5,
+17.42,
+21.6,
+25.89
+]
+}
 },
 {
 "id": "manha_26",
@@ -411,7 +802,16 @@
 "Que no fim eu possa olhar para trás e dizer: até aqui o Senhor me ajudou.",
 "Em nome de Jesus, amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+9.51,
+14.08,
+17.88,
+21.7,
+26.64
+]
+}
 },
 {
 "id": "manha_27",
@@ -427,7 +827,26 @@
 "Livra-me de desistir por medo do que os outros vão dizer.",
 "O meu futuro está seguro contigo. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.92,
+9.08,
+11.83,
+16.61,
+21.42,
+25.14
+],
+"mulher": [
+1.8,
+6.19,
+9.51,
+12.47,
+17.55,
+22.84,
+26.81
+]
+}
 },
 {
 "id": "manha_28",
@@ -444,7 +863,28 @@
 "Levanta a minha cabeça.",
 "Que eu vá até onde eu consigo, e que tu me leves o resto do caminho. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.55,
+7.66,
+10.51,
+15.83,
+18.81,
+21.96,
+24.12
+],
+"mulher": [
+1.8,
+5.14,
+7.72,
+11.06,
+16.73,
+20.22,
+23.75,
+26.31
+]
+}
 },
 {
 "id": "manha_29",
@@ -461,7 +901,18 @@
 "E que a última também seja.",
 "Em nome de Jesus, amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.39,
+8.71,
+11.95,
+16.41,
+21.06,
+24.2,
+26.45
+]
+}
 },
 {
 "id": "manha_30",
@@ -478,7 +929,28 @@
 "Vamos juntos, Senhor.",
 "Eu estou pronto. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.53,
+7.62,
+14.92,
+17.47,
+20.24,
+25.31,
+27.94
+],
+"mulher": [
+1.8,
+5.84,
+8.08,
+14.63,
+17.42,
+20.42,
+25.49,
+28.04
+]
+}
 },
 {
 "id": "noite_01",
@@ -493,7 +965,24 @@
 "Guarda a minha casa, acalma a minha respiração e enche este quarto com a tua paz.",
 "Em nome de Jesus, amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+6.52,
+9.26,
+18.31,
+20.53,
+26.07
+],
+"mulher": [
+1.8,
+6.94,
+9.54,
+19.15,
+21.53,
+27.04
+]
+}
 },
 {
 "id": "noite_02",
@@ -507,7 +996,22 @@
 "Põe os teus anjos ao redor da nossa casa.",
 "E, se eu acordar de madrugada, que o meu primeiro pensamento seja que tu estás aqui. Boa noite, Pai. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+8.41,
+12.29,
+16.8,
+19.78
+],
+"mulher": [
+1.8,
+8.23,
+12.75,
+16.89,
+20.28
+]
+}
 },
 {
 "id": "noite_03",
@@ -522,7 +1026,16 @@
 "Lava o meu coração, para que amanhã ele acorde limpo.",
 "Em nome de Jesus, amém."
 ],
-"tempos": {}
+"tempos": {
+"mulher": [
+1.8,
+7.69,
+15.5,
+20.2,
+23.35,
+32.87
+]
+}
 },
 {
 "id": "noite_04",
@@ -538,7 +1051,17 @@
 "Obrigado, Senhor.",
 "Que eu durma com gratidão. Amém."
 ],
-"tempos": {}
+"tempos": {
+"mulher": [
+1.8,
+6.55,
+12.43,
+17.7,
+20.57,
+26.0,
+28.42
+]
+}
 },
 {
 "id": "noite_05",
@@ -553,7 +1076,24 @@
 "E, se amanhã eu puder ajudar alguém assim, não me deixes passar direto.",
 "Em nome de Jesus, amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+6.15,
+13.79,
+16.57,
+21.01,
+26.12
+],
+"mulher": [
+1.8,
+6.1,
+13.91,
+16.99,
+21.93,
+27.66
+]
+}
 },
 {
 "id": "noite_06",
@@ -568,7 +1108,16 @@
 "Amanhã a gente cuida do que for preciso.",
 "Agora é hora de dormir. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+6.92,
+11.67,
+16.7,
+26.24,
+29.26
+]
+}
 },
 {
 "id": "noite_07",
@@ -585,7 +1134,28 @@
 "Que esta casa seja tua, hoje e sempre.",
 "Em nome de Jesus, amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.46,
+9.55,
+14.15,
+18.3,
+22.03,
+26.25,
+29.6
+],
+"mulher": [
+1.8,
+5.52,
+9.44,
+13.74,
+17.99,
+21.8,
+26.22,
+29.79
+]
+}
 },
 {
 "id": "noite_08",
@@ -602,7 +1172,28 @@
 "O choro pode durar uma noite, mas a alegria vem pela manhã.",
 "Eu espero por ela contigo. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+4.93,
+7.64,
+11.79,
+16.12,
+18.41,
+21.49,
+26.12
+],
+"mulher": [
+1.8,
+5.43,
+8.41,
+12.75,
+17.5,
+20.16,
+23.6,
+28.13
+]
+}
 },
 {
 "id": "noite_09",
@@ -617,7 +1208,16 @@
 "Ensina-me a honrar a minha história e a ser cuidado para quem vem depois de mim.",
 "Em nome de Jesus, amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+6.77,
+11.63,
+15.91,
+19.98,
+24.74
+]
+}
 },
 {
 "id": "noite_10",
@@ -632,7 +1232,16 @@
 "Cobre também aqueles que eu amo, cada um pelo nome.",
 "Esta noite eu durmo debaixo da tua proteção. Amém."
 ],
-"tempos": {}
+"tempos": {
+"mulher": [
+1.8,
+6.14,
+11.6,
+17.6,
+20.03,
+24.16
+]
+}
 },
 {
 "id": "noite_11",
@@ -649,7 +1258,28 @@
 "Que alívio é saber disso.",
 "Boa noite, meu Deus. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+6.87,
+9.35,
+12.0,
+14.5,
+17.34,
+24.53,
+27.0
+],
+"mulher": [
+1.8,
+7.19,
+9.84,
+12.75,
+15.41,
+18.6,
+25.66,
+28.18
+]
+}
 },
 {
 "id": "noite_12",
@@ -664,7 +1294,16 @@
 "Guarda o que foi bom na minha memória e leva embora o que só faz peso.",
 "Eu fecho este dia nas tuas mãos. Amém."
 ],
-"tempos": {}
+"tempos": {
+"mulher": [
+1.8,
+6.5,
+10.25,
+15.33,
+20.32,
+24.95
+]
+}
 },
 {
 "id": "noite_13",
@@ -681,7 +1320,18 @@
 "Nós confiamos em ti.",
 "Em nome de Jesus, amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+6.12,
+9.01,
+13.91,
+17.76,
+21.65,
+25.03,
+27.19
+]
+}
 },
 {
 "id": "noite_14",
@@ -699,7 +1349,19 @@
 "Fica comigo neste silêncio, até o sono chegar.",
 "O teu amor é o meu lugar de descanso. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+4.75,
+7.63,
+10.19,
+13.48,
+17.48,
+19.63,
+22.58,
+26.28
+]
+}
 },
 {
 "id": "noite_15",
@@ -717,7 +1379,30 @@
 "Por isso eu durmo em paz.",
 "Em nome de Jesus, amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.22,
+9.08,
+10.95,
+15.2,
+18.2,
+22.97,
+25.34,
+27.66
+],
+"mulher": [
+1.8,
+5.43,
+9.52,
+11.68,
+16.42,
+19.71,
+24.88,
+27.26,
+29.79
+]
+}
 },
 {
 "id": "noite_16",
@@ -733,7 +1418,26 @@
 "Ensina a minha alma a lembrar.",
 "Obrigado por seres fiel até quando eu não sou. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+7.11,
+11.15,
+16.24,
+19.35,
+22.12,
+24.81
+],
+"mulher": [
+1.8,
+7.5,
+11.75,
+17.07,
+20.24,
+22.84,
+25.6
+]
+}
 },
 {
 "id": "noite_17",
@@ -749,7 +1453,26 @@
 "Abençoa essa pessoa esta noite.",
 "E faz em nós o que nós não conseguimos fazer. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.4,
+8.36,
+11.15,
+16.44,
+22.25,
+24.91
+],
+"mulher": [
+1.8,
+5.72,
+9.24,
+12.5,
+17.42,
+23.15,
+25.88
+]
+}
 },
 {
 "id": "noite_18",
@@ -765,7 +1488,26 @@
 "Fica comigo até amanhecer, Senhor.",
 "E, quando o sol nascer, que eu ainda te encontre perto. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.01,
+10.88,
+14.18,
+18.1,
+21.07,
+24.44
+],
+"mulher": [
+1.8,
+5.3,
+10.68,
+14.53,
+18.66,
+21.8,
+25.06
+]
+}
 },
 {
 "id": "noite_19",
@@ -780,7 +1522,24 @@
 "Que o sono desta noite seja presente das tuas mãos.",
 "Amanhã eu quero levantar voo como a águia, um pouco mais leve. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+6.59,
+11.39,
+14.7,
+18.84,
+22.22
+],
+"mulher": [
+1.8,
+6.76,
+12.19,
+16.12,
+21.0,
+24.99
+]
+}
 },
 {
 "id": "noite_20",
@@ -795,7 +1554,16 @@
 "E, se eu ando sem companhia, aproxima de mim gente sincera.",
 "Ninguém foi feito para caminhar só. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+6.12,
+10.06,
+12.7,
+20.57,
+24.99
+]
+}
 },
 {
 "id": "noite_21",
@@ -812,7 +1580,18 @@
 "E é nesta certeza que eu descanso.",
 "Em nome de Jesus, amém."
 ],
-"tempos": {}
+"tempos": {
+"mulher": [
+1.8,
+4.29,
+9.55,
+14.08,
+17.31,
+20.83,
+25.04,
+28.01
+]
+}
 },
 {
 "id": "noite_22",
@@ -828,7 +1607,26 @@
 "E sara a criança que ainda existe dentro de mim.",
 "Que todos nós durmamos no teu colo. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+7.28,
+11.0,
+15.17,
+17.51,
+20.71,
+23.94
+],
+"mulher": [
+1.8,
+7.25,
+11.42,
+16.16,
+18.76,
+22.53,
+26.21
+]
+}
 },
 {
 "id": "noite_23",
@@ -844,7 +1642,26 @@
 "Eu entrego a ti o que passou.",
 "E espero com alegria o que vem. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+6.88,
+10.31,
+13.02,
+17.17,
+23.1,
+25.35
+],
+"mulher": [
+1.8,
+6.81,
+10.45,
+13.51,
+18.08,
+24.74,
+27.37
+]
+}
 },
 {
 "id": "noite_24",
@@ -861,7 +1678,28 @@
 "Eu descanso na tua companhia.",
 "Em nome de Jesus, amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+7.63,
+11.22,
+13.53,
+16.24,
+19.8,
+24.17,
+26.68
+],
+"mulher": [
+1.8,
+6.94,
+10.92,
+13.38,
+16.35,
+19.71,
+25.31,
+28.04
+]
+}
 },
 {
 "id": "noite_25",
@@ -879,7 +1717,19 @@
 "Venha a nós o teu Reino, Senhor.",
 "Vem depressa, com a tua paz. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+6.55,
+10.77,
+13.31,
+15.72,
+17.77,
+20.74,
+25.01,
+28.06
+]
+}
 },
 {
 "id": "noite_26",
@@ -895,7 +1745,17 @@
 "Nada do que é entregue a ti se perde.",
 "Boa noite, Senhor. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.19,
+10.68,
+13.79,
+17.6,
+23.18,
+25.81
+]
+}
 },
 {
 "id": "noite_27",
@@ -911,7 +1771,17 @@
 "Diz ao vento dentro de mim: acalma-te.",
 "E, quando o barulho parar, que eu descubra que o tempo todo tu estavas aqui. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+6.26,
+8.74,
+11.42,
+14.94,
+19.51,
+23.12
+]
+}
 },
 {
 "id": "noite_28",
@@ -929,7 +1799,30 @@
 "O passado não é maior do que tu.",
 "Eu descanso em quem faz novas todas as coisas. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+6.99,
+9.03,
+13.47,
+15.51,
+18.28,
+21.19,
+25.29,
+27.87
+],
+"mulher": [
+1.8,
+7.5,
+9.77,
+14.73,
+16.99,
+20.07,
+23.17,
+27.32,
+30.18
+]
+}
 },
 {
 "id": "noite_29",
@@ -945,7 +1838,26 @@
 "Eu estou em casa.",
 "Eu posso descansar. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+8.94,
+11.37,
+15.22,
+19.43,
+23.8,
+25.7
+],
+"mulher": [
+1.8,
+8.55,
+10.7,
+14.77,
+19.42,
+24.38,
+26.32
+]
+}
 },
 {
 "id": "noite_30",
@@ -962,7 +1874,28 @@
 "E em cada momento, eu sou teu.",
 "Que a graça do Senhor repouse sobre nós. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+6.31,
+14.64,
+17.46,
+20.45,
+24.53,
+27.56,
+30.45
+],
+"mulher": [
+1.8,
+6.13,
+14.13,
+16.97,
+19.97,
+24.14,
+27.17,
+30.18
+]
+}
 },
 {
 "id": "paz_1",
@@ -979,7 +1912,28 @@
 "Jesus, tu disseste: a minha paz vos dou.",
 "Eu recebo essa paz agora. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+4.55,
+10.49,
+14.24,
+16.29,
+18.92,
+23.19,
+27.43
+],
+"mulher": [
+1.8,
+4.69,
+11.15,
+14.91,
+17.11,
+20.1,
+24.66,
+28.64
+]
+}
 },
 {
 "id": "paz_2",
@@ -994,7 +1948,16 @@
 "Que a minha casa, a minha mente e o meu sono sejam lugares da tua paz.",
 "Fica aqui, Senhor. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.81,
+9.52,
+12.78,
+19.23,
+24.25
+]
+}
 },
 {
 "id": "ansiedade_1",
@@ -1011,7 +1974,28 @@
 "O que eu não controlo, eu entrego.",
 "Fica comigo, uma respiração de cada vez. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.16,
+8.39,
+10.39,
+13.62,
+20.29,
+24.01,
+26.92
+],
+"mulher": [
+1.8,
+5.31,
+8.6,
+10.89,
+14.05,
+22.11,
+25.32,
+28.68
+]
+}
 },
 {
 "id": "ansiedade_2",
@@ -1028,7 +2012,18 @@
 "Tu cuidas de mim também através das pessoas.",
 "Acalma o meu coração. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+6.16,
+8.33,
+12.01,
+14.73,
+20.08,
+22.35,
+25.47
+]
+}
 },
 {
 "id": "medo_1",
@@ -1045,7 +2040,18 @@
 "Segura a minha mão direita, sustenta os meus passos e vai na frente.",
 "Contigo eu atravesso. Amém."
 ],
-"tempos": {}
+"tempos": {
+"mulher": [
+1.8,
+4.46,
+8.66,
+14.47,
+16.91,
+20.2,
+22.99,
+27.88
+]
+}
 },
 {
 "id": "medo_2",
@@ -1061,7 +2067,26 @@
 "Que eu enxergue o tamanho do meu Deus antes de medir o tamanho do meu problema.",
 "Eu confio em ti. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.54,
+10.92,
+13.79,
+15.78,
+20.09,
+24.2
+],
+"mulher": [
+1.8,
+5.64,
+11.09,
+14.17,
+16.35,
+21.02,
+25.68
+]
+}
 },
 {
 "id": "tristeza_1",
@@ -1078,7 +2103,28 @@
 "Coloca no meu caminho um abraço sincero.",
 "E, no tempo certo, devolve-me a alegria. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+4.71,
+8.28,
+11.34,
+15.49,
+19.88,
+24.46,
+27.54
+],
+"mulher": [
+1.8,
+5.1,
+8.85,
+11.07,
+15.77,
+20.9,
+25.3,
+28.27
+]
+}
 },
 {
 "id": "tristeza_2",
@@ -1093,7 +2139,24 @@
 "Se essa tristeza demorar, dá-me coragem para pedir ajuda.",
 "Eu não quero atravessar isso só. Tu és comigo. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+4.87,
+7.62,
+11.93,
+18.09,
+22.46
+],
+"mulher": [
+1.8,
+4.88,
+8.0,
+12.28,
+19.24,
+23.67
+]
+}
 },
 {
 "id": "cansaco_1",
@@ -1109,7 +2172,17 @@
 "Eu não sou uma máquina, sou teu filho.",
 "E, no teu colo, eu posso parar. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+10.45,
+13.61,
+17.08,
+19.69,
+26.18,
+29.32
+]
+}
 },
 {
 "id": "cansaco_2",
@@ -1125,7 +2198,17 @@
 "Que eu descanse sem me sentir em dívida com o mundo.",
 "E, quando eu me levantar, que seja no teu ritmo, e não no do desespero. Amém."
 ],
-"tempos": {}
+"tempos": {
+"mulher": [
+1.8,
+6.62,
+10.47,
+13.53,
+16.68,
+20.21,
+23.74
+]
+}
 },
 {
 "id": "forca_1",
@@ -1142,7 +2225,18 @@
 "Se hoje eu só conseguir dar um passo, que esse passo seja contigo.",
 "Isso já é vitória. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+4.95,
+10.4,
+13.32,
+15.37,
+19.28,
+22.72,
+27.25
+]
+}
 },
 {
 "id": "forca_2",
@@ -1159,7 +2253,18 @@
 "É deixar que tu me levantes todas as vezes.",
 "Levanta-me, Senhor. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.71,
+10.13,
+12.55,
+15.89,
+20.73,
+23.28,
+26.58
+]
+}
 },
 {
 "id": "fe_1",
@@ -1175,7 +2280,26 @@
 "Quando eu tiver perguntas, que eu as faça a ti, e não longe de ti.",
 "Caminha comigo até a dúvida virar encontro. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+6.88,
+9.46,
+11.94,
+15.22,
+19.01,
+23.78
+],
+"mulher": [
+1.8,
+7.5,
+10.48,
+13.16,
+16.35,
+20.44,
+25.83
+]
+}
 },
 {
 "id": "fe_2",
@@ -1192,7 +2316,28 @@
 "Abre a tua Palavra para mim e fala ao meu coração.",
 "Que a minha fé tenha raízes, e não apenas emoção. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.41,
+10.28,
+13.15,
+18.36,
+20.54,
+22.77,
+26.48
+],
+"mulher": [
+1.8,
+5.64,
+10.86,
+14.17,
+19.01,
+21.36,
+23.61,
+27.61
+]
+}
 },
 {
 "id": "trabalho_1",
@@ -1208,7 +2353,17 @@
 "Enquanto isso, multiplica o que temos e dá-me criatividade para buscar o sustento com honestidade.",
 "Eu entrego a ti o meu caminho. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.48,
+10.65,
+13.48,
+16.15,
+21.59,
+27.52
+]
+}
 },
 {
 "id": "trabalho_2",
@@ -1223,7 +2378,16 @@
 "Que eu cresça sem pisar em ninguém.",
 "E que, no fim do dia, eu ainda tenha energia e carinho para quem me espera em casa. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.53,
+10.0,
+14.27,
+17.55,
+20.06
+]
+}
 },
 {
 "id": "dinheiro_1",
@@ -1239,7 +2403,17 @@
 "Tu cuidas dos passarinhos.",
 "Eu creio que também cuidas de nós. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+4.79,
+7.77,
+12.8,
+19.69,
+24.28,
+26.73
+]
+}
 },
 {
 "id": "dinheiro_2",
@@ -1254,7 +2428,24 @@
 "Meu Deus suprirá as nossas necessidades.",
 "Eu trabalho, eu planejo e eu descanso nessa promessa. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+7.02,
+11.39,
+14.1,
+18.5,
+21.81
+],
+"mulher": [
+1.8,
+7.27,
+11.99,
+15.12,
+20.26,
+23.67
+]
+}
 },
 {
 "id": "familia_1",
@@ -1270,7 +2461,26 @@
 "Que o perdão entre pela nossa porta antes da mágoa criar raiz.",
 "Eu e a minha casa serviremos ao Senhor. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+4.86,
+8.62,
+12.51,
+15.28,
+20.85,
+24.76
+],
+"mulher": [
+1.8,
+4.78,
+8.48,
+12.72,
+15.67,
+21.83,
+26.14
+]
+}
 },
 {
 "id": "familia_2",
@@ -1285,9 +2495,30 @@
 "Livra do vício, da violência e das más escolhas.",
 "Dá saudade boa de voltar para casa.",
 "E prepara-me para receber sem cobrar, como aquele pai que correu para abraçar o filho.",
-"Une o que se separou. Amém."
+"Une de novo quem se afastou. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.2,
+8.8,
+12.73,
+15.05,
+18.94,
+21.9,
+27.41
+],
+"mulher": [
+1.8,
+5.65,
+9.31,
+13.38,
+15.8,
+19.99,
+23.16,
+28.93
+]
+}
 },
 {
 "id": "relacionamento_1",
@@ -1303,7 +2534,26 @@
 "Que o nosso amor seja um lugar seguro para os dois.",
 "E que tu sejas a corda de três dobras que não se rompe fácil. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+6.11,
+9.42,
+12.06,
+17.08,
+21.2,
+24.58
+],
+"mulher": [
+1.8,
+6.28,
+10.12,
+12.86,
+18.27,
+22.13,
+25.9
+]
+}
 },
 {
 "id": "relacionamento_2",
@@ -1318,7 +2568,24 @@
 "Se eu espero por alguém, que eu espere sem desespero e sem me diminuir.",
 "Que eu saiba o meu valor em ti antes de procurá-lo nos braços de outra pessoa. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.61,
+9.69,
+14.86,
+17.46,
+22.08
+],
+"mulher": [
+1.8,
+5.32,
+9.52,
+15.12,
+18.14,
+23.28
+]
+}
 },
 {
 "id": "perdao_1",
@@ -1335,7 +2602,18 @@
 "Guarda-me com sabedoria e limites.",
 "E liberta o meu coração da amargura. Amém."
 ],
-"tempos": {}
+"tempos": {
+"mulher": [
+1.8,
+6.75,
+10.45,
+13.51,
+16.32,
+19.86,
+24.17,
+27.06
+]
+}
 },
 {
 "id": "perdao_2",
@@ -1351,7 +2629,17 @@
 "E ajuda-me a receber o teu perdão, sem me castigar outra vez pelo que tu já perdoaste.",
 "Cria em mim um coração puro. Amém."
 ],
-"tempos": {}
+"tempos": {
+"mulher": [
+1.8,
+6.67,
+10.55,
+14.75,
+16.95,
+21.99,
+27.52
+]
+}
 },
 {
 "id": "recomeco_1",
@@ -1367,7 +2655,17 @@
 "Que eu não compare o meu começo com o meio do caminho dos outros.",
 "Vamos de novo, Senhor. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+6.43,
+9.62,
+14.23,
+17.3,
+21.67,
+25.41
+]
+}
 },
 {
 "id": "recomeco_2",
@@ -1383,7 +2681,17 @@
 "Que o meu passado vire testemunho, e não prisão.",
 "Eu aceito recomeçar hoje, do ponto em que eu estou, com o que eu tenho e contigo ao meu lado. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+6.74,
+11.4,
+13.55,
+16.18,
+18.65,
+22.28
+]
+}
 },
 {
 "id": "esperanca_1",
@@ -1399,7 +2707,17 @@
 "Sopra vida outra vez nos meus ossos secos.",
 "Eu ainda espero em ti. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+8.27,
+11.24,
+17.45,
+19.47,
+24.08,
+27.41
+]
+}
 },
 {
 "id": "esperanca_2",
@@ -1415,7 +2733,26 @@
 "Tu ainda não terminaste a minha história.",
 "Eu fico aqui, contigo, até clarear. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.05,
+7.93,
+13.0,
+20.33,
+24.14,
+26.9
+],
+"mulher": [
+1.8,
+5.33,
+8.66,
+13.7,
+20.46,
+24.45,
+27.58
+]
+}
 },
 {
 "id": "decisao_1",
@@ -1431,7 +2768,17 @@
 "Dá-me conselheiros sinceros e um coração em paz.",
 "E, quando eu decidir, caminha comigo. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+4.87,
+8.21,
+15.36,
+19.39,
+22.33,
+26.05
+]
+}
 },
 {
 "id": "decisao_2",
@@ -1446,7 +2793,24 @@
 "Se for para ir, dá-me coragem.",
 "E, se eu errar, que eu lembre que tu sabes me encontrar em qualquer estrada. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+8.0,
+10.55,
+15.57,
+18.9,
+22.09
+],
+"mulher": [
+1.8,
+8.8,
+11.44,
+16.81,
+23.14,
+26.48
+]
+}
 },
 {
 "id": "proposito_1",
@@ -1461,7 +2825,24 @@
 "Usa-me nas coisas simples: um cuidado, uma escuta, um trabalho bem feito.",
 "Que eu pare de procurar aplauso e comece a servir com alegria. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.39,
+8.87,
+13.56,
+17.76,
+23.06
+],
+"mulher": [
+1.8,
+5.62,
+9.37,
+14.47,
+17.58,
+23.42
+]
+}
 },
 {
 "id": "proposito_2",
@@ -1477,7 +2858,26 @@
 "Que a minha vida, mesmo discreta, aponte para o teu amor.",
 "E que hoje eu seja fiel no pouco. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+7.76,
+10.77,
+14.84,
+18.67,
+21.57,
+25.96
+],
+"mulher": [
+1.8,
+7.67,
+11.05,
+15.45,
+19.79,
+22.97,
+27.24
+]
+}
 },
 {
 "id": "solidao_1",
@@ -1494,7 +2894,18 @@
 "Aproxima de mim pessoas boas.",
 "Eu não nasci para caminhar só. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+4.89,
+8.95,
+11.23,
+14.84,
+17.03,
+23.43,
+25.97
+]
+}
 },
 {
 "id": "solidao_2",
@@ -1510,7 +2921,26 @@
 "Talvez ela more aqui perto e também esteja esperando.",
 "Jesus, tu me chamaste de amigo. Obrigado. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+6.88,
+8.76,
+14.68,
+18.01,
+23.19,
+27.59
+],
+"mulher": [
+1.8,
+6.66,
+8.65,
+14.66,
+18.0,
+23.03,
+26.9
+]
+}
 },
 {
 "id": "amor_sofrimento_1",
@@ -1526,7 +2956,26 @@
 "O amor que eu dei não foi em vão.",
 "E eu continuo sendo muito amado por ti. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+4.63,
+9.41,
+15.15,
+18.39,
+21.79,
+24.27
+],
+"mulher": [
+1.8,
+5.27,
+9.89,
+16.33,
+19.7,
+23.61,
+26.53
+]
+}
 },
 {
 "id": "amor_sofrimento_2",
@@ -1541,7 +2990,16 @@
 "Que eu não tenha pressa de preencher o vazio com qualquer coisa.",
 "Com o tempo e contigo, eu vou voltar a sorrir. Eu creio nisso. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.14,
+11.21,
+13.87,
+19.45,
+23.24
+]
+}
 },
 {
 "id": "fase_dificil_1",
@@ -1557,7 +3015,17 @@
 "No mundo teremos aflições, mas tu venceste o mundo.",
 "Eu me seguro em ti. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+7.49,
+10.8,
+13.47,
+15.9,
+21.73,
+25.64
+]
+}
 },
 {
 "id": "fase_dificil_2",
@@ -1572,7 +3040,24 @@
 "Mostra-me o que resolver primeiro.",
 "E, quando isso terminar, que eu saia mais humano e mais perto de ti. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+7.01,
+13.41,
+17.11,
+21.7,
+24.37
+],
+"mulher": [
+1.8,
+6.96,
+12.81,
+16.95,
+21.78,
+25.15
+]
+}
 },
 {
 "id": "luto_1",
@@ -1588,7 +3073,17 @@
 "Guarda em mim as lembranças boas.",
 "E sustenta a minha esperança na vida que não termina. Amém."
 ],
-"tempos": {}
+"tempos": {
+"mulher": [
+1.8,
+4.63,
+10.2,
+16.28,
+19.07,
+23.2,
+26.3
+]
+}
 },
 {
 "id": "luto_2",
@@ -1604,7 +3099,17 @@
 "Tu prometeste enxugar dos olhos toda lágrima.",
 "Nós esperamos por esse dia. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+7.54,
+9.75,
+13.18,
+17.86,
+21.68,
+25.03
+]
+}
 },
 {
 "id": "gratidao_1",
@@ -1620,7 +3125,17 @@
 "Que a gratidão mude o meu olhar, a minha voz e o meu dia.",
 "Tudo o que eu tenho de bom vem de ti. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+5.05,
+6.93,
+13.19,
+17.52,
+22.28,
+26.36
+]
+}
 },
 {
 "id": "gratidao_2",
@@ -1637,7 +3152,28 @@
 "Este é o dia que o Senhor fez.",
 "Eu me alegro nele. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+4.66,
+9.27,
+13.1,
+17.33,
+20.09,
+27.12,
+29.46
+],
+"mulher": [
+1.8,
+4.45,
+9.31,
+13.3,
+17.37,
+20.53,
+27.14,
+29.88
+]
+}
 },
 {
 "id": "aproximar_de_deus_1",
@@ -1655,7 +3191,30 @@
 "Chegai-vos a Deus, e ele se chegará a vós.",
 "Eu estou chegando, Senhor. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+4.54,
+9.7,
+12.18,
+15.22,
+18.8,
+21.3,
+25.08,
+28.78
+],
+"mulher": [
+1.8,
+4.32,
+9.45,
+11.93,
+15.0,
+18.5,
+21.55,
+25.51,
+29.47
+]
+}
 },
 {
 "id": "aproximar_de_deus_2",
@@ -1671,6 +3230,25 @@
 "Eu não quero apenas saber coisas sobre ti.",
 "Eu quero te conhecer. Fica perto. Amém."
 ],
-"tempos": {}
+"tempos": {
+"homem": [
+1.8,
+7.51,
+10.9,
+13.19,
+17.23,
+22.04,
+24.89
+],
+"mulher": [
+1.8,
+7.28,
+10.89,
+13.38,
+17.45,
+22.55,
+25.77
+]
+}
 }
 ]

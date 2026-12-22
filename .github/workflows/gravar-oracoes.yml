@@ -1,9 +1,9 @@
 name: Gravar orações
 on:
   push:
-    branches: [ vozes/oracoes ]
+    branches: [ vozes/consertos ]
 concurrency:
-  group: oracoes
+  group: consertos
   cancel-in-progress: true
 permissions:
   contents: write
@@ -17,10 +17,7 @@ jobs:
       matrix:
         include:
           - { voz: homem, parte: 0 }
-          - { voz: mulher, parte: 2 }
-          - { voz: mulher, parte: 3 }
-          - { voz: mulher, parte: 5 }
-          - { voz: mulher, parte: 6 }
+          - { voz: mulher, parte: 0 }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -42,9 +39,7 @@ jobs:
     steps:
       - uses: actions/download-artifact@v4
         with: { path: saida, merge-multiple: true }
-      - uses: actions/download-artifact@v4
-        with: { path: saida, merge-multiple: true, run-id: '51165711441', github-token: '${{ github.token }}' }
       - run: |
-          cd saida && git init -q -b audio/oracoes && git add .
+          cd saida && git init -q -b audio/consertos && git add .
           git -c user.name=robo -c user.email=robo@users.noreply.github.com commit -qm "Orações gravadas"
-          git push -f https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} audio/oracoes
+          git push -f https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} audio/consertos

@@ -17,17 +17,14 @@ for o in json.load(open("assets/oracoes.json")):
     fila.append(("oracoes", o["id"], o["frases"], mus))
 for tema, ms in json.load(open("assets/palavras_conforto.json"))["mensagens"].items():
     for i, m in enumerate(ms): fila.append(("conforto", f"{tema}_{i}", sent(m), None))
-# reparte por tamanho para as máquinas terminarem juntas
-carga = [0] * total; minha = []
-for f in sorted(fila, key=lambda f: -sum(map(len, f[2]))):
-    k = carga.index(min(carga)); carga[k] += sum(map(len, f[2])) + 20
-    if k == parte: minha.append(f)
+REFAZER = {"homem": ["noite_28", "manha_22", "familia_2:oracoes", "noite_24"], "mulher": ["familia_2:oracoes", "forca_1:conforto", "perdao_3"]}[nome]
+minha = [(t, i, [x.replace("dEle", "dele") for x in f], m) for t, i, f, m in fila if i in REFAZER or f"{i}:{t}" in REFAZER]
 v = Voz(nome, leve="bf16"); t0 = time.time(); seg = 0
 for tipo, id, frases, mus in minha:
     os.makedirs(f"saida/{tipo}/{nome}", exist_ok=True); os.makedirs(f"saida/tempos/{nome}", exist_ok=True)
     aud, notas = [], []
     for k in range(0, len(frases), 4):
-        a, n = v.falar(frases[k:k + 4], minimo=.93); aud += a; notas += n
+        a, n = v.falar(frases[k:k + 4], minimo=.985, tentativas=7); aud += a; notas += n
     gc.collect()
     ini, gap, fim = (1.8, .75, 4) if mus else (.2, .45, .4)
     sil = lambda s: np.zeros(int(v.sr * s), np.float32)
