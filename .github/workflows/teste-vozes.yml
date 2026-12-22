@@ -12,19 +12,18 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { modelo: '1.7B', leve: tudo }
-          - { modelo: '1.7B', leve: talker }
-          - { modelo: '1.7B', leve: 'nao' }
-          - { modelo: '0.6B', leve: talker }
+          - { modelo: '1.7B', leve: bf16 }
+          - { modelo: '0.6B', leve: bf16 }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.11' }
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox libsndfile1
+          sudo fallocate -l 12G /mnt/sw && sudo chmod 600 /mnt/sw && sudo mkswap /mnt/sw && sudo swapon /mnt/sw
           pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q qwen-tts soundfile faster-whisper num2words
-      - run: lscpu | grep -E "Model name|vnni|amx" | cut -c1-90; python ferramentas/voz/bench.py mulher ${{ matrix.modelo }} ${{ matrix.leve }} 2>&1
+      - run: export MALLOC_ARENA_MAX=2 PYTHONUNBUFFERED=1; free -g; (while sleep 20; do free -m | sed -n 2p; done) & lscpu | grep -E "Model name|vnni|amx" | cut -c1-90; python ferramentas/voz/bench.py mulher ${{ matrix.modelo }} ${{ matrix.leve }}
       - uses: actions/upload-artifact@v4
         with: { name: "bench-${{ matrix.modelo }}-${{ matrix.leve }}", path: saida }
   juntar:

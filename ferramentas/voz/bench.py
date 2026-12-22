@@ -13,9 +13,10 @@ import resource
 leve = sys.argv[3] if sys.argv[3] != "nao" else False
 v = Voz(nome, modelo, leve=leve); os.makedirs("saida", exist_ok=True)
 T.sort(key=len)
-for lote in (6, 12):
+for lote in (4, 6, 12):
     t = time.time(); a = []
     for i in range(0, 12, lote): a += v._gera(T[i:i + lote])
     g = time.time() - t; d = sum(map(len, a)) / v.sr; t = time.time(); n = [v.nota(x, y) for x, y in zip(a, T)]
+    import gc; gc.collect()
     print(f"RESULTADO {nome} {modelo} leve={leve} lote={lote}: {d:.1f}s em {g:.1f}s (x{g/d:.2f}) conferir {time.time()-t:.0f}s mem {resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1e6:.1f}GB notas {[round(x[0],2) for x in n]}", flush=True)
     sf.write(f"saida/{nome}_{modelo}_{leve}_{lote}.wav", np.concatenate([np.r_[x, np.zeros(int(v.sr * .6), np.float32)] for x in a]), v.sr)
