@@ -91,6 +91,13 @@ class AppLocalStore {
     await _settingsBox.put('chaptersRead', set.toList());
   }
 
+  /// Voz das narrações: "homem" ou "mulher".
+  String readVoice() => (_settingsBox.get('voice') as String?) ?? 'homem';
+
+  Future<void> writeVoice(String value) async {
+    await _settingsBox.put('voice', value);
+  }
+
   /// Fundo da leitura: "escuro", "sepia" ou "claro".
   String readPaper() => (_settingsBox.get('paper') as String?) ?? 'escuro';
 

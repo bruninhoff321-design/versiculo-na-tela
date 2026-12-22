@@ -44,6 +44,9 @@ class NarrationService {
   /// Avisado quando um áudio chega ao fim sozinho.
   void Function(String id)? onFinished;
 
+  /// Voz escolhida: "homem" ou "mulher".
+  final ValueNotifier<String> voice = ValueNotifier<String>('homem');
+
   double speed = 1.0;
   bool _attached = false;
   int _request = 0;
@@ -81,16 +84,18 @@ class NarrationService {
   Future<void> togglePrayer(Prayer prayer) => _toggle(
         'oracao:${prayer.id}',
         () async => (
-          AudioSource.asset('assets/oracoes/${prayer.id}.m4a',
+          AudioSource.asset(
+              'assets/oracoes/${voice.value}/${prayer.id}.m4a',
               tag: _tag(prayer.id, prayer.title)) as AudioSource,
-          prayer.times,
+          prayer.timesFor(voice.value),
         ),
       );
 
   Future<void> toggleComfort(String theme, int index) => _toggle(
         'conforto:$theme.$index',
         () async => (
-          AudioSource.asset('assets/conforto/${theme}_$index.m4a',
+          AudioSource.asset(
+              'assets/conforto/${voice.value}/${theme}_$index.m4a',
               tag: _tag('conforto-$theme-$index', 'Palavra de conforto'))
               as AudioSource,
           const <double>[],
@@ -132,6 +137,13 @@ class NarrationService {
   Future<void> seekToPart(int index) async {
     if (index < 0 || index >= _times.length) return;
     await _player.seek(Duration(milliseconds: (_times[index] * 1000).round()));
+  }
+
+  /// Troca a voz; vale a partir do próximo áudio.
+  Future<void> setVoice(String value) async {
+    if (voice.value == value) return;
+    await stop();
+    voice.value = value;
   }
 
   Future<void> setSpeed(double value) async {
@@ -197,24 +209,34 @@ class NarrationService {
 
   /// Áudio do capítulo e o início de cada versículo (o último valor é o fim).
   Future<(File, List<double>)> _chapterAudio(String abbr, int chapter) async {
+    final other = voice.value == 'homem' ? 'mulher' : 'homem';
+    try {
+      return await _chapterIn(voice.value, abbr, chapter);
+    } on _Unavailable {
+      // Ainda não gravado nesta voz: usa a outra.
+      return _chapterIn(other, abbr, chapter);
+    }
+  }
+
+  Future<(File, List<double>)> _chapterIn(
+      String voice, String abbr, int chapter) async {
     final folder = await _folder();
-    final times = await _download(folder, abbr, 'tempos-$abbr.json');
-    final audio = await _download(folder, abbr, '$abbr.$chapter.m4a');
-    final json = jsonDecode(await times.readAsString()) as Map<String, dynamic>;
-    final list = json['$chapter'] as List?;
-    if (list == null) throw const _Unavailable();
+    final tag = 'audio-$voice-$abbr';
+    final times = await _download(folder, tag, '$abbr.$chapter.json');
+    final audio = await _download(folder, tag, '$abbr.$chapter.m4a');
+    final list = jsonDecode(await times.readAsString()) as List;
     return (audio, [for (final t in list) (t as num).toDouble()]);
   }
 
-  Future<File> _download(Directory folder, String abbr, String name) async {
-    final file = File('${folder.path}/$name');
+  Future<File> _download(Directory folder, String tag, String name) async {
+    final file = File('${folder.path}/$tag-$name');
     if (await file.exists()) return file;
     final client = HttpClient()
       ..connectionTimeout = const Duration(seconds: 15);
     final partial = File('${file.path}.$_request.part');
     try {
       final request =
-          await client.getUrl(Uri.parse('$_baseUrl/audio-$abbr/$name'));
+          await client.getUrl(Uri.parse('$_baseUrl/$tag/$name'));
       final response =
           await request.close().timeout(const Duration(seconds: 30));
       if (response.statusCode == 404) throw const _Unavailable();

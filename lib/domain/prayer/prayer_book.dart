@@ -1,4 +1,4 @@
-/// Uma oração inteira, já gravada em áudio (assets/oracoes/<id>.m4a).
+/// Uma oração inteira, já gravada em áudio (assets/oracoes/<voz>/<id>.m4a).
 class Prayer {
   final String id;
   final String period; // "manha", "noite" ou "qualquer"
@@ -6,8 +6,10 @@ class Prayer {
   final String title;
   final List<String> sentences;
 
-  /// Segundo do áudio em que cada frase começa.
-  final List<double> times;
+  /// Por voz, o segundo do áudio em que cada frase começa.
+  final Map<String, List<double>> times;
+
+  List<double> timesFor(String voice) => times[voice] ?? const [];
 
   const Prayer({
     required this.id,
@@ -15,7 +17,7 @@ class Prayer {
     required this.title,
     required this.sentences,
     this.theme,
-    this.times = const [],
+    this.times = const {},
   });
 
   factory Prayer.fromJson(Map<String, dynamic> json) => Prayer(
@@ -24,10 +26,12 @@ class Prayer {
         theme: json['tema'] as String?,
         title: json['titulo'] as String,
         sentences: (json['frases'] as List).cast<String>(),
-        times: [
-          for (final t in (json['tempos'] as List? ?? const []))
-            (t as num).toDouble(),
-        ],
+        times: {
+          for (final entry in (json['tempos'] as Map? ?? const {}).entries)
+            entry.key as String: [
+              for (final t in entry.value as List) (t as num).toDouble(),
+            ],
+        },
       );
 }
 

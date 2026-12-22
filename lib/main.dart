@@ -5,6 +5,7 @@ import 'package:just_audio_background/just_audio_background.dart';
 import 'package:provider/provider.dart';
 
 import 'app.dart';
+import 'data/audio/narration_service.dart';
 import 'data/local/app_local_store.dart';
 import 'data/notifications/notification_service.dart';
 import 'data/repositories/theme_taxonomy_repository_impl.dart';
@@ -23,6 +24,7 @@ Future<void> main() async {
 
   final localStore = AppLocalStore();
   await localStore.init();
+  NarrationService.instance.voice.value = localStore.readVoice();
 
   final appState = AppState(
     verseRepository: AssetVerseRepository(),

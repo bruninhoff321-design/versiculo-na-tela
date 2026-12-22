@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import '../../core/theme/app_theme.dart';
 import '../../data/audio/narration_service.dart';
 import '../../domain/models/app_settings.dart';
+import '../shared/ui.dart';
 import '../state/app_state.dart';
 import '../shared/widget_setup.dart';
 
@@ -330,10 +331,12 @@ class AjustesScreen extends StatelessWidget {
           ],
         ),
         section(
-          title: 'Áudio da Bíblia',
-          subtitle: 'Capítulos baixados neste celular',
+          title: 'Voz e áudio',
+          subtitle: 'Voz masculina ou feminina e áudios baixados',
           icon: Icons.headphones_outlined,
           children: [
+            const VoicePicker(),
+            const SizedBox(height: 16),
             const Text('Cada capítulo que você ouve é baixado uma vez e fica '
                 'guardado para tocar sem internet.'),
             const SizedBox(height: 12),

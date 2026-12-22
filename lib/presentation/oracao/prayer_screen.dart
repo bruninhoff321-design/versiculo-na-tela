@@ -123,11 +123,17 @@ class _PrayerScreenState extends State<PrayerScreen> {
           actions: [
             Center(
               child: Padding(
-                padding: const EdgeInsets.only(right: 20),
+                padding: const EdgeInsets.only(right: 4),
                 child: Text('${_index + 1} de ${_list.length}',
                     style: TextStyle(color: light.withOpacity(.8))),
               ),
             ),
+            IconButton(
+              tooltip: 'Escolher a voz',
+              icon: const Icon(Icons.record_voice_over_outlined),
+              onPressed: () => showVoicePicker(context),
+            ),
+            const SizedBox(width: 8),
           ],
         ),
         body: ListenableBuilder(

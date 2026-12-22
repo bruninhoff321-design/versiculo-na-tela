@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 
+import 'package:provider/provider.dart';
+
 import '../../data/audio/narration_service.dart';
+import '../state/app_state.dart';
 
 /// Ícone de cada sentimento ou necessidade.
 IconData themeIcon(String themeId) => switch (themeId) {
@@ -192,3 +195,49 @@ class ListenButton extends StatelessWidget {
     );
   }
 }
+
+/// Escolha entre a voz masculina e a feminina.
+class VoicePicker extends StatelessWidget {
+  const VoicePicker({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final narration = NarrationService.instance;
+    return ValueListenableBuilder<String>(
+      valueListenable: narration.voice,
+      builder: (context, voice, _) => SegmentedButton<String>(
+        showSelectedIcon: false,
+        segments: const [
+          ButtonSegment(value: 'homem', label: Text('Voz masculina')),
+          ButtonSegment(value: 'mulher', label: Text('Voz feminina')),
+        ],
+        selected: {voice},
+        onSelectionChanged: (choice) async {
+          final store = context.read<AppState>().localStore;
+          await narration.setVoice(choice.first);
+          await store.writeVoice(choice.first);
+        },
+      ),
+    );
+  }
+}
+
+/// Abre a escolha de voz.
+void showVoicePicker(BuildContext context) => showModalBottomSheet<void>(
+      context: context,
+      showDragHandle: true,
+      builder: (_) => const SafeArea(
+        child: Padding(
+          padding: EdgeInsets.fromLTRB(20, 0, 20, 28),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Text('Quem lê para você',
+                  style: TextStyle(fontSize: 19, fontWeight: FontWeight.w700)),
+              SizedBox(height: 18),
+              VoicePicker(),
+            ],
+          ),
+        ),
+      ),
+    );
