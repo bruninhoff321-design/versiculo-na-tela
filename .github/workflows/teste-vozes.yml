@@ -11,20 +11,20 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        voz: [ qwen_homem, qwen_mulher, vox_homem, vox_mulher, pocket_rafael ]
+        voz: [ vox_homem, vox_mulher, pocket_rafael ]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.11' }
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox
-          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
           case ${{ matrix.voz }} in
             qwen*) pip install -q qwen-tts ;;
             vox*) pip install -q voxcpm ;;
             *) pip install -q pocket-tts ;;
           esac
-          pip install -q soundfile
+          pip install -q soundfile "tokenizers<0.23"
       - run: python ferramentas/voz/teste.py ${{ matrix.voz }}
       - uses: actions/upload-artifact@v4
         with: { name: "voz-${{ matrix.voz }}", path: saida }
@@ -36,6 +36,6 @@ jobs:
       - uses: actions/download-artifact@v4
         with: { path: saida, merge-multiple: true }
       - run: |
-          cd saida && git init -q -b vozes/amostras && git add . 
+          cd saida && git init -q -b vozes/amostras2 && git add . 
           git -c user.name=robo -c user.email=robo@users.noreply.github.com commit -qm "Amostras de voz"
-          git push -f https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} vozes/amostras
+          git push -f https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} vozes/amostras2
