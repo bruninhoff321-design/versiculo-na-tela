@@ -6,6 +6,8 @@ REF = "Pai querido, obrigado por mais uma manhã. Antes de olhar o celular e as 
 torch.set_num_threads(os.cpu_count())
 
 def norm(t):
+    from num2words import num2words
+    t = re.sub(r"\d+", lambda m: num2words(int(m[0]), lang="pt_BR"), t)
     t = unicodedata.normalize("NFD", t.lower()); t = "".join(c for c in t if not unicodedata.combining(c))
     return re.sub(r"[^a-z0-9 ]", "", t).split()
 

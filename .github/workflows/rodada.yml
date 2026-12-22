@@ -1,0 +1,41 @@
+name: Rodada
+on:
+  workflow_call:
+    inputs:
+      voz: { type: string, required: true }
+jobs:
+  fila:
+    runs-on: ubuntu-latest
+    outputs:
+      partes: ${{ steps.f.outputs.partes }}
+    env: { GH_TOKEN: '${{ github.token }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - id: f
+        run: |
+          python3 ferramentas/voz/biblia_fila.py ${{ inputs.voz }}
+          python3 -c "import json;print('partes='+json.dumps(list(range(min(18,len(json.load(open('fila.json'))))))))" >> $GITHUB_OUTPUT
+      - uses: actions/upload-artifact@v4
+        with: { name: 'fila-${{ inputs.voz }}', path: fila.json, overwrite: true }
+  gravar:
+    needs: fila
+    if: needs.fila.outputs.partes != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    continue-on-error: true
+    env: { GH_TOKEN: '${{ github.token }}' }
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: ${{ fromJson(needs.fila.outputs.partes) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: 'fila-${{ inputs.voz }}' }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox libsndfile1
+          pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts soundfile faster-whisper num2words
+      - run: python ferramentas/voz/biblia.py ${{ inputs.voz }} ${{ matrix.parte }} 18 4.9

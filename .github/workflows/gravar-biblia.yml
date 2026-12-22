@@ -1,0 +1,57 @@
+name: Gravar Bíblia
+on:
+  push:
+    branches: [ vozes/biblia ]
+permissions:
+  contents: write
+concurrency:
+  group: biblia
+jobs:
+  mulher1:
+    uses: ./.github/workflows/rodada.yml
+    with: { voz: mulher }
+  mulher2:
+    needs: mulher1
+    if: ${{ !cancelled() }}
+    uses: ./.github/workflows/rodada.yml
+    with: { voz: mulher }
+  mulher3:
+    needs: mulher2
+    if: ${{ !cancelled() }}
+    uses: ./.github/workflows/rodada.yml
+    with: { voz: mulher }
+  mulher4:
+    needs: mulher3
+    if: ${{ !cancelled() }}
+    uses: ./.github/workflows/rodada.yml
+    with: { voz: mulher }
+  mulher5:
+    needs: mulher4
+    if: ${{ !cancelled() }}
+    uses: ./.github/workflows/rodada.yml
+    with: { voz: mulher }
+  homem1:
+    needs: mulher5
+    if: ${{ !cancelled() }}
+    uses: ./.github/workflows/rodada.yml
+    with: { voz: homem }
+  homem2:
+    needs: homem1
+    if: ${{ !cancelled() }}
+    uses: ./.github/workflows/rodada.yml
+    with: { voz: homem }
+  homem3:
+    needs: homem2
+    if: ${{ !cancelled() }}
+    uses: ./.github/workflows/rodada.yml
+    with: { voz: homem }
+  homem4:
+    needs: homem3
+    if: ${{ !cancelled() }}
+    uses: ./.github/workflows/rodada.yml
+    with: { voz: homem }
+  homem5:
+    needs: homem4
+    if: ${{ !cancelled() }}
+    uses: ./.github/workflows/rodada.yml
+    with: { voz: homem }
