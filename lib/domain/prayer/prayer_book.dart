@@ -6,6 +6,9 @@ class Prayer {
   final String title;
   final List<String> sentences;
 
+  /// Áudio na nuvem: o app baixa só quando chega o dia da oração.
+  final bool cloud;
+
   /// Por voz, o segundo do áudio em que cada frase começa.
   final Map<String, List<double>> times;
 
@@ -18,6 +21,7 @@ class Prayer {
     required this.sentences,
     this.theme,
     this.times = const {},
+    this.cloud = false,
   });
 
   factory Prayer.fromJson(Map<String, dynamic> json) => Prayer(
@@ -26,6 +30,7 @@ class Prayer {
         theme: json['tema'] as String?,
         title: json['titulo'] as String,
         sentences: (json['frases'] as List).cast<String>(),
+        cloud: json['nuvem'] == true,
         times: {
           for (final entry in (json['tempos'] as Map? ?? const {}).entries)
             entry.key as String: [
@@ -46,18 +51,23 @@ class PrayerBook {
         for (final item in json) Prayer.fromJson(item as Map<String, dynamic>),
       ]);
 
+  Prayer? byId(String id) {
+    for (final p in all) {
+      if (p.id == id) return p;
+    }
+    return null;
+  }
+
+  /// Junta orações novas baixadas, sem duplicar.
+  PrayerBook merge(PrayerBook extra) => PrayerBook([
+        ...all,
+        for (final p in extra.all)
+          if (byId(p.id) == null) p,
+      ]);
+
   List<Prayer> daily({required bool morning}) =>
       all.where((p) => p.period == (morning ? 'manha' : 'noite')).toList();
 
   List<Prayer> forThemes(Iterable<String> themes) =>
       all.where((p) => p.theme != null && themes.contains(p.theme)).toList();
-
-  /// Posição da oração de [day] numa lista com [length] orações.
-  static int indexForDay(DateTime day, int length) {
-    if (length == 0) return 0;
-    final days = DateTime.utc(day.year, day.month, day.day)
-        .difference(DateTime.utc(2026))
-        .inDays;
-    return days % length;
-  }
 }

@@ -14,15 +14,18 @@ Future<void> shareVerseAsImage({
   required BuildContext context,
   required String text,
   required String reference,
+  bool quoted = true,
 }) async {
-  final bytes = await _renderVerseImage(text: text, reference: reference);
+  final shown = quoted ? '“$text”' : text;
+  final bytes = await _renderVerseImage(text: shown, reference: reference);
   final dir = await getTemporaryDirectory();
   final file = File('${dir.path}/versiculo_compartilhado.png');
   await file.writeAsBytes(bytes);
 
   await Share.shareXFiles(
     [XFile(file.path)],
-    text: '“$text”\n$reference\n\nBíblia e Oração',
+    text: [shown, if (reference.isNotEmpty) reference, '', 'Bíblia e Oração']
+        .join('\n'),
   );
 }
 
@@ -39,10 +42,10 @@ Future<Uint8List> _renderVerseImage({
     Offset.zero,
     Offset(0, size.height),
     const [
-      Color(0xFF0B1433),
-      Color(0xFF2A2360),
-      Color(0xFFB8566B),
-      Color(0xFFF6A04D),
+      Color(0xFF14183A),
+      Color(0xFF3D315C),
+      Color(0xFF8E5663),
+      Color(0xFFC98A5C),
     ],
     const [0, 0.45, 0.8, 1],
   );
@@ -54,7 +57,7 @@ Future<Uint8List> _renderVerseImage({
   final textColor = const Color(0xFFFBF3E7);
 
   final verseSpan = TextSpan(
-    text: '“$text”',
+    text: text,
     style: TextStyle(
       color: textColor,
       fontSize: text.length > 220 ? 54 : 66,

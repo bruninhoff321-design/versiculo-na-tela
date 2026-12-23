@@ -49,7 +49,7 @@ object LockScreenWallpaper {
             typeface = android.graphics.Typeface.create("sans-serif", android.graphics.Typeface.NORMAL)
         }
         val verse = StaticLayout.Builder.obtain(
-            "“${data.verseText}”", 0, data.verseText.length + 2, versePaint, available
+            data.quoted, 0, data.quoted.length, versePaint, available
         ).setAlignment(Layout.Alignment.ALIGN_CENTER).setLineSpacing(8f, 1f).build()
         val top = ((height - verse.height) * 0.50f).coerceAtLeast(height * 0.30f)
         canvas.save()

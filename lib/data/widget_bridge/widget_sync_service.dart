@@ -35,6 +35,15 @@ class WidgetSyncService {
     await HomeWidget.setAppGroupId(iosAppGroupId);
   }
 
+  /// Frase que o widget está mostrando agora, se for uma frase.
+  Future<(String, String)?> readPhrase() async {
+    final id = await readCurrentVerseId();
+    if (id == null || !id.startsWith('f:')) return null;
+    final text = await HomeWidget.getWidgetData<String>('verse_text');
+    final label = await HomeWidget.getWidgetData<String>('verse_reference');
+    return text == null ? null : (text, label ?? '');
+  }
+
   Future<String?> readCurrentVerseId() =>
       HomeWidget.getWidgetData<String>('verse_id');
 
@@ -45,8 +54,20 @@ class WidgetSyncService {
     await HomeWidget.saveWidgetData<String>('verse_id', verse.id);
     await HomeWidget.saveWidgetData<String>('verse_text', verse.text);
     await HomeWidget.saveWidgetData<String>('verse_reference', verse.reference);
+    await syncPreferences(settings: settings);
+  }
+
+  /// Grava só as preferências e redesenha: não mexe no texto que está na
+  /// tela (pode ser uma frase escolhida pelo próprio widget).
+  Future<void> syncPreferences(
+      {required AppSettings settings, List<String> needs = const []}) async {
     await HomeWidget.saveWidgetData<String>(
         'widget_theme', settings.widgetTheme.name);
+    await HomeWidget.saveWidgetData<String>(
+        'widget_content', settings.widgetContent.name);
+    if (needs.isNotEmpty) {
+      await HomeWidget.saveWidgetData<String>('heart_themes', needs.join(','));
+    }
     await HomeWidget.saveWidgetData<String>(
         'widget_size', settings.widgetSize.name);
     await HomeWidget.saveWidgetData<bool>('lock_screen_notification_enabled',

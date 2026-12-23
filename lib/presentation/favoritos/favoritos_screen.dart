@@ -54,6 +54,15 @@ class _FavoritosScreenState extends State<FavoritosScreen> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
+        if (app.likedPhrases.isNotEmpty)
+          ListTile(
+            leading: Icon(Icons.format_quote_rounded, color: gold),
+            title: const Text('Frases guardadas'),
+            subtitle: Text('${app.likedPhrases.length}'),
+            trailing: const Icon(Icons.chevron_right_rounded),
+            onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
+                builder: (_) => const LikedPhrasesScreen())),
+          ),
         if (verses.isNotEmpty)
           SingleChildScrollView(
             scrollDirection: Axis.horizontal,
@@ -167,6 +176,63 @@ class _FavoritosScreenState extends State<FavoritosScreen> {
         label: Text(label),
         selected: _selectedTheme == theme,
         onSelected: (_) => setState(() => _selectedTheme = theme),
+      ),
+    );
+  }
+}
+
+/// Frases e palavras em que a pessoa tocou "Amém".
+class LikedPhrasesScreen extends StatelessWidget {
+  const LikedPhrasesScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final app = context.watch<AppState>();
+    final cards = app.likedPhrases;
+    return Scaffold(
+      appBar: AppBar(title: const Text('Frases guardadas')),
+      body: ListView(
+        padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
+        children: [
+          for (final card in cards)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 12),
+              child: Card(
+                child: Padding(
+                  padding: const EdgeInsets.fromLTRB(18, 16, 6, 6),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Padding(
+                        padding: const EdgeInsets.only(right: 12),
+                        child: Text(card.text,
+                            style: const TextStyle(fontSize: 17, height: 1.5)),
+                      ),
+                      Row(
+                        mainAxisAlignment: MainAxisAlignment.end,
+                        children: [
+                          IconButton(
+                            tooltip: 'Enviar',
+                            icon: const Icon(Icons.ios_share_rounded),
+                            onPressed: () => shareVerseAsImage(
+                                context: context,
+                                text: card.text,
+                                reference: '',
+                                quoted: false),
+                          ),
+                          IconButton(
+                            tooltip: 'Tirar das guardadas',
+                            icon: const Icon(Icons.favorite_rounded),
+                            onPressed: () => app.toggleLikedCard(card),
+                          ),
+                        ],
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ),
+        ],
       ),
     );
   }

@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../../domain/models/situation.dart';
-import '../../domain/prayer/prayer_book.dart';
 import '../musicas/music_list.dart';
 import '../shared/ui.dart';
 import '../sos/breathing_screen.dart';
@@ -16,6 +15,8 @@ class OrarScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final app = context.watch<AppState>();
+    final hour = DateTime.now().hour;
+    final nightOpen = hour >= 18 || hour < 3;
     void push(Widget screen) => Navigator.of(context)
         .push(MaterialPageRoute<void>(builder: (_) => screen));
 
@@ -29,8 +30,19 @@ class OrarScreen extends StatelessWidget {
               Expanded(
                 child: _DayTile(
                   morning: morning,
-                  title: app.prayerOfDay(morning: morning)?.title ?? '',
-                  onTap: () => push(PrayerScreen(morning: morning)),
+                  title: morning || nightOpen
+                      ? app.prayerOfDay(morning: morning)?.title ?? ''
+                      : 'Chega às 18h',
+                  locked: !morning && !nightOpen,
+                  onTap: () {
+                    if (morning || nightOpen) {
+                      push(PrayerScreen(morning: morning));
+                    } else {
+                      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
+                          content: Text('A oração da noite chega às 18h. '
+                              'Amanhã cedo tem outra nova.')));
+                    }
+                  },
                 ),
               ),
             ],
@@ -40,14 +52,16 @@ class OrarScreen extends StatelessWidget {
         Card(
           child: Column(
             children: [
-              ListTile(
-                leading: const Icon(Icons.format_list_bulleted_rounded),
-                title: const Text('Todas as orações'),
-                subtitle: Text('${app.prayers.all.length} orações em áudio'),
-                trailing: const Icon(Icons.chevron_right_rounded),
-                onTap: () => push(const AllPrayersScreen()),
-              ),
-              const Divider(),
+              if (app.savedPrayerIds.isNotEmpty) ...[
+                ListTile(
+                  leading: const Icon(Icons.bookmark_border_rounded),
+                  title: const Text('Orações guardadas'),
+                  subtitle: const Text('As que tocaram o seu coração'),
+                  trailing: const Icon(Icons.chevron_right_rounded),
+                  onTap: () => push(const SavedPrayersScreen()),
+                ),
+                const Divider(),
+              ],
               ListTile(
                 leading: const Icon(Icons.self_improvement_rounded),
                 title: const Text('Respirar com Deus'),
@@ -73,11 +87,12 @@ class OrarScreen extends StatelessWidget {
             ],
           ),
         ),
-        const SectionTitle('Orar por uma necessidade'),
+        const SectionTitle('Orar por uma necessidade',
+            detail: 'Cada vez que você entra, uma oração diferente'),
         ThemeGrid(
           themeIds: [for (final s in kSituations) s.themeIds.first],
           onTap: (id) => push(PrayerScreen(
-              morning: DateTime.now().hour < 15, themeIds: [id])),
+              morning: DateTime.now().hour < 18, themeIds: [id])),
         ),
         const SectionTitle('Músicas para orar e descansar',
             detail: 'Instrumentais próprias do app'),
@@ -90,9 +105,13 @@ class OrarScreen extends StatelessWidget {
 class _DayTile extends StatelessWidget {
   final bool morning;
   final String title;
+  final bool locked;
   final VoidCallback onTap;
   const _DayTile(
-      {required this.morning, required this.title, required this.onTap});
+      {required this.morning,
+      required this.title,
+      required this.locked,
+      required this.onTap});
 
   @override
   Widget build(BuildContext context) {
@@ -112,7 +131,9 @@ class _DayTile extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Icon(
-                      morning
+                      locked
+                          ? Icons.schedule_rounded
+                          : morning
                           ? Icons.wb_twilight_rounded
                           : Icons.nights_stay_outlined,
                       color: light,
@@ -140,58 +161,38 @@ class _DayTile extends StatelessWidget {
   }
 }
 
-/// Lista completa: manhã, noite e por necessidade.
-class AllPrayersScreen extends StatelessWidget {
-  const AllPrayersScreen({super.key});
+/// Só as orações que a pessoa escolheu guardar.
+class SavedPrayersScreen extends StatelessWidget {
+  const SavedPrayersScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
-    final book = context.watch<AppState>().prayers;
-    Widget list(List<Prayer> prayers, bool morning) => ListView.separated(
-          padding: const EdgeInsets.only(bottom: 24),
-          itemCount: prayers.length,
-          separatorBuilder: (_, __) =>
-              const Divider(indent: 20, endIndent: 20),
-          itemBuilder: (context, i) {
-            final prayer = prayers[i];
-            return ListTile(
-              contentPadding: const EdgeInsets.symmetric(horizontal: 20),
-              title: Text(prayer.title),
-              subtitle: Text(
-                  prayer.theme == null
-                      ? prayer.sentences.first
-                      : themeName(prayer.theme!),
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis),
-              trailing: const Icon(Icons.play_circle_outline_rounded),
-              onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
-                builder: (_) => PrayerScreen(
-                  morning: morning,
-                  themeIds: [if (prayer.theme != null) prayer.theme!],
-                  prayerId: prayer.id,
-                ),
-              )),
-            );
-          },
-        );
-
-    return DefaultTabController(
-      length: 3,
-      child: Scaffold(
-        appBar: AppBar(
-          title: const Text('Todas as orações'),
-          bottom: const TabBar(tabs: [
-            Tab(text: 'Manhã'),
-            Tab(text: 'Noite'),
-            Tab(text: 'Necessidade'),
-          ]),
-        ),
-        body: TabBarView(children: [
-          list(book.daily(morning: true), true),
-          list(book.daily(morning: false), false),
-          list(book.all.where((p) => p.theme != null).toList(), true),
-        ]),
-      ),
+    final app = context.watch<AppState>();
+    final list = [
+      for (final id in app.savedPrayerIds)
+        if (app.prayers.byId(id) case final p?) p,
+    ];
+    return Scaffold(
+      appBar: AppBar(title: const Text('Orações guardadas')),
+      body: list.isEmpty
+          ? const Center(child: Text('Você ainda não guardou orações.'))
+          : ListView.separated(
+              itemCount: list.length,
+              separatorBuilder: (_, __) =>
+                  const Divider(indent: 20, endIndent: 20),
+              itemBuilder: (context, i) => ListTile(
+                contentPadding: const EdgeInsets.symmetric(horizontal: 20),
+                title: Text(list[i].title),
+                subtitle: Text(list[i].sentences.first,
+                    maxLines: 1, overflow: TextOverflow.ellipsis),
+                trailing: const Icon(Icons.play_circle_outline_rounded),
+                onTap: () => Navigator.of(context).push(
+                    MaterialPageRoute<void>(
+                        builder: (_) => PrayerScreen(
+                            morning: list[i].period != 'noite',
+                            prayerId: list[i].id))),
+              ),
+            ),
     );
   }
 }

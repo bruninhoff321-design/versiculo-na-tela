@@ -3,21 +3,44 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:versiculo_na_tela/domain/prayer/prayer_book.dart';
+import 'package:versiculo_na_tela/domain/prayer/prayer_log.dart';
 
 void main() {
   final book = PrayerBook.fromJson(
       jsonDecode(File('assets/oracoes.json').readAsStringSync()) as List);
 
-  test('a oração do dia não se repete em 30 dias seguidos', () {
-    for (final morning in [true, false]) {
-      final list = book.daily(morning: morning);
-      expect(list.length, 30);
+  test('a oração do dia não se repete em 90 dias, mesmo reabrindo o app', () {
+    var log = PrayerLog();
+    for (final period in ['manha', 'noite']) {
+      final list = book.daily(morning: period == 'manha');
+      expect(list.length, greaterThanOrEqualTo(90));
       final seen = <String>{};
-      for (var i = 0; i < 30; i++) {
-        final day = DateTime(2026, 12, 20 + i);
-        final prayer = list[PrayerBook.indexForDay(day, list.length)];
+      for (var i = 0; i < 90; i++) {
+        final day = PrayerLog.dayOf(DateTime(2026, 12, 23 + i, 8));
+        final (prayer, isNew) = log.forDay(list, period, day);
+        expect(isNew, isTrue);
+        expect(log.forDay(list, period, day).$1!.id, prayer!.id);
         expect(seen.add(prayer.sentences.join(' ')), isTrue);
+        // Salva e lê de novo, como ao fechar e abrir o app.
+        log = PrayerLog.fromJson(
+            jsonDecode(jsonEncode(log.toJson())) as Map<String, dynamic>);
       }
+    }
+  });
+
+  test('depois da meia-noite ainda vale a noite de ontem', () {
+    expect(PrayerLog.dayOf(DateTime(2026, 12, 24, 1)), '2026-12-23');
+    expect(PrayerLog.dayOf(DateTime(2026, 12, 24, 5)), '2026-12-24');
+  });
+
+  test('por necessidade, só repete depois de passar por todas', () {
+    final log = PrayerLog();
+    final list = book.forThemes(['medo']);
+    final seen = <String>{};
+    for (var i = 0; i < list.length; i++) {
+      final p = log.forNeed(list)!;
+      log.opened[p.id] = i + 1;
+      expect(seen.add(p.id), isTrue);
     }
   });
 
@@ -34,8 +57,11 @@ void main() {
   test('toda oração tem áudio e tempos nas duas vozes', () {
     for (final voice in ['homem', 'mulher']) {
       for (final p in book.all) {
-        expect(File('assets/oracoes/$voice/${p.id}.m4a').existsSync(), isTrue,
-            reason: '$voice/${p.id}');
+        if (!p.cloud) {
+          expect(
+              File('assets/oracoes/$voice/${p.id}.m4a').existsSync(), isTrue,
+              reason: '$voice/${p.id}');
+        }
         expect(p.timesFor(voice).length, p.sentences.length);
       }
       final comfort = (jsonDecode(File('assets/palavras_conforto.json')

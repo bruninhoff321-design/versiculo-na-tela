@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../shared/ui.dart';
 import '../shared/widget_setup.dart';
 import '../state/app_state.dart';
 
@@ -15,10 +16,13 @@ class OnboardingScreen extends StatefulWidget {
 
 class _OnboardingScreenState extends State<OnboardingScreen> {
   int _step = 0;
-  static const _steps = 3;
+  static const _steps = 4;
+  final _needs = <String>{};
 
   Future<void> _finish() async {
-    await context.read<AppState>().markOnboarded();
+    final app = context.read<AppState>();
+    if (_needs.isNotEmpty) await app.setNeeds(_needs);
+    await app.markOnboarded();
   }
 
   @override
@@ -62,6 +66,48 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
             ),
           ],
         );
+      case 2:
+        body = Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Text('Do que o seu coração mais precisa?',
+                textAlign: TextAlign.center,
+                style: Theme.of(context).textTheme.headlineSmall),
+            const SizedBox(height: 10),
+            const Text(
+              'Escolha até três. O app separa palavras e orações para isso. '
+              'Suas respostas ficam só no seu celular.',
+              textAlign: TextAlign.center,
+            ),
+            const SizedBox(height: 22),
+            Wrap(
+              alignment: WrapAlignment.center,
+              spacing: 8,
+              runSpacing: 8,
+              children: [
+                for (final id in const [
+                  'paz', 'ansiedade', 'familia', 'dinheiro', 'trabalho',
+                  'tristeza', 'cansaco', 'medo', 'solidao', 'luto',
+                  'relacionamento', 'amor_sofrimento', 'perdao', 'recomeco',
+                  'decisao', 'proposito', 'aproximar_de_deus', 'gratidao', //
+                ])
+                  FilterChip(
+                    avatar: Icon(themeIcon(id), size: 18, color: gold),
+                    showCheckmark: false,
+                    label: Text(themeName(id)),
+                    selected: _needs.contains(id),
+                    onSelected: (on) => setState(() {
+                      if (!on) {
+                        _needs.remove(id);
+                      } else if (_needs.length < 3) {
+                        _needs.add(id);
+                      }
+                    }),
+                  ),
+              ],
+            ),
+          ],
+        );
       default:
         body = Column(
           mainAxisSize: MainAxisSize.min,
@@ -85,7 +131,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
               child: OutlinedButton.icon(
                 onPressed: () => addWidgetToHome(context),
                 icon: const Icon(Icons.add_to_home_screen_rounded),
-                label: const Text('Pôr versículo na tela inicial'),
+                label: const Text('Pôr a Palavra na tela inicial'),
               ),
             ),
           ],

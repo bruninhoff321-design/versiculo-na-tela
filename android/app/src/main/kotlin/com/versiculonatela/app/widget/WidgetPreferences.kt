@@ -15,7 +15,12 @@ data class WidgetData(
     val verseText: String,
     val verseReference: String,
     val theme: String,
-)
+    val isPhrase: Boolean = false,
+) {
+    /** Só o texto bíblico leva aspas; a frase é do app. */
+    val quoted: String get() = if (isPhrase) verseText else "\u201c$verseText\u201d"
+    val dark: Boolean get() = theme == "escuro"
+}
 
 object WidgetPreferences {
     private val FALLBACK = WidgetData(
@@ -30,6 +35,7 @@ object WidgetPreferences {
             verseText = prefs.getString("verse_text", null) ?: FALLBACK.verseText,
             verseReference = prefs.getString("verse_reference", null) ?: FALLBACK.verseReference,
             theme = prefs.getString("widget_theme", null) ?: FALLBACK.theme,
+            isPhrase = prefs.getString("verse_id", null)?.startsWith("f:") == true,
         )
     }
 }

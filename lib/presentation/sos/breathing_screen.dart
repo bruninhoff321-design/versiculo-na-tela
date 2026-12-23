@@ -520,7 +520,7 @@ class _Ending extends StatelessWidget {
                         onPressed: () => Navigator.of(context).pushReplacement(
                             MaterialPageRoute<void>(
                                 builder: (_) => PrayerScreen(
-                                    morning: DateTime.now().hour < 15,
+                                    morning: DateTime.now().hour < 18,
                                     themeIds: [session.theme]))),
                         child: const Text('Fazer uma oração'),
                       ),

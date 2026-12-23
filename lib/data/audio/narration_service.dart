@@ -83,13 +83,43 @@ class NarrationService {
 
   Future<void> togglePrayer(Prayer prayer) => _toggle(
         'oracao:${prayer.id}',
-        () async => (
-          AudioSource.asset(
-              'assets/oracoes/${voice.value}/${prayer.id}.m4a',
-              tag: _tag(prayer.id, prayer.title)) as AudioSource,
-          prayer.timesFor(voice.value),
-        ),
+        () async {
+          final tag = _tag(prayer.id, prayer.title);
+          return (
+            (prayer.cloud
+                ? AudioSource.file(
+                    (await _prayerFile(prayer, voice.value)).path,
+                    tag: tag)
+                : AudioSource.asset(
+                    'assets/oracoes/${voice.value}/${prayer.id}.m4a',
+                    tag: tag)) as AudioSource,
+            prayer.timesFor(voice.value),
+          );
+        },
       );
+
+  Future<File> _prayerFile(Prayer prayer, String voice) async => _download(
+      await _folder('oracoes_audio'), 'conteudo', '$voice-${prayer.id}.m4a');
+
+  /// Baixa antes da hora o áudio das orações de hoje e de amanhã e apaga
+  /// os das que já passaram, para o app não crescer.
+  Future<void> prepareDailyPrayers(Iterable<Prayer> keep) async {
+    final names = {
+      for (final p in keep) 'conteudo-${voice.value}-${p.id}.m4a',
+    };
+    final playing = speaking.value;
+    final daily = RegExp(r'-(manha|noite)_\d+\.m4a$');
+    await for (final entity in (await _folder('oracoes_audio')).list()) {
+      final name = entity.uri.pathSegments.last;
+      if (entity is File && daily.hasMatch(name) && !names.contains(name)) {
+        final id = name.split('-').last.replaceAll('.m4a', '');
+        if (playing != 'oracao:$id') await entity.delete();
+      }
+    }
+    for (final p in keep) {
+      if (p.cloud) await _prayerFile(p, voice.value);
+    }
+  }
 
   Future<void> toggleComfort(String theme, int index) => _toggle(
         'conforto:$theme.$index',
@@ -201,7 +231,9 @@ class NarrationService {
       speaking.value = id;
       unawaited(_player.play());
     } on _Unavailable {
-      problem.value = 'O áudio deste capítulo ainda não está disponível.';
+      problem.value = id.startsWith('oracao:')
+          ? 'O áudio desta oração ainda não está disponível. Você pode ler.'
+          : 'O áudio deste capítulo ainda não está disponível.';
     } on IOException {
       problem.value =
           'Conecte-se à internet para baixar este áudio. Depois ele toca offline.';
@@ -227,9 +259,9 @@ class NarrationService {
 
   // ---------------- Áudio da Bíblia ----------------
 
-  Future<Directory> _folder() async {
+  Future<Directory> _folder([String name = 'biblia_audio']) async {
     final base = await getApplicationSupportDirectory();
-    return Directory('${base.path}/biblia_audio').create(recursive: true);
+    return Directory('${base.path}/$name').create(recursive: true);
   }
 
   /// Áudio do capítulo e o início de cada versículo (o último valor é o fim).
@@ -258,7 +290,8 @@ class NarrationService {
     if (await file.exists()) return file;
     final client = HttpClient()
       ..connectionTimeout = const Duration(seconds: 15);
-    final partial = File('${file.path}.$_request.part');
+    final partial = File(
+        '${file.path}.${DateTime.now().microsecondsSinceEpoch}.part');
     try {
       final request =
           await client.getUrl(Uri.parse('$_baseUrl/$tag/$name'));

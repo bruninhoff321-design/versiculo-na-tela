@@ -6,6 +6,8 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart' show rootBundle;
 
 import '../../data/ativacao/activation_service.dart';
+import '../../data/audio/narration_service.dart';
+import '../../data/conteudo/content_updates.dart';
 import '../../data/local/app_local_store.dart';
 import '../../data/notifications/notification_service.dart';
 import '../../data/widget_bridge/native_scheduler.dart';
@@ -14,12 +16,16 @@ import '../../data/widget_bridge/widget_sync_service.dart';
 import '../../domain/bible/bible_book.dart';
 import '../../domain/models/comfort_words.dart';
 import '../../domain/models/daily_verses.dart';
+import '../../domain/cuidado/heart_profile.dart';
+import '../../domain/cuidado/need_detector.dart';
+import '../../domain/feed/feed_card.dart';
 import '../../domain/prayer/prayer_book.dart';
+import '../../domain/prayer/prayer_log.dart';
 import '../../domain/models/app_settings.dart';
 import '../../domain/models/history_entry.dart';
 import '../../domain/models/verse.dart';
 import '../../domain/repositories/verse_repository.dart';
-import '../../domain/usecases/match_verse_for_input.dart';
+import '../../domain/feed/quiz_data.dart';
 import '../../domain/usecases/pick_next_verse.dart';
 
 /// Orquestrador central do app — é o único lugar que conhece todas as
@@ -33,7 +39,6 @@ class AppState extends ChangeNotifier {
   final WidgetSyncService widgetSync;
   final NotificationService notifications;
   final PickNextVerseUseCase pickNextVerse;
-  final MatchVerseForInputUseCase matchVerseForInput;
   final NativeWidgetScheduler scheduler;
 
   /// Carrega as palavras de conforto. Nos testes é trocado por um mapa fixo.
@@ -41,6 +46,12 @@ class AppState extends ChangeNotifier {
 
   /// Carrega as orações. Nos testes é trocado por uma lista fixa.
   final Future<PrayerBook> Function()? prayerLoader;
+
+  /// Carrega os cartões da Palavra. Nos testes é trocado por uma lista fixa.
+  final Future<FeedContent> Function()? feedLoader;
+
+  /// Novidades pela internet. Nulo desliga (testes).
+  final ContentUpdates? updates;
 
   /// Liberação do app para quem comprou na Cakto.
   final ActivationService activation;
@@ -52,6 +63,8 @@ class AppState extends ChangeNotifier {
     this.themeVersesLoader,
     this.comfortLoader,
     this.prayerLoader,
+    this.feedLoader,
+    this.updates,
     ActivationService? activation,
     required this.verseRepository,
     required this.taxonomyRepository,
@@ -60,19 +73,15 @@ class AppState extends ChangeNotifier {
     required this.notifications,
     NativeWidgetScheduler? scheduler,
     PickNextVerseUseCase? pickNextVerseUseCase,
-    MatchVerseForInputUseCase? matchVerseForInputUseCase,
   })  : activation = activation ?? ActivationService(),
         scheduler = scheduler ?? NativeWidgetScheduler(),
-        pickNextVerse = pickNextVerseUseCase ?? PickNextVerseUseCase(),
-        matchVerseForInput =
-            matchVerseForInputUseCase ?? MatchVerseForInputUseCase();
+        pickNextVerse = pickNextVerseUseCase ?? PickNextVerseUseCase();
 
   bool _loading = true;
   bool get loading => _loading;
 
   List<Verse> _allVerses = [];
   Map<String, Verse> _byId = {};
-  Map<String, List<String>> _synonyms = {};
 
   late AppSettings settings;
   Verse? currentVerse;
@@ -107,11 +116,14 @@ class AppState extends ChangeNotifier {
   Future<void> bootstrap() async {
     _allVerses = await verseRepository.loadAll();
     _byId = {for (final v in _allVerses) v.id: v};
-    _synonyms = await taxonomyRepository.loadSynonyms();
     bible = BibleIndex.build(_allVerses);
     themeVerseIds = await (themeVersesLoader ?? _loadThemeVerses)();
     comfort = await (comfortLoader ?? _loadComfort)();
     prayers = await (prayerLoader ?? _loadPrayers)();
+    feed = await (feedLoader ?? _loadFeed)();
+    _readCare();
+    final news = await updates?.saved();
+    if (news != null) _applyNews(news);
     highlights = localStore.readHighlights();
     chaptersRead = localStore.readChaptersRead();
     lastRead = localStore.readLastRead();
@@ -147,8 +159,10 @@ class AppState extends ChangeNotifier {
     unawaited(_syncNotifications());
     unawaited(_runOptional(
         'agendamento do widget', () => scheduler.apply(settings.frequency)));
+    unawaited(_refreshNews());
   }
 
+  bool _widgetHasPhrase = false;
   Future<bool>? _widgetReady;
   Future<bool>? _notificationsReady;
   Future<void> _notificationSync = Future<void>.value();
@@ -173,6 +187,7 @@ class AppState extends ChangeNotifier {
         final widgetId = await widgetSync
             .readCurrentVerseId()
             .timeout(const Duration(seconds: 10));
+        _widgetHasPhrase = widgetId?.startsWith('f:') ?? false;
         final verse = widgetId == null ? null : _byId[widgetId];
         if (verse != null &&
             currentVerse?.id == initialVerseId &&
@@ -213,10 +228,15 @@ class AppState extends ChangeNotifier {
       return;
     }
     final verse = currentVerse;
-    if (verse != null) {
-      await _runOptional('widget',
-          () => widgetSync.syncCurrentVerse(verse: verse, settings: settings));
-    }
+    if (verse == null) return;
+    await _runOptional('widget', () async {
+      // Uma frase escolhida pelo widget continua lá; só o versículo que a
+      // pessoa escolheu no app substitui o texto.
+      if (!_widgetHasPhrase) {
+        await widgetSync.syncCurrentVerse(verse: verse, settings: settings);
+      }
+      await widgetSync.syncPreferences(settings: settings, needs: needs);
+    });
   }
 
   Future<void> _syncNotifications() {
@@ -244,7 +264,10 @@ class AppState extends ChangeNotifier {
       }
       final verse = currentVerse;
       if (settings.lockScreenNotificationEnabled && verse != null) {
-        await notifications.showLockScreenVerse(verse.text, verse.reference);
+        final phrase =
+            _widgetHasPhrase ? await widgetSync.readPhrase() : null;
+        await notifications.showLockScreenVerse(
+            phrase?.$1 ?? verse.text, phrase?.$2 ?? verse.reference);
       } else {
         await notifications.cancelLockScreenVerse();
       }
@@ -310,6 +333,23 @@ class AppState extends ChangeNotifier {
 
   // ---------------- Ações da Home ----------------
 
+  /// Escolhe se a tela do celular mostra versículos, frases ou os dois.
+  Future<void> setWidgetContent(WidgetContentKind kind) async {
+    await updateSettings((s) => s.copyWith(widgetContent: kind));
+    await _syncWidget();
+    await changeWidgetNow();
+  }
+
+  /// Troca agora a palavra que está na tela do celular.
+  Future<void> changeWidgetNow() async {
+    await _runOptional('widget', () async {
+      await scheduler.next();
+      _widgetHasPhrase =
+          (await widgetSync.readCurrentVerseId())?.startsWith('f:') ?? false;
+    });
+    unawaited(_syncNotifications());
+  }
+
   Future<void> requestNewVerse() async {
     final next = pickNextVerse(
       allVerses: _allVerses,
@@ -321,6 +361,12 @@ class AppState extends ChangeNotifier {
   }
 
   Future<void> toggleFavorite(String verseId) async {
+    if (!favoriteIds.contains(verseId)) {
+      unawaited(learn([
+        for (final e in themeVerseIds.entries)
+          if (e.value.contains(verseId)) e.key,
+      ], 1.5));
+    }
     await localStore.toggleFavorite(verseId);
     favoriteIds = localStore.readFavoriteIds();
     notifyListeners();
@@ -336,27 +382,6 @@ class AppState extends ChangeNotifier {
     prayerThemeIds = ids.toSet().toList();
     await localStore.writePrayerThemeIds(prayerThemeIds);
     notifyListeners();
-  }
-
-  Set<String> detectPrayerThemes(String freeText) =>
-      MatchVerseForInputUseCase.detectThemes(freeText, _synonyms);
-
-  // ---------------- "O que você precisa ouvir?" ----------------
-
-  ({Verse verse, List<String> matchedThemes})? findForSituation({
-    required Set<String> selectedThemeIds,
-    required String freeText,
-  }) {
-    final result = matchVerseForInput(
-      allVerses: _allVerses,
-      selectedThemeIds: selectedThemeIds,
-      freeText: freeText,
-      synonyms: _synonyms,
-      recentHistory: history,
-    );
-    if (result == null) return null;
-    unawaited(_appendHistory(result.verse.id, HistorySource.descubra));
-    return (verse: result.verse, matchedThemes: result.matchedThemes);
   }
 
   Future<void> putOnWidget(Verse verse) async {
@@ -415,11 +440,355 @@ class AppState extends ChangeNotifier {
     }
   }
 
-  /// Oração de hoje. Muda todo dia e não repete até a lista acabar.
+  // ---------------- Orações do dia, sem repetir ----------------
+
+  PrayerLog prayerLog = PrayerLog();
+  List<String> savedPrayerIds = const [];
+
+  /// Oração de hoje. Fica a mesma o dia todo e só volta depois que todas as
+  /// outras do período já foram usadas.
   Prayer? prayerOfDay({required bool morning}) {
-    final list = prayers.daily(morning: morning);
-    if (list.isEmpty) return null;
-    return list[PrayerBook.indexForDay(DateTime.now(), list.length)];
+    final (prayer, chosenNow) = prayerLog.forDay(
+        prayers.daily(morning: morning),
+        morning ? 'manha' : 'noite',
+        PrayerLog.dayOf(DateTime.now()));
+    if (chosenNow) unawaited(_savePrayerLog());
+    return prayer;
+  }
+
+  /// Oração para uma necessidade: sempre a que a pessoa ainda não abriu.
+  Prayer? prayerForNeed(Iterable<String> themes, {String? except}) {
+    final prayer = prayerLog.forNeed(prayers.forThemes(themes), except: except);
+    if (prayer != null) {
+      prayerLog.opened[prayer.id] = DateTime.now().millisecondsSinceEpoch;
+      unawaited(_savePrayerLog());
+    }
+    return prayer;
+  }
+
+  Future<void> _savePrayerLog() =>
+      localStore.writeData('oracoes', prayerLog.toJson());
+
+  Future<void> toggleSavedPrayer(String id) async {
+    savedPrayerIds = savedPrayerIds.contains(id)
+        ? [for (final p in savedPrayerIds) if (p != id) p]
+        : [id, ...savedPrayerIds];
+    await localStore.writeData('oracoesGuardadas', savedPrayerIds);
+    notifyListeners();
+  }
+
+  // ---------------- Cuidado: o que a pessoa está vivendo ----------------
+
+  HeartProfile heart = HeartProfile();
+
+  /// Dia (AAAA-MM-DD) -> tema que a pessoa disse estar vivendo.
+  Map<String, String> checkIns = {};
+
+  /// Passos feitos hoje: palavra, respirar, oracao.
+  Set<String> careDone = {};
+
+  List<String> get needs => heart.top(DateTime.now());
+
+  String? get checkInToday => checkIns[_dayKey(DateTime.now())];
+
+  /// O que a pessoa disse no último dia (até 3 dias atrás), se ainda não
+  /// contou como está hoje. Serve para perguntar se melhorou.
+  String? get checkInToFollowUp {
+    if (checkInToday != null) return null;
+    final now = DateTime.now();
+    for (var i = 1; i <= 3; i++) {
+      final theme = checkIns[_dayKey(DateTime(now.year, now.month, now.day - i))];
+      if (theme != null) return theme == 'gratidao' ? null : theme;
+    }
+    return null;
+  }
+
+  Future<void> checkIn(String theme) async {
+    checkIns[_dayKey(DateTime.now())] = theme;
+    if (checkIns.length > 90) {
+      final old = checkIns.keys.toList()..sort();
+      checkIns.remove(old.first);
+    }
+    careDone = {};
+    heart.add(theme, 10, DateTime.now());
+    await _saveCare();
+    notifyListeners();
+    unawaited(_syncWidget());
+  }
+
+  /// Abre de novo a pergunta "como está o seu coração hoje?".
+  Future<void> clearCheckIn() async {
+    checkIns.remove(_dayKey(DateTime.now()));
+    await _saveCare();
+    notifyListeners();
+  }
+
+  /// Resposta ao "como você está em relação a ontem?".
+  Future<void> followUp(String theme, {required bool better}) async {
+    if (better) {
+      heart.relieve(theme);
+      await checkIn('gratidao');
+    } else {
+      await checkIn(theme);
+    }
+  }
+
+  /// Sinal do que toca a pessoa (gostou, ouviu até o fim, respondeu).
+  Future<void> learn(Iterable<String> themes, double weight) async {
+    if (themes.isEmpty) return;
+    for (final t in themes.take(2)) {
+      heart.add(t, weight, DateTime.now());
+    }
+    await _saveCare();
+  }
+
+  Future<void> setNeeds(Iterable<String> themes) async {
+    heart.clear();
+    for (final t in themes) {
+      heart.add(t, 8, DateTime.now());
+    }
+    await _saveCare();
+    notifyListeners();
+  }
+
+  Future<void> markCare(String step) async {
+    if (!careDone.add(step)) return;
+    await _saveCare();
+    notifyListeners();
+  }
+
+  /// Lê o desabafo dentro do celular. O texto não é guardado.
+  Future<NeedReading> readNeed(String text) async {
+    final reading = NeedDetector.read(text);
+    if (reading.themes.isNotEmpty) {
+      await checkIn(reading.themes.first);
+      await learn(reading.themes.skip(1), 5);
+    }
+    return reading;
+  }
+
+  void _readCare() {
+    final raw = localStore.readData('cuidado');
+    if (raw is Map) {
+      try {
+        heart = HeartProfile.fromJson(raw['sinais'] as List? ?? const []);
+        checkIns = (raw['dias'] as Map? ?? const {}).cast<String, String>();
+        if (raw['passosDia'] == _dayKey(DateTime.now())) {
+          careDone = (raw['passos'] as List? ?? const []).cast<String>().toSet();
+        }
+      } catch (error) {
+        debugPrint('Perfil ilegível: $error');
+        heart = HeartProfile();
+        checkIns = {};
+      }
+    }
+    final prayersRaw = localStore.readData('oracoes');
+    if (prayersRaw is Map<String, dynamic>) {
+      try {
+        prayerLog = PrayerLog.fromJson(prayersRaw);
+      } catch (_) {
+        prayerLog = PrayerLog();
+      }
+    }
+    final saved = localStore.readData('oracoesGuardadas');
+    if (saved is List) savedPrayerIds = saved.whereType<String>().toList();
+    final liked = localStore.readData('curtidos');
+    if (liked is List) likedCards = liked.whereType<String>().toSet();
+    final seen = localStore.readData('vistos');
+    if (seen is Map) {
+      seen.forEach((k, v) {
+        if (k is String && v is int) seenCards[k] = v;
+      });
+    }
+  }
+
+  Future<void> _saveCare() => localStore.writeData('cuidado', {
+        'sinais': heart.toJson(),
+        'dias': checkIns,
+        'passosDia': _dayKey(DateTime.now()),
+        'passos': careDone.toList(),
+      });
+
+  // ---------------- Palavra (cartões) ----------------
+
+  FeedContent feed = const FeedContent.empty();
+
+  /// Cartão -> dia (número) em que foi visto.
+  final Map<String, int> seenCards = {};
+  List<FeedCard> _todayCards = const [];
+  String? _todayCardsDay;
+
+  static int _dayNumber(DateTime d) =>
+      DateTime.utc(d.year, d.month, d.day).millisecondsSinceEpoch ~/
+      Duration.millisecondsPerDay;
+
+  FeedBuilder _feedBuilder() => FeedBuilder(
+      content: feed,
+      seen: seenCards,
+      needs: needs,
+      random: Random());
+
+  /// A Palavra de hoje: um conjunto novo por dia, igual o dia inteiro.
+  List<FeedCard> todayCards() {
+    final day = _dayKey(DateTime.now());
+    if (_todayCardsDay == day && _todayCards.isNotEmpty) return _todayCards;
+    final saved = localStore.readData('palavraDeHoje');
+    if (saved is Map && saved['dia'] == day) {
+      final cards = [
+        for (final id in (saved['ids'] as List).whereType<String>())
+          if (_card(id) case final card?) card,
+      ];
+      if (cards.isNotEmpty) {
+        _todayCardsDay = day;
+        return _todayCards = cards;
+      }
+    }
+    _todayCards = _feedBuilder().today();
+    _todayCardsDay = day;
+    _saveToday();
+    return _todayCards;
+  }
+
+  FeedCard? _card(String id) => feed.byId(id);
+
+  void _saveToday() => unawaited(localStore.writeData('palavraDeHoje', {
+        'dia': _todayCardsDay,
+        'ids': [for (final c in _todayCards) c.id],
+      }));
+
+  List<FeedCard> moreCards(Set<String> avoid) =>
+      _feedBuilder().more(avoid: avoid);
+
+  /// Depois que a pessoa responde uma pergunta, o que ainda não foi visto
+  /// hoje passa a falar do que ela contou.
+  List<FeedCard> answerQuestion(
+      List<FeedCard> cards, int index, String theme) {
+    heart.add(theme, 7, DateTime.now());
+    unawaited(_saveCare());
+    final builder = _feedBuilder();
+    final used = {for (final c in cards) c.id};
+    final out = [...cards];
+    for (var i = index + 1; i < out.length; i++) {
+      final old = out[i];
+      if (old.kind == FeedKind.question || old.themes.contains(theme)) continue;
+      final match = [
+        for (final c in feed.byKind[old.kind] ?? const <FeedCard>[])
+          if (c.themes.contains(theme) &&
+              !used.contains(c.id) &&
+              !seenCards.containsKey(c.id))
+            c,
+      ];
+      if (match.isEmpty) continue;
+      final card = match[builder.random.nextInt(match.length)];
+      used.add(card.id);
+      out[i] = card;
+    }
+    if (_todayCards.isNotEmpty && identical(cards, _todayCards)) {
+      _todayCards = out;
+      _saveToday();
+    }
+    return out;
+  }
+
+  /// Frases que a pessoa guardou com o "Amém".
+  Set<String> likedCards = {};
+
+  Future<void> toggleLikedCard(FeedCard card) async {
+    if (!likedCards.remove(card.id)) {
+      likedCards.add(card.id);
+      unawaited(learn(card.themes, 1.5));
+    }
+    await localStore.writeData('curtidos', likedCards.toList());
+    notifyListeners();
+  }
+
+  List<FeedCard> get likedPhrases => [
+        for (final id in likedCards)
+          if (feed.byId(id) case final card?) card,
+      ];
+
+  Future<void> markCardSeen(String id) async {
+    seenCards[id] = _dayNumber(DateTime.now());
+    await localStore.writeData('vistos', seenCards);
+  }
+
+  Future<FeedContent> _loadFeed() async {
+    try {
+      final raw = await rootBundle.loadString('assets/cartoes.json');
+      final parsed = FeedContent.parse(jsonDecode(raw) as Map<String, dynamic>);
+      return _completeFeed(parsed);
+    } catch (error) {
+      debugPrint('Não foi possível carregar a Palavra: $error');
+      return const FeedContent.empty();
+    }
+  }
+
+  /// Junta aos cartões o que vem de outros lugares do app.
+  FeedContent _completeFeed(Map<FeedKind, List<FeedCard>> parsed) =>
+      FeedContent({
+        ...parsed,
+        FeedKind.comfort: [
+          for (final e in comfort.messages.entries)
+            for (var i = 0; i < e.value.length; i++)
+              FeedCard(
+                  id: 'c:${e.key}.$i',
+                  kind: FeedKind.comfort,
+                  themes: [e.key],
+                  text: e.value[i]),
+        ],
+        FeedKind.quiz: [
+          for (var i = 0; i < kQuiz.length; i++)
+            FeedCard(id: 'q:$i', kind: FeedKind.quiz),
+        ],
+        FeedKind.prayer: [
+          for (final t in {for (final p in prayers.all) p.theme}.nonNulls)
+            FeedCard(id: 'o:$t', kind: FeedKind.prayer, themes: [t]),
+        ],
+        FeedKind.breath: const [
+          FeedCard(id: 'r:paz', kind: FeedKind.breath, themes: ['ansiedade', 'paz']),
+          FeedCard(id: 'r:descanso', kind: FeedKind.breath, themes: ['cansaco']),
+          FeedCard(id: 'r:coragem', kind: FeedKind.breath, themes: ['medo', 'forca']),
+          FeedCard(id: 'r:consolo', kind: FeedKind.breath, themes: ['tristeza', 'luto']),
+          FeedCard(id: 'r:gratidao', kind: FeedKind.breath, themes: ['gratidao']),
+        ],
+      });
+
+  /// Junta o que foi publicado depois desta versão do app.
+  void _applyNews(Map<String, dynamic> json) {
+    try {
+      final extra = PrayerBook.fromJson(json['oracoes'] as List? ?? const []);
+      prayers = prayers.merge(extra);
+      feed = feed.merge(FeedContent.parse(json));
+    } catch (error) {
+      debugPrint('Novidades inválidas: $error');
+    }
+  }
+
+  Future<void> _refreshNews() async {
+    final source = updates;
+    if (source == null) return;
+    try {
+      final today = _dayNumber(DateTime.now());
+      if (localStore.readData('novidadesDia') != today) {
+        final json = await source.fetch();
+        if (json != null) {
+          _applyNews(json);
+          await localStore.writeData('novidadesDia', today);
+          notifyListeners();
+        }
+      }
+      final keep = <Prayer>[
+        for (final morning in const [true, false]) ...[
+          if (prayerOfDay(morning: morning) case final p?) p,
+          if (prayerLog.peek(prayers.daily(morning: morning),
+                  morning ? 'manha' : 'noite')
+              case final p?) p,
+        ],
+      ];
+      await NarrationService.instance.prepareDailyPrayers(keep);
+    } catch (error) {
+      debugPrint('Orações do dia serão baixadas na hora de ouvir: $error');
+    }
   }
 
   /// Posição do versículo dentro do capítulo (para recortar o áudio).
@@ -477,7 +846,6 @@ class AppState extends ChangeNotifier {
 
   Future<void> setTradition(String value) async {
     tradition = value;
-    _feedPool = null;
     await localStore.writeTradition(value);
     notifyListeners();
   }
@@ -487,54 +855,6 @@ class AppState extends ChangeNotifier {
         for (final id in themeVerseIds[themeId] ?? const <String>[])
           if (_byId[id] != null) _byId[id]!,
       ];
-
-  List<Verse>? _feedPool;
-
-  /// Versículos curtos e fortes para o feed: os conhecidos de cada tema e
-  /// versículos curtos dos livros mais devocionais.
-  List<Verse> get feedPool {
-    if (_feedPool != null) return _feedPool!;
-    const devotional = {
-      'sal', 'pro', 'isa', 'mat', 'mar', 'luc', 'joa', 'rom', '1co', '2co',
-      'gal', 'efe', 'fil', 'col', '1te', '2te', '1ti', '2ti', 'heb', 'tia',
-      '1pe', '1jo', 'jos', 'deu', 'lam', 'jer', 'sab', 'eclo',
-    };
-    final known = <String>{for (final l in themeVerseIds.values) ...l};
-    final pool = <Verse>[];
-    for (final v in _allVerses) {
-      if (hiddenBooks.contains(v.bookAbbr)) continue;
-      final short = v.text.length >= 50 && v.text.length <= 190;
-      if (known.contains(v.id) ||
-          (short && devotional.contains(v.bookAbbr) && v.verseNumber > 0)) {
-        pool.add(v);
-      }
-    }
-    return _feedPool = pool;
-  }
-
-  /// Sorteia versículos para o feed, com os conhecidos aparecendo mais.
-  List<Verse> nextFeedBatch(int count, {int seed = 0}) {
-    final pool = feedPool;
-    if (pool.isEmpty) return const [];
-    final known = <String>{for (final l in themeVerseIds.values) ...l};
-    final rnd = Random(DateTime.now().microsecondsSinceEpoch + seed);
-    final out = <Verse>[];
-    for (var i = 0; i < count; i++) {
-      if (known.isNotEmpty && rnd.nextInt(3) == 0) {
-        final list = themeVerseIds.values.elementAt(
-            rnd.nextInt(themeVerseIds.length));
-        if (list.isNotEmpty) {
-          final v = _byId[list[rnd.nextInt(list.length)]];
-          if (v != null) {
-            out.add(v);
-            continue;
-          }
-        }
-      }
-      out.add(pool[rnd.nextInt(pool.length)]);
-    }
-    return out;
-  }
 
   /// Versículo do dia: o mesmo para todo mundo no mesmo dia.
   Verse? get verseOfTheDay {
@@ -592,6 +912,7 @@ class AppState extends ChangeNotifier {
     bool alreadyInHistory = false,
   }) async {
     currentVerse = verse;
+    _widgetHasPhrase = false;
     await localStore.writeCurrentVerseId(verse.id);
     if (!alreadyInHistory) {
       await _appendHistory(verse.id, source);

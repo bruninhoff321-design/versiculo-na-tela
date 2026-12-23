@@ -63,7 +63,7 @@ class _ThemeVersesScreenState extends State<ThemeVersesScreen> {
                 minimumSize: const Size.fromHeight(52)),
             onPressed: () => Navigator.of(context).push(MaterialPageRoute<void>(
               builder: (_) => PrayerScreen(
-                morning: hour >= 3 && hour < 15,
+                morning: hour >= 3 && hour < 18,
                 themeIds: themes,
               ),
             )),

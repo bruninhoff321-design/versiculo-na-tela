@@ -3,26 +3,20 @@ import 'package:provider/provider.dart';
 
 import '../../data/audio/narration_service.dart';
 import '../../domain/models/app_settings.dart';
-import '../../domain/models/situation.dart';
 import '../../domain/prayer/prayer_book.dart';
 import '../biblia/chapter_reader_screen.dart';
+import '../cuidado/check_in_card.dart';
 import '../oracao/prayer_screen.dart';
 import '../shared/share_image.dart';
 import '../shared/ui.dart';
 import '../shared/verse_actions.dart';
 import '../sos/breathing_screen.dart';
 import '../state/app_state.dart';
-import '../temas/theme_verses_screen.dart';
 
 /// "Hoje": oração do momento, versículo do dia, leitura em andamento e
 /// "Como você está?".
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
-
-  static const _moods = [
-    'ansiedade', 'tristeza', 'medo', 'cansaco', 'paz', 'forca', //
-    'dinheiro', 'familia', 'solidao', 'luto', 'esperanca', 'gratidao',
-  ];
 
   static String _date(DateTime d) {
     const days = [
@@ -41,7 +35,7 @@ class HomeScreen extends StatelessWidget {
     final app = context.watch<AppState>();
     final gold = Theme.of(context).colorScheme.primary;
     final now = DateTime.now();
-    final morning = now.hour >= 3 && now.hour < 15;
+    final morning = now.hour >= 3 && now.hour < 18;
     final greeting = now.hour < 12
         ? 'Bom dia'
         : now.hour < 18
@@ -88,8 +82,9 @@ class HomeScreen extends StatelessWidget {
             morning: morning,
             onTap: () => push(PrayerScreen(morning: morning)),
           ),
+          const CheckInSection(),
           if (verse != null) ...[
-            const SizedBox(height: 14),
+            const SizedBox(height: 24),
             Card(
               child: InkWell(
                 onTap: () => showVerseActions(context, verse),
@@ -163,14 +158,6 @@ class HomeScreen extends StatelessWidget {
               ),
             ),
           ],
-          const SectionTitle('Como você está hoje?',
-              detail: 'Uma palavra, uma oração e versículos para este momento'),
-          ThemeGrid(
-            themeIds: _moods,
-            onTap: (id) => push(ThemeVersesScreen(
-                situation: kSituations
-                    .firstWhere((s) => s.themeIds.contains(id)))),
-          ),
           const SizedBox(height: 14),
           Card(
             color: const Color(0xFF12302E),

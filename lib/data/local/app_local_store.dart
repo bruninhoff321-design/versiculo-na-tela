@@ -1,3 +1,5 @@
+import 'dart:convert';
+
 import 'package:hive_flutter/hive_flutter.dart';
 
 import '../../domain/models/app_settings.dart';
@@ -24,6 +26,11 @@ class AppLocalStore {
   late Box _notesBox;
   late Box _highlightsBox;
 
+  /// Dados pequenos em JSON (perfil, vistos, orações). Fica em memória
+  /// enquanto o armazenamento não foi aberto (testes).
+  Box? _dataBox;
+  final _memory = <String, String>{};
+
   static const int maxHistoryEntries = 500;
 
   Future<void> init() async {
@@ -33,6 +40,28 @@ class AppLocalStore {
     _historyBox = await Hive.openBox(_historyBoxName);
     _notesBox = await Hive.openBox(_notesBoxName);
     _highlightsBox = await Hive.openBox(_highlightsBoxName);
+    _dataBox = await Hive.openBox('dados');
+  }
+
+  // ---------------- Dados em JSON ----------------
+
+  /// Nulo se nunca foi gravado ou se estiver ilegível.
+  Object? readData(String key) {
+    try {
+      final raw = _dataBox == null ? _memory[key] : _dataBox!.get(key);
+      return raw == null ? null : jsonDecode(raw as String);
+    } catch (_) {
+      return null;
+    }
+  }
+
+  Future<void> writeData(String key, Object value) async {
+    final raw = jsonEncode(value);
+    if (_dataBox == null) {
+      _memory[key] = raw;
+    } else {
+      await _dataBox!.put(key, raw);
+    }
   }
 
   // ---------------- Marca-texto ----------------
@@ -124,6 +153,8 @@ class AppLocalStore {
           (_settingsBox.get('noRepeat') as int?) ?? 20),
       widgetTheme: WidgetVisualThemeX.fromName(
           _settingsBox.get('widgetTheme') as String?),
+      widgetContent: WidgetContentKindX.fromName(
+          _settingsBox.get('widgetContent') as String?),
       widgetSize:
           WidgetSizeX.fromName(_settingsBox.get('widgetSize') as String?),
       readingTextSize: ReadingTextSizeX.fromName(
@@ -148,6 +179,7 @@ class AppLocalStore {
       'frequency': settings.frequency.name,
       'noRepeat': settings.noRepeat.count,
       'widgetTheme': settings.widgetTheme.name,
+      'widgetContent': settings.widgetContent.name,
       'widgetSize': settings.widgetSize.name,
       'readingTextSize': settings.readingTextSize.name,
       'dailyNotificationEnabled': settings.dailyNotificationEnabled,

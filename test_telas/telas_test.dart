@@ -18,7 +18,8 @@ import 'package:versiculo_na_tela/domain/models/history_entry.dart';
 import 'package:versiculo_na_tela/domain/models/situation.dart';
 import 'package:versiculo_na_tela/domain/models/verse.dart';
 import 'package:versiculo_na_tela/presentation/biblia/chapter_reader_screen.dart';
-import 'package:versiculo_na_tela/presentation/oracao/orar_screen.dart';
+import 'package:versiculo_na_tela/presentation/cuidado/desabafo_screen.dart';
+import 'package:versiculo_na_tela/presentation/feed/feed_screen.dart';
 import 'package:versiculo_na_tela/presentation/oracao/prayer_screen.dart';
 import 'package:versiculo_na_tela/presentation/shared/app_shell.dart';
 import 'package:versiculo_na_tela/presentation/sos/breathing_screen.dart';
@@ -194,7 +195,35 @@ void main() {
   testWidgets('respire pequeno', (t) => shot(t, 'respire_pequeno',
       const BreathingScreen(sessionId: 'consolo', frozenAt: 3),
       size: const Size(640, 1136), before: () async {}));
-  testWidgets('todas', (t) => shot(t, 'todas', const AllPrayersScreen()));
+  for (final (name, id, scale) in const [
+    ('palavra_verso', 'v:sal.46.5', 1.0),
+    ('palavra_verso_grande', 'v:isa.41.10', 1.4),
+    ('palavra_frase', 'f:20', 1.0),
+    ('palavra_conforto', 'c:tristeza.1', 1.0),
+    ('palavra_ato', 'a:10', 1.0),
+    ('palavra_pergunta', 'p:0', 1.0),
+    ('palavra_quiz', 'q:3', 1.0),
+    ('palavra_oracao', 'o:medo', 1.0),
+  ]) {
+    testWidgets(name, (t) => shot(t, name,
+        Scaffold(body: FeedScreen(only: [app.feed.byId(id)!, app.feed.byId('f:1')!, app.feed.byId('f:2')!])),
+        textScale: scale));
+  }
+  testWidgets('desabafo', (t) => shot(t, 'desabafo',
+      const DesabafoScreen(initialText: 'Estou sem dinheiro, com as contas atrasadas, e não consigo dormir de preocupação'),
+      before: () async {
+        await t.tap(find.text('Receber uma palavra'));
+      }));
+  testWidgets('hoje cuidado', (t) async {
+    await app.checkIn('medo');
+    await shot(t, 'hoje_cuidado', const AppShell());
+  });
+  testWidgets('hoje volta', (t) async {
+    final d = DateTime.now().subtract(const Duration(days: 1));
+    app.checkIns = {'${d.year}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}': 'medo'};
+    await shot(t, 'hoje_volta', const AppShell());
+    app.checkIns = {};
+  });
   testWidgets('tema', (t) => shot(t, 'tema', ThemeVersesScreen(
       situation: kSituations
           .firstWhere((s) => s.themeIds.contains('ansiedade')))));

@@ -72,21 +72,6 @@ class AjustesScreen extends StatelessWidget {
                   }
                 },
               ),
-            const SizedBox(height: 8),
-            const _SettingLabel('Evitar repetições'),
-            const SizedBox(height: 8),
-            Wrap(
-              spacing: 8,
-              runSpacing: 8,
-              children: NoRepeatOption.values
-                  .map((option) => ChoiceChip(
-                        label: Text(option.label),
-                        selected: settings.noRepeat == option,
-                        onSelected: (_) => app.updateSettings(
-                            (s) => s.copyWith(noRepeat: option)),
-                      ))
-                  .toList(),
-            ),
             const SizedBox(height: 12),
             const Text(
                 'O Android pode atrasar a atualização para economizar bateria.',
@@ -94,18 +79,49 @@ class AjustesScreen extends StatelessWidget {
           ],
         ),
         section(
-          title: 'Versículo na tela inicial',
-          subtitle: 'Adicionar o widget em um toque',
+          title: 'Palavra na tela do celular',
+          subtitle: 'Mostra: ${settings.widgetContent.label.toLowerCase()}',
           icon: Icons.add_to_home_screen_rounded,
           children: [
-            const Text('Mostre o versículo sobre a foto da sua tela inicial.'),
-            const SizedBox(height: 12),
+            const _SettingLabel('O que aparece'),
+            const SizedBox(height: 10),
+            SegmentedButton<WidgetContentKind>(
+              showSelectedIcon: false,
+              segments: [
+                for (final kind in WidgetContentKind.values)
+                  ButtonSegment(value: kind, label: Text(kind.label)),
+              ],
+              selected: {settings.widgetContent},
+              onSelectionChanged: (v) => app.setWidgetContent(v.first),
+            ),
+            if (android) ...[
+              const SizedBox(height: 18),
+              const _SettingLabel('Fundo'),
+              const SizedBox(height: 10),
+              SegmentedButton<bool>(
+                showSelectedIcon: false,
+                segments: const [
+                  ButtonSegment(value: false, label: Text('Transparente')),
+                  ButtonSegment(value: true, label: Text('Escuro')),
+                ],
+                selected: {settings.widgetTheme == WidgetVisualTheme.escuro},
+                onSelectionChanged: (v) => app.updateSettings((s) =>
+                    s.copyWith(
+                        widgetTheme: v.first
+                            ? WidgetVisualTheme.escuro
+                            : WidgetVisualTheme.transparente)),
+              ),
+            ],
+            const SizedBox(height: 14),
+            const Text('O texto se ajusta ao espaço e não é cortado. No canto '
+                'do quadro há um botão para trocar a palavra na hora.'),
+            const SizedBox(height: 14),
             SizedBox(
               width: double.infinity,
               child: FilledButton.icon(
                 onPressed: () => addWidgetToHome(context),
                 icon: const Icon(Icons.add_rounded),
-                label: const Text('Ativar na tela inicial'),
+                label: const Text('Colocar na tela inicial'),
               ),
             ),
           ],
@@ -162,7 +178,7 @@ class AjustesScreen extends StatelessWidget {
             ),
           ],
         ),
-        section(
+        if (!android) section(
           title: 'Aparência do widget',
           subtitle: android
               ? 'Fundo transparente · tamanho ${settings.widgetSize.name}'

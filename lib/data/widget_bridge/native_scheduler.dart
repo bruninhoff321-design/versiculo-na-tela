@@ -12,6 +12,25 @@ import '../../domain/models/app_settings.dart';
 class NativeWidgetScheduler {
   static const _channel = MethodChannel('com.versiculonatela.app/widget_scheduler');
 
+  /// Troca agora o que está na tela inicial.
+  Future<void> next() async {
+    try {
+      await _channel.invokeMethod('nextWidget');
+    } on MissingPluginException {
+      // Sem widget nativo nesta plataforma.
+    }
+  }
+
+  /// Abre o discador com o número (a pessoa decide se liga).
+  static Future<bool> dial(String number) async {
+    try {
+      return await _channel.invokeMethod<bool>('dial', {'number': number}) ??
+          false;
+    } catch (_) {
+      return false;
+    }
+  }
+
   Future<void> apply(UpdateFrequency frequency) async {
     try {
       await _channel.invokeMethod('schedule', {

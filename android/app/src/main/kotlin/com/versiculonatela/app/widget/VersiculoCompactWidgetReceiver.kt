@@ -26,7 +26,7 @@ class VersiculoCompactWidgetReceiver : AppWidgetProvider() {
     companion object {
         fun buildRemoteViews(context: Context, data: WidgetData): RemoteViews {
             val views = RemoteViews(context.packageName, R.layout.widget_versiculo_compact)
-            views.setTextViewText(R.id.compact_verse_text, "“" + data.verseText + "”")
+            views.setTextViewText(R.id.compact_verse_text, data.quoted)
             views.setTextViewText(R.id.compact_verse_reference, data.verseReference)
             views.setContentDescription(
                 R.id.compact_widget_root,

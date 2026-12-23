@@ -171,6 +171,21 @@ extension WidgetSizeX on WidgetSize {
   }
 }
 
+/// O que aparece na tela do celular.
+enum WidgetContentKind { ambos, versiculos, frases }
+
+extension WidgetContentKindX on WidgetContentKind {
+  String get label => switch (this) {
+        WidgetContentKind.ambos => 'Os dois',
+        WidgetContentKind.versiculos => 'Versículos',
+        WidgetContentKind.frases => 'Frases',
+      };
+
+  static WidgetContentKind fromName(String? name) =>
+      WidgetContentKind.values.firstWhere((k) => k.name == name,
+          orElse: () => WidgetContentKind.ambos);
+}
+
 /// Todas as preferências do usuário (seções 5, 7, 19, 20, 22 do briefing).
 /// Persistidas em uma Hive box simples de chave/valor — ver
 /// data/local/settings_store.dart.
@@ -178,6 +193,7 @@ class AppSettings {
   final UpdateFrequency frequency;
   final NoRepeatOption noRepeat;
   final WidgetVisualTheme widgetTheme;
+  final WidgetContentKind widgetContent;
   final WidgetSize widgetSize;
   final ReadingTextSize readingTextSize;
   final bool dailyNotificationEnabled;
@@ -190,6 +206,7 @@ class AppSettings {
     this.frequency = UpdateFrequency.min60,
     this.noRepeat = NoRepeatOption.next20,
     this.widgetTheme = WidgetVisualTheme.transparente,
+    this.widgetContent = WidgetContentKind.ambos,
     this.widgetSize = WidgetSize.medium,
     this.readingTextSize = ReadingTextSize.normal,
     this.dailyNotificationEnabled = false,
@@ -203,6 +220,7 @@ class AppSettings {
     UpdateFrequency? frequency,
     NoRepeatOption? noRepeat,
     WidgetVisualTheme? widgetTheme,
+    WidgetContentKind? widgetContent,
     WidgetSize? widgetSize,
     ReadingTextSize? readingTextSize,
     bool? dailyNotificationEnabled,
@@ -215,6 +233,7 @@ class AppSettings {
       frequency: frequency ?? this.frequency,
       noRepeat: noRepeat ?? this.noRepeat,
       widgetTheme: widgetTheme ?? this.widgetTheme,
+      widgetContent: widgetContent ?? this.widgetContent,
       widgetSize: widgetSize ?? this.widgetSize,
       readingTextSize: readingTextSize ?? this.readingTextSize,
       dailyNotificationEnabled:

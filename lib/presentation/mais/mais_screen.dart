@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../ajustes/ajustes_screen.dart';
-import '../descubra/descubra_screen.dart';
+import '../cuidado/desabafo_screen.dart';
 import '../favoritos/favoritos_screen.dart';
 import '../historico/historico_screen.dart';
 import '../shared/widget_setup.dart';
@@ -56,11 +56,11 @@ class MaisScreen extends StatelessWidget {
           onTap: () => _push(context, 'Histórico', const HistoricoScreen()),
         ),
         ListTile(
-          leading: Icon(Icons.search_rounded, color: gold),
-          title: const Text('Encontrar uma palavra para mim'),
+          leading: Icon(Icons.edit_note_rounded, color: gold),
+          title: const Text('Contar o que estou vivendo'),
           trailing: const Icon(Icons.chevron_right_rounded),
           onTap: () => Navigator.of(context).push(
-              MaterialPageRoute(builder: (_) => const DescubraScreen())),
+              MaterialPageRoute(builder: (_) => const DesabafoScreen())),
         ),
         ListTile(
           leading: Icon(Icons.widgets_rounded, color: gold),

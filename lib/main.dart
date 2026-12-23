@@ -6,6 +6,7 @@ import 'package:provider/provider.dart';
 
 import 'app.dart';
 import 'data/audio/narration_service.dart';
+import 'data/conteudo/content_updates.dart';
 import 'data/local/app_local_store.dart';
 import 'data/notifications/notification_service.dart';
 import 'data/repositories/theme_taxonomy_repository_impl.dart';
@@ -31,6 +32,7 @@ Future<void> main() async {
     taxonomyRepository: AssetThemeTaxonomyRepository(),
     localStore: localStore,
     widgetSync: WidgetSyncService(),
+    updates: ContentUpdates(),
     notifications: NotificationService(),
   );
   // bootstrap() é assíncrono; a UI mostra um loading (ver app.dart) até
