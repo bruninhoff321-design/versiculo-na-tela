@@ -159,9 +159,6 @@ class NeedDetector {
     if (scores.length > 1 && (scores['gratidao'] ?? 0) <= 4) {
       scores.remove('gratidao');
     }
-    if (scores['feliz'] == null && clean.contains(' infeliz')) {
-      scores.remove('gratidao');
-    }
     final order = scores.keys.toList()
       ..sort((a, b) => scores[b]!.compareTo(scores[a]!));
     return NeedReading(

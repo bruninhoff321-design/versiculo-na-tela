@@ -2,6 +2,9 @@ name: Fotos das telas
 on:
   push:
     branches: [ visual/telas ]
+concurrency:
+  group: telas
+  cancel-in-progress: true
 permissions:
   contents: write
 jobs:
@@ -16,8 +19,8 @@ jobs:
         run: |
           mkdir -p saida
           flutter analyze --no-fatal-infos --no-fatal-warnings 2>&1 | tee saida/analise.txt || true
-          flutter test 2>&1 | tail -60 | tee saida/testes.txt || true
-          flutter test --update-goldens test_telas/telas_test.dart > saida/telas.txt 2>&1 || true
+          timeout 400 flutter test --timeout 60s 2>&1 | tail -60 | tee saida/testes.txt || true
+          timeout 400 flutter test --timeout 90s --update-goldens test_telas/telas_test.dart > saida/telas.txt 2>&1 || true
           cp test_telas/fotos/*.png saida/ || true
       - run: |
           cd saida && git init -q -b visual/fotos && git add .

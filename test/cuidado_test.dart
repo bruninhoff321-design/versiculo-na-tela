@@ -67,7 +67,7 @@ void main() {
         jsonDecode(File('assets/cartoes.json').readAsStringSync())
             as Map<String, dynamic>));
 
-    test('por 40 dias nenhum versículo, frase ou atitude se repete', () {
+    test('por 38 dias nenhum versículo, frase ou atitude se repete', () {
       final seen = <String, int>{};
       for (var day = 0; day < 38; day++) {
         final cards = FeedBuilder(
