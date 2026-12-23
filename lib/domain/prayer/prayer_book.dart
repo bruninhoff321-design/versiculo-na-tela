@@ -58,9 +58,11 @@ class PrayerBook {
     return null;
   }
 
-  /// Junta orações novas baixadas, sem duplicar.
+  /// Junta orações baixadas. As que já vieram no app sem os tempos do áudio
+  /// são completadas; as gravadas dentro do app não mudam.
   PrayerBook merge(PrayerBook extra) => PrayerBook([
-        ...all,
+        for (final p in all)
+          if (p.cloud && p.times.isEmpty) extra.byId(p.id) ?? p else p,
         for (final p in extra.all)
           if (byId(p.id) == null) p,
       ]);

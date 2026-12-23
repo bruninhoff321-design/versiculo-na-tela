@@ -54,6 +54,22 @@ void main() {
         book.all.length);
   });
 
+  test('o catálogo completa as orações da nuvem e traz novas', () {
+    Prayer make(String id, {bool cloud = true, bool timed = false}) => Prayer(
+        id: id,
+        period: 'manha',
+        theme: null,
+        title: id,
+        sentences: const ['Amém, Senhor.'],
+        cloud: cloud,
+        times: timed ? const {'homem': [1.8]} : const {});
+    final merged = PrayerBook([make('a'), make('b', cloud: false)]).merge(
+        PrayerBook([make('a', timed: true), make('b', timed: true), make('c')]));
+    expect([for (final p in merged.all) p.id], ['a', 'b', 'c']);
+    expect(merged.byId('a')!.timesFor('homem'), [1.8]);
+    expect(merged.byId('b')!.cloud, isFalse);
+  });
+
   test('toda oração tem áudio e tempos nas duas vozes', () {
     for (final voice in ['homem', 'mulher']) {
       for (final p in book.all) {
@@ -61,8 +77,8 @@ void main() {
           expect(
               File('assets/oracoes/$voice/${p.id}.m4a').existsSync(), isTrue,
               reason: '$voice/${p.id}');
+          expect(p.timesFor(voice).length, p.sentences.length);
         }
-        expect(p.timesFor(voice).length, p.sentences.length);
       }
       final comfort = (jsonDecode(File('assets/palavras_conforto.json')
           .readAsStringSync()) as Map)['mensagens'] as Map;
