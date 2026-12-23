@@ -21,6 +21,7 @@ import 'package:versiculo_na_tela/presentation/biblia/chapter_reader_screen.dart
 import 'package:versiculo_na_tela/presentation/oracao/orar_screen.dart';
 import 'package:versiculo_na_tela/presentation/oracao/prayer_screen.dart';
 import 'package:versiculo_na_tela/presentation/shared/app_shell.dart';
+import 'package:versiculo_na_tela/presentation/sos/breathing_screen.dart';
 import 'package:versiculo_na_tela/presentation/state/app_state.dart';
 import 'package:versiculo_na_tela/presentation/temas/theme_verses_screen.dart';
 
@@ -126,8 +127,10 @@ void main() {
   });
 
   Future<void> shot(WidgetTester tester, String name, Widget screen,
-      {Future<void> Function()? before, double textScale = 1}) async {
-    tester.view.physicalSize = const Size(780, 1688);
+      {Future<void> Function()? before,
+      double textScale = 1,
+      Size size = const Size(780, 1688)}) async {
+    tester.view.physicalSize = size;
     tester.view.devicePixelRatio = 2;
     addTearDown(tester.view.reset);
     await tester.pumpWidget(ChangeNotifierProvider.value(
@@ -175,6 +178,21 @@ void main() {
   });
   testWidgets('oracao', (t) =>
       shot(t, 'oracao', const PrayerScreen(morning: true)));
+  for (final (name, at, scale) in const [
+    ('respire_inicio', 3.0, 1.0),
+    ('respire_inspire', 11.5, 1.0),
+    ('respire_solte', 16.0, 1.0),
+    ('respire_grande', 3.0, 1.6),
+    ('respire_fim', 999.0, 1.0),
+    ('respire_fim_grande', 999.0, 1.6),
+  ]) {
+    testWidgets(name, (t) => shot(t, name,
+        BreathingScreen(sessionId: 'consolo', frozenAt: at), textScale: scale,
+        before: () async {}));
+  }
+  testWidgets('respire pequeno', (t) => shot(t, 'respire_pequeno',
+      const BreathingScreen(sessionId: 'consolo', frozenAt: 3),
+      size: const Size(640, 1136), before: () async {}));
   testWidgets('todas', (t) => shot(t, 'todas', const AllPrayersScreen()));
   testWidgets('tema', (t) => shot(t, 'tema', ThemeVersesScreen(
       situation: kSituations

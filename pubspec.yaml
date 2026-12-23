@@ -67,6 +67,9 @@ flutter:
     - assets/musicas/
     - assets/palavras_conforto.json
     - assets/oracoes.json
+    - assets/respire.json
+    - assets/respire/homem/
+    - assets/respire/mulher/
     - assets/oracoes/homem/
     - assets/oracoes/mulher/
     - assets/conforto/homem/

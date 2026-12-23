@@ -223,7 +223,8 @@ class VoicePicker extends StatelessWidget {
 }
 
 /// Abre a escolha de voz.
-void showVoicePicker(BuildContext context) => showModalBottomSheet<void>(
+Future<void> showVoicePicker(BuildContext context) =>
+    showModalBottomSheet<void>(
       context: context,
       showDragHandle: true,
       builder: (_) => const SafeArea(

@@ -102,6 +102,31 @@ class NarrationService {
         ),
       );
 
+  /// Respiração guiada: voz, música e ondas num áudio só.
+  Future<void> playBreathing(String id, String title) => _toggle(
+        'respire:$id',
+        () async => (
+          AudioSource.asset('assets/respire/${voice.value}/$id.m4a',
+              tag: _tag('respire-$id', title)) as AudioSource,
+          const <double>[],
+        ),
+      );
+
+  /// Posição do áudio [id] em segundos, ou nulo se não é ele que toca.
+  double? positionOf(String id) => speaking.value == id
+      ? _player.position.inMicroseconds / Duration.microsecondsPerSecond
+      : null;
+
+  bool get paused => speaking.value != null && !_player.playing;
+
+  Future<void> pause() async {
+    if (speaking.value != null) await _player.pause();
+  }
+
+  void resume() {
+    if (speaking.value != null) unawaited(_player.play());
+  }
+
   Future<void> toggleChapter(String abbr, int chapter, String title) =>
       _toggle('cap:$abbr.$chapter', () async {
         final (file, times) = await _chapterAudio(abbr, chapter);

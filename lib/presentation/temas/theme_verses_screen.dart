@@ -8,6 +8,7 @@ import '../../domain/models/situation.dart';
 import '../../domain/models/verse.dart';
 import '../oracao/prayer_screen.dart';
 import '../shared/share_image.dart';
+import '../../domain/breathing/breathing_session.dart';
 import '../shared/ui.dart';
 import '../shared/verse_actions.dart';
 import '../sos/breathing_screen.dart';
@@ -75,7 +76,9 @@ class _ThemeVersesScreenState extends State<ThemeVersesScreen> {
               style: OutlinedButton.styleFrom(
                   minimumSize: const Size.fromHeight(48)),
               onPressed: () => Navigator.of(context).push(
-                  MaterialPageRoute(builder: (_) => const BreathingScreen())),
+                  MaterialPageRoute<void>(
+                      builder: (_) =>
+                          BreathingScreen(sessionId: breathingFor(themes)))),
               icon: const Icon(Icons.spa_rounded),
               label: const Text('Respirar com Deus (1 minuto)'),
             ),
