@@ -1,9 +1,9 @@
 name: Gravar orações
 on:
   push:
-    branches: [ vozes/novas ]
+    branches: [ vozes/video ]
 concurrency:
-  group: novas
+  group: video
   cancel-in-progress: true
 permissions:
   contents: write
@@ -15,8 +15,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        voz: [ homem, mulher ]
-        parte: [ 0, 1, 2, 3, 4, 5, 6, 7 ]
+        voz: [ mulher ]
+        parte: [ 0, 1 ]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,10 +27,10 @@ jobs:
           pip install -q qwen-tts soundfile faster-whisper num2words
           sudo fallocate -l 12G /mnt/sw && sudo chmod 600 /mnt/sw && sudo mkswap /mnt/sw && sudo swapon /mnt/sw
       - env: { MALLOC_ARENA_MAX: 2 }
-        run: python ferramentas/voz/oracoes.py ${{ matrix.voz }} ${{ matrix.parte }} 8
+        run: python ferramentas/voz/video.py ${{ matrix.voz }} ${{ matrix.parte }}
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: "oracoes-${{ matrix.voz }}-${{ matrix.parte }}", path: saida }
+        with: { name: "oracoes-${{ matrix.voz }}-${{ matrix.parte }}", path: "saida" }
   juntar:
     needs: gravar
     if: always()
@@ -38,15 +38,7 @@ jobs:
     steps:
       - uses: actions/download-artifact@v4
         with: { path: saida, merge-multiple: true }
-      - env: { GH_TOKEN: '${{ github.token }}' }
-        run: |
-          export GH_REPO=${{ github.repository }}
-          gh release view conteudo >/dev/null 2>&1 || gh release create conteudo --latest=false --prerelease --title "Conteúdo do app" --notes "Orações em áudio e novidades do app Bíblia e Oração."
-          mkdir -p envio
-          for v in homem mulher; do for f in saida/oracoes/$v/*.m4a; do mv "$f" "envio/$v-$(basename $f)"; done; done
-          rm -rf saida/oracoes
-          ls envio/*.m4a | xargs -n 20 sh -c 'gh release upload conteudo --clobber "$@" || (sleep 60; gh release upload conteudo --clobber "$@")' _
       - run: |
-          cd saida && git init -q -b audio/novas && git add .
+          cd saida && git init -q -b audio/video && git add .
           git -c user.name=robo -c user.email=robo@users.noreply.github.com commit -qm "Orações gravadas"
-          git push -f https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} audio/novas
+          git push -f https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} audio/video
