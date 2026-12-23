@@ -57,7 +57,6 @@ const kDailyVerseIds = [
   '1jo.4.19',
   'isa.43.19',
   'sal.94.19',
-  'rom.8.39',
   'pro.16.9',
   'mat.6.34',
   'fil.1.6',
