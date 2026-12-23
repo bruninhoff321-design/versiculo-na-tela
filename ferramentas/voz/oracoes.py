@@ -15,8 +15,6 @@ for o in json.load(open("assets/oracoes.json")):
     k = o["tema"] or o["periodo"]; cont[k] = cont.get(k, 0) + 1; i = cont[k]
     mus = {"manha": ("amanhecer", "esperanca"), "noite": ("presenca", "descanso")}.get(o["periodo"], ("aguas_tranquilas", "presenca"))[(i - 1) % 2]
     fila.append(("oracoes", o["id"], o["frases"], mus))
-for tema, ms in json.load(open("assets/palavras_conforto.json"))["mensagens"].items():
-    for i, m in enumerate(ms): fila.append(("conforto", f"{tema}_{i}", sent(m), None))
 # reparte por tamanho para as máquinas terminarem juntas
 carga = [0] * total; minha = []
 for f in sorted(fila, key=lambda f: -sum(map(len, f[2]))):

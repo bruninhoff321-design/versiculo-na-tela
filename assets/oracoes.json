@@ -1,1675 +1,2527 @@
 [
 {
-"id": "manha_01",
+"id": "manha_31",
 "periodo": "manha",
 "tema": null,
-"titulo": "Antes de tudo",
+"titulo": "Café com Deus",
 "frases": [
-"Pai querido, obrigado por mais uma manhã.",
-"Antes de olhar o celular e as preocupações do dia, eu quero olhar para ti.",
-"Tu conheces o meu coração e sabes do que eu preciso, até daquilo que eu nem sei pedir.",
-"Organiza os meus pensamentos.",
-"Põe em primeiro lugar o que importa de verdade.",
-"Caminha comigo hoje, e que a tua paz chegue antes de mim em cada lugar onde eu entrar.",
+"Senhor, enquanto a casa acorda, eu separo este minuto para ti.",
+"Senta à mesa comigo.",
+"Abençoa o que eu vou comer e quem vai comer comigo.",
+"Abençoa também a mesa de quem hoje não tem o que servir.",
+"Que eu não passe pelas pessoas com pressa demais para enxergar cada uma.",
+"Fica por perto o dia inteiro.",
 "Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "manha_02",
+"id": "manha_32",
 "periodo": "manha",
 "tema": null,
-"titulo": "Misericórdias novas",
+"titulo": "Olhos abertos",
 "frases": [
-"Senhor, a tua Palavra diz que as tuas misericórdias se renovam a cada manhã.",
-"Então esta manhã eu recebo a minha parte.",
-"Não quero carregar para hoje a culpa de ontem.",
-"O que eu errei, eu te entrego.",
-"O que eu perdi, eu confio a ti.",
-"Dá-me olhos novos para enxergar as pessoas e um coração leve para recomeçar.",
-"Que este dia não seja a repetição do anterior, mas uma página que tu escreves comigo. Amém."
-],
-"tempos": {}
-},
-{
-"id": "manha_03",
-"periodo": "manha",
-"tema": null,
-"titulo": "Pão de cada dia",
-"frases": [
-"Pai nosso, que sustentas os pássaros e vestes as flores do campo, cuida também da minha casa.",
-"Dá-nos hoje o pão deste dia.",
-"Abençoa o trabalho das minhas mãos e abre portas honestas.",
-"Livra-me da inveja e do desespero.",
-"Ensina-me a dividir, mesmo quando for pouco, e a agradecer antes mesmo de ver o resultado.",
-"Eu confio que tu sabes do que nós precisamos.",
+"Pai, abre os meus olhos nesta manhã.",
+"Eu costumo ver primeiro o que falta, e quase não vejo o que já recebi.",
+"Mostra-me hoje um motivo de alegria que estava bem na minha frente.",
+"Mostra-me também uma pessoa que precisa de mim.",
+"E quando eu enxergar, dá-me coragem para agir.",
 "Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "manha_04",
+"id": "manha_33",
 "periodo": "manha",
 "tema": null,
-"titulo": "Boca que abençoa",
+"titulo": "Antes da correria",
 "frases": [
-"Deus de bondade, guarda hoje a minha boca.",
-"Que eu não machuque ninguém com uma palavra dita na pressa.",
-"Quando alguém me provocar, dá-me a coragem de responder com calma.",
-"Quando alguém estiver caindo, que a minha palavra ajude a levantar.",
-"Tira de mim a reclamação que virou costume e coloca um louvor no lugar dela.",
-"Que as pessoas saiam melhores depois de conversar comigo. Amém."
-],
-"tempos": {}
-},
-{
-"id": "manha_05",
-"periodo": "manha",
-"tema": null,
-"titulo": "Passos firmes",
-"frases": [
-"Senhor, tu és a lâmpada que ilumina os meus passos.",
-"Eu não preciso ver a estrada inteira, só o próximo pedaço do caminho.",
-"Mostra-me para onde ir hoje.",
-"Fecha as portas que me fariam mal, mesmo que eu insista em bater nelas.",
-"Abre as que têm o teu cuidado do outro lado.",
-"E, se eu tiver que esperar, que eu espere em paz, sabendo que tu não te atrasas.",
+"Deus, o dia ainda nem começou e a minha cabeça já está correndo.",
+"Eu paro aqui, de propósito, para lembrar quem cuida de mim.",
+"O relógio não manda na minha vida, tu mandas.",
+"Dá-me ritmo certo, nem parado, nem desesperado.",
+"Que eu faça bem uma coisa de cada vez.",
 "Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "manha_06",
+"id": "manha_34",
 "periodo": "manha",
 "tema": null,
-"titulo": "Pela minha família",
+"titulo": "Palavras com cuidado",
 "frases": [
-"Pai, nesta manhã eu coloco a minha família diante de ti.",
-"Tu conheces cada nome, cada luta e cada silêncio dentro da nossa casa.",
-"Protege quem saiu cedo.",
-"Fortalece quem está doente.",
-"Traz de volta quem se afastou.",
-"Que hoje exista entre nós mais abraço do que cobrança, mais escuta do que grito.",
-"Faz da nossa casa um lugar onde tu gostas de morar.",
+"Senhor, hoje eu vou falar muita coisa.",
+"Cuida da minha boca.",
+"Segura a resposta atravessada, a fofoca e a reclamação.",
+"Coloca em mim palavras que levantam, que explicam com calma, que pedem perdão quando é preciso.",
+"Que alguém termine o dia melhor por causa de algo que eu disse.",
 "Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "manha_07",
+"id": "manha_35",
 "periodo": "manha",
 "tema": null,
-"titulo": "Coragem para hoje",
+"titulo": "Porta certa",
 "frases": [
-"Deus forte, há coisas neste dia que me assustam.",
-"Uma conversa difícil, uma resposta que não chega, uma conta para pagar.",
-"Eu não vou fingir que não sinto medo.",
-"Mas eu te peço: segura a minha mão.",
-"Tu disseste a Josué que fosse forte e corajoso, porque estarias com ele por onde andasse.",
-"Diz isso de novo ao meu coração.",
-"Contigo, eu dou mais um passo. Amém."
-],
-"tempos": {}
-},
-{
-"id": "manha_08",
-"periodo": "manha",
-"tema": null,
-"titulo": "Gratidão simples",
-"frases": [
-"Obrigado, Senhor, pelo ar que entrou nos meus pulmões enquanto eu dormia.",
-"Obrigado pela água, pelo café, pela luz que entra pela janela.",
-"Obrigado pelas pessoas que se importam comigo, mesmo quando não sabem dizer.",
-"Eu passo por tantos milagres correndo.",
-"Hoje eu quero passar devagar.",
-"Ensina-me a ser grato pelo que eu tenho enquanto espero pelo que ainda falta.",
+"Pai, existem portas que eu quero muito abrir.",
+"Eu coloco cada uma delas diante de ti.",
+"Abre as que são para o meu bem e fecha as que eu insisto em forçar.",
+"Se a resposta for espere, ajuda-me a esperar sem amargura.",
+"Eu prefiro o teu tempo ao meu desespero.",
 "Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "manha_09",
+"id": "manha_36",
 "periodo": "manha",
 "tema": null,
-"titulo": "Trabalho abençoado",
+"titulo": "Luz na janela",
 "frases": [
-"Senhor, eu te entrego o trabalho deste dia.",
-"Que eu faça bem feito até aquilo que ninguém vai ver.",
-"Dá-me paciência com quem é difícil, atenção para não errar e humildade para aprender.",
-"Se eu ainda procuro emprego, sustenta a minha esperança e guia os meus passos até a porta certa.",
-"Que o cansaço de hoje tenha sentido, e que eu volte para casa em paz. Amém."
-],
-"tempos": {}
-},
-{
-"id": "manha_10",
-"periodo": "manha",
-"tema": null,
-"titulo": "Coração de criança",
-"frases": [
-"Jesus, tu chamaste as crianças para perto e disseste que o Reino é de quem se parece com elas.",
-"Devolve-me hoje um pouco dessa simplicidade.",
-"Que eu consiga confiar sem precisar controlar tudo.",
-"Que eu consiga rir, perdoar rápido e pedir ajuda sem vergonha.",
-"Eu venho a ti como filho, sem discurso ensaiado.",
-"Só fica perto de mim.",
-"Isso já me basta para começar o dia. Amém."
-],
-"tempos": {}
-},
-{
-"id": "manha_11",
-"periodo": "manha",
-"tema": null,
-"titulo": "Livra-me do mal",
-"frases": [
-"Pai, guarda a minha saída e a minha entrada.",
-"Livra-me do acidente, da violência, da mentira e da má companhia.",
-"Livra-me também do mal que nasce dentro de mim: o orgulho, a preguiça, a vontade de me vingar.",
-"Cobre com a tua proteção as pessoas que eu amo, estejam onde estiverem.",
-"O Senhor é a minha luz e a minha salvação.",
-"De quem terei medo?",
+"Deus querido, a luz entrou pela janela sem eu pedir.",
+"Assim também chega o teu amor.",
+"Obrigado por não esperares que eu mereça.",
+"Entra nos cantos escuros da minha vida, nos lugares onde eu escondo medo e vergonha.",
+"Ilumina com carinho.",
+"Eu quero viver às claras contigo.",
 "Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "manha_12",
+"id": "manha_37",
 "periodo": "manha",
 "tema": null,
-"titulo": "Um dia de cada vez",
+"titulo": "Proteção no caminho",
 "frases": [
-"Senhor Jesus, tu ensinaste que basta a cada dia o seu mal.",
-"Mas eu costumo sofrer hoje pelo mês que vem.",
-"Traz-me de volta para o agora.",
-"O que é de hoje, ajuda-me a resolver.",
-"O que é de amanhã, ajuda-me a deixar contigo.",
-"Que eu não perca a beleza deste dia por causa de um problema que talvez nem aconteça.",
-"Eu escolho viver um dia de cada vez, com a tua graça. Amém."
-],
-"tempos": {}
-},
-{
-"id": "manha_13",
-"periodo": "manha",
-"tema": null,
-"titulo": "Usa a minha vida",
-"frases": [
-"Deus, hoje eu não venho só pedir.",
-"Eu venho me oferecer.",
-"Se alguém precisar de um ouvido, que seja o meu.",
-"Se alguém precisar de um prato de comida, abre a minha mão.",
-"Se alguém estiver pensando em desistir, coloca-me no caminho dessa pessoa com a palavra certa.",
-"Que a minha fé não fique só na boca, mas apareça nas atitudes.",
-"Usa a minha vida do jeito que ela é.",
+"Senhor, eu vou sair, e muita gente que eu amo também vai.",
+"Guarda cada rua, cada ônibus, cada moto, cada estrada.",
+"Livra-nos do acidente, da violência e do perigo que a gente nem percebe.",
+"Leva cada um e traz de volta para casa em paz.",
+"Tu és o nosso escudo.",
 "Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "manha_14",
+"id": "manha_38",
 "periodo": "manha",
 "tema": null,
-"titulo": "Pelo meu corpo",
+"titulo": "Coragem de começar",
 "frases": [
-"Pai, obrigado por este corpo que me carrega.",
-"Cuida das dores que eu sinto e das que eu ainda não percebi.",
-"Dá sabedoria aos médicos, e a mim, coragem para me cuidar sem adiar.",
-"Abençoa quem acorda hoje num hospital e quem passou a noite ao lado de uma cama.",
-"Que eu trate o meu corpo com respeito, com descanso e com alimento.",
-"Ele é presente teu.",
+"Pai, há algo que eu venho adiando há muito tempo.",
+"Tu sabes o que é.",
+"Às vezes não é preguiça, é medo de não dar certo.",
+"Dá-me hoje coragem para o primeiro passo, mesmo pequeno, mesmo imperfeito.",
+"Eu não preciso ver o caminho inteiro.",
+"Preciso só saber que tu vais comigo.",
 "Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "manha_15",
+"id": "manha_39",
 "periodo": "manha",
 "tema": null,
-"titulo": "Quando falta vontade",
+"titulo": "Um coração leve",
 "frases": [
-"Senhor, hoje eu acordei sem vontade.",
-"O corpo levantou, mas a alma ficou deitada.",
-"Eu não tenho muitas palavras para te dar.",
-"Mesmo assim eu vim, porque sei que tu não me recebes só nos dias bons.",
-"Dá-me o mínimo de força para a próxima hora, e depois para a outra.",
-"Coloca perto de mim alguém com quem eu possa conversar.",
-"E me lembra, bem baixinho, que tu não desististe de mim. Amém."
-],
-"tempos": {}
-},
-{
-"id": "manha_16",
-"periodo": "manha",
-"tema": null,
-"titulo": "Sabedoria para escolher",
-"frases": [
-"Deus de toda sabedoria, hoje eu vou ter que escolher.",
-"Livra-me de decidir com raiva, com pressa ou só para agradar os outros.",
-"Se eu estiver errado, corrige-me com carinho.",
-"Mostra-me conselheiros sinceros.",
-"Dá-me humildade para ouvir um não.",
-"Que a minha escolha não machuque ninguém e não me afaste de ti.",
-"A tua Palavra promete sabedoria a quem pede, e eu estou pedindo.",
+"Deus, eu não quero carregar para hoje a briga de ontem.",
+"Tira de mim o rancor que eu fico alimentando em silêncio.",
+"Dá-me um coração leve, que ri fácil e perdoa rápido.",
+"Se eu precisar conversar com alguém, prepara a minha voz e o ouvido dessa pessoa. Que haja paz.",
 "Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "manha_17",
+"id": "manha_40",
 "periodo": "manha",
 "tema": null,
-"titulo": "Paz no trânsito da vida",
+"titulo": "Trabalho com sentido",
 "frases": [
-"Senhor, o mundo lá fora corre, buzina e empurra.",
-"Eu não quero correr por dentro também.",
-"Coloca em mim um lugar quieto onde o barulho não alcança.",
-"Que eu consiga esperar na fila sem raiva, ouvir uma crítica sem desabar e receber um elogio sem me achar maior.",
-"Que quem me encontrar hoje sinta um pouco da tua calma.",
-"Tu és a minha paz no meio da pressa. Amém."
-],
-"tempos": {}
-},
-{
-"id": "manha_18",
-"periodo": "manha",
-"tema": null,
-"titulo": "Pelos meus filhos",
-"frases": [
-"Pai, eu coloco nas tuas mãos as crianças e os jovens que eu amo.",
-"Protege a mente deles do que não faz bem.",
-"Escolhe com eles os amigos.",
-"Dá-lhes alegria limpa, coragem para dizer não e certeza de que são amados.",
-"E a mim, dá paciência, tempo e um bom exemplo.",
-"Que eles aprendam sobre ti mais pelo meu jeito de viver do que pelos meus conselhos.",
+"Senhor, abençoa o trabalho de hoje, seja em casa, na rua, na roça ou no escritório.",
+"Dá-me capricho no que ninguém vê e honestidade no que ninguém confere.",
+"Que o meu esforço sustente a minha casa e sirva a outras pessoas.",
+"E que eu não esqueça que valho mais do que produzo.",
 "Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "manha_19",
+"id": "manha_41",
 "periodo": "manha",
 "tema": null,
-"titulo": "O bom pastor",
+"titulo": "Pelos que procuram emprego",
 "frases": [
-"Senhor, tu és o meu pastor, e nada me faltará.",
-"Guia-me hoje a águas tranquilas.",
-"Quando eu me distrair e sair do caminho, vem me buscar, como tu fizeste com aquela ovelha perdida.",
-"Refrigera a minha alma.",
-"E, se este dia passar por um vale escuro, que eu perceba os teus passos ao lado dos meus.",
-"Bondade e misericórdia me seguirão.",
-"É assim que eu quero viver hoje. Amém."
-],
-"tempos": {}
-},
-{
-"id": "manha_20",
-"periodo": "manha",
-"tema": null,
-"titulo": "Recomeçar sem vergonha",
-"frases": [
-"Deus paciente, eu já prometi mudar tantas vezes.",
-"Já comecei e parei, já caí no mesmo lugar.",
-"Mas o dia nasceu de novo, e isso me diz que tu ainda acreditas em recomeços.",
-"Eu quero tentar outra vez, desta vez menos na minha força e mais na tua.",
-"Dá-me uma vitória pequena hoje. Só uma.",
-"E amanhã a gente continua.",
-"Obrigado por não te cansares de mim.",
+"Pai, eu oro por quem acordou hoje sem trabalho.",
+"Tu conheces o aperto no peito quando a conta chega.",
+"Abre uma porta, manda uma mensagem, coloca a pessoa certa no caminho.",
+"Sustenta a esperança dessa casa enquanto a resposta não vem.",
+"E se essa pessoa sou eu, segura a minha mão.",
 "Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "manha_21",
+"id": "manha_42",
 "periodo": "manha",
 "tema": null,
-"titulo": "Pelo Brasil",
+"titulo": "Pequenos começos",
 "frases": [
-"Pai, hoje eu oro pelo nosso país.",
-"Olha para as famílias que perderam a casa com a chuva e para as que sofrem com a seca.",
-"Consola quem chora um filho.",
-"Dá honestidade a quem governa e coragem a quem faz o bem.",
-"Que não falte comida na mesa, remédio no posto e professor na escola.",
-"Cura a nossa divisão.",
-"E que a mudança que eu peço comece pelo meu jeito de tratar o meu vizinho. Amém."
-],
-"tempos": {}
-},
-{
-"id": "manha_22",
-"periodo": "manha",
-"tema": null,
-"titulo": "Quem eu sou em ti",
-"frases": [
-"Senhor, o mundo me mede pelo que eu tenho, pelo que eu visto e por quantos me aplaudem.",
-"Mas tu me conheces pelo nome.",
-"Tu me formaste antes que alguém me visse.",
-"Hoje eu não quero viver me comparando.",
-"Lembra-me do meu valor quando alguém me diminuir, e lembra-me do valor do outro quando eu me achar melhor. Eu sou teu.",
-"Isso é suficiente.",
+"Deus, eu queria mudar tudo de uma vez.",
+"Mas tu fazes crescer a semente devagar, debaixo da terra, sem barulho.",
+"Ensina-me a não desprezar os pequenos começos.",
+"Um hábito melhor, uma página lida, uma palavra boa.",
+"Que eu seja fiel no pouco de hoje.",
 "Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "manha_23",
+"id": "manha_43",
 "periodo": "manha",
 "tema": null,
-"titulo": "Escutar a tua voz",
+"titulo": "Paz nas notícias",
 "frases": [
-"Fala, Senhor, que eu quero ouvir.",
-"Há tanta voz dentro da minha cabeça: a voz do medo, a voz da cobrança, a voz de quem um dia me machucou.",
-"Hoje eu quero reconhecer a tua.",
-"Fala comigo pela Bíblia, por um amigo, por um silêncio.",
-"E, quando tu falares, dá-me a coragem de obedecer, mesmo que seja num detalhe pequeno.",
-"Eu deixo a porta aberta. Podes entrar. Amém."
-],
-"tempos": {}
-},
-{
-"id": "manha_24",
-"periodo": "manha",
-"tema": null,
-"titulo": "Alegria que não depende",
-"frases": [
-"Deus da alegria, eu já coloquei a minha felicidade em tanta coisa que acaba.",
-"Hoje eu te peço aquela alegria que não depende da notícia, do saldo ou da resposta de ninguém.",
-"Uma alegria mansa, que fica.",
-"Que eu cante lavando a louça, que eu sorria para quem não espera.",
-"Mesmo com lutas, eu tenho motivos, porque tu estás comigo.",
-"A alegria do Senhor é a minha força. Amém."
-],
-"tempos": {}
-},
-{
-"id": "manha_25",
-"periodo": "manha",
-"tema": null,
-"titulo": "Amar quem é difícil",
-"frases": [
-"Jesus, amar quem me trata bem é fácil.",
-"Mas tu pediste mais do que isso.",
-"Tu sabes o nome que me veio à cabeça agora.",
-"Eu não consigo sozinho.",
-"Tira a dureza do meu coração.",
-"Ajuda-me a ver a dor que existe atrás daquele jeito de ser.",
-"Dá-me sabedoria para colocar limites sem colocar ódio.",
-"E, se eu for a pessoa difícil de alguém, perdoa-me e ensina-me a mudar. Amém."
-],
-"tempos": {}
-},
-{
-"id": "manha_26",
-"periodo": "manha",
-"tema": null,
-"titulo": "Começo de semana",
-"frases": [
-"Senhor, um novo tempo se abre na minha frente, e eu o coloco inteiro em tuas mãos.",
-"Abençoa os compromissos, os encontros e também os imprevistos.",
-"Que eu não esqueça de ti no meio da correria.",
-"Reserva comigo um momento por dia para respirar e orar.",
-"Que no fim eu possa olhar para trás e dizer: até aqui o Senhor me ajudou.",
+"Senhor, o mundo acordou cheio de notícias difíceis.",
+"Eu não quero fechar os olhos, mas também não quero viver com medo.",
+"Consola quem está em meio à guerra, à enchente, à fome.",
+"Guia quem tem poder de decidir.",
+"E mostra o que eu posso fazer aqui, no lugar onde eu moro.",
 "Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "manha_27",
+"id": "manha_44",
 "periodo": "manha",
 "tema": null,
-"titulo": "Sonhos guardados",
+"titulo": "Abraço na alma",
 "frases": [
-"Pai, tu conheces os sonhos que eu guardei numa gaveta.",
-"Alguns eu parei de contar para as pessoas.",
-"Hoje eu os mostro para ti de novo.",
-"Se eles vêm de ti, sopra vida neles e mostra-me o primeiro passo.",
-"Se não vêm, dá-me paz para soltar e um sonho melhor para abraçar.",
-"Livra-me de desistir por medo do que os outros vão dizer.",
-"O meu futuro está seguro contigo. Amém."
+"Pai, tem dias em que eu acordo sentindo um vazio que não sei explicar.",
+"Hoje eu trago esse vazio para ti.",
+"Abraça a minha alma.",
+"Lembra-me de que eu fui sonhado por ti, de que o meu nome é conhecido no céu.",
+"Eu não sou um acaso. Eu sou teu.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "manha_28",
+"id": "manha_45",
 "periodo": "manha",
 "tema": null,
-"titulo": "Força na fraqueza",
+"titulo": "Paciência em casa",
 "frases": [
-"Deus, eu gosto de parecer forte.",
-"Mas tu sabes onde dói.",
-"Hoje eu não preciso esconder nada de ti.",
-"A tua Palavra diz que a tua graça me basta, e que o teu poder se aperfeiçoa na fraqueza.",
-"Então aqui está a minha fraqueza, Senhor.",
-"Faz dela um lugar onde a tua força apareça.",
-"Levanta a minha cabeça.",
-"Que eu vá até onde eu consigo, e que tu me leves o resto do caminho. Amém."
+"Deus, é dentro de casa que a minha paciência acaba mais rápido.",
+"Perdoa-me quando eu guardo o melhor de mim para os de fora.",
+"Dá-me hoje uma voz mais mansa e um olhar mais demorado.",
+"Que as pessoas que moram comigo se sintam amadas, e não apenas cobradas. Começa por mim.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "manha_29",
+"id": "manha_46",
 "periodo": "manha",
 "tema": null,
-"titulo": "Manhã de louvor",
+"titulo": "Tudo o que respira",
 "frases": [
-"Bendize, ó minha alma, ao Senhor.",
-"Eu te louvo pelo sol que nasceu sem eu pedir.",
-"Louvo pelo perdão que eu recebi sem merecer.",
-"Louvo pelas vezes em que tu me livraste e eu nem fiquei sabendo.",
-"Tu és bom quando a vida está fácil e continuas bom quando ela aperta.",
-"Que a minha primeira palavra hoje seja obrigado.",
-"E que a última também seja.",
+"Senhor, tudo o que respira pode te louvar, e eu ainda respiro.",
+"Então eu te louvo.",
+"Pela água, pelo vento, pelo canto dos passarinhos, pelo cheiro da chuva.",
+"Pela vida que continua, apesar de tudo.",
+"Recebe a minha gratidão simples, sem palavras bonitas, mas de verdade.",
 "Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "manha_30",
+"id": "manha_47",
 "periodo": "manha",
 "tema": null,
-"titulo": "Vem comigo",
+"titulo": "Sem comparar",
 "frases": [
-"Jesus, eu não quero só começar o dia contigo.",
-"Quero que tu venhas junto.",
-"Vem comigo para o trabalho, para a cozinha, para o ônibus, para a conversa que eu tenho adiado.",
-"Senta comigo na hora do almoço.",
-"Fica do meu lado quando eu estiver só.",
-"Que eu me lembre de ti no meio da tarde, e não apenas quando algo der errado.",
-"Vamos juntos, Senhor.",
-"Eu estou pronto. Amém."
-],
-"tempos": {}
-},
-{
-"id": "noite_01",
-"periodo": "noite",
-"tema": null,
-"titulo": "Descanso em ti",
-"frases": [
-"Senhor, o dia terminou, e eu chego até ti do jeito que estou.",
-"Obrigado por me trazeres até aqui.",
-"Eu deixo do lado da cama tudo o que pesa: o que eu não consegui fazer, o que eu disse sem pensar, o que ainda não tem resposta. Tu não dormes.",
-"Então eu posso dormir.",
-"Guarda a minha casa, acalma a minha respiração e enche este quarto com a tua paz.",
+"Pai, livra-me hoje de medir a minha vida pela vida dos outros.",
+"Eu vejo as fotos e esqueço que ninguém mostra as lutas.",
+"A minha história tem outro tempo e outro caminho.",
+"Ajuda-me a ficar feliz com a vitória de quem está perto.",
+"E a cuidar com alegria do que tu colocaste nas minhas mãos.",
 "Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "noite_02",
-"periodo": "noite",
+"id": "manha_48",
+"periodo": "manha",
 "tema": null,
-"titulo": "Em paz me deito",
+"titulo": "Dia de prova",
 "frases": [
-"Em paz eu me deito e logo adormeço, porque só tu, Senhor, me fazes viver em segurança.",
-"Eu repito essas palavras até o meu coração acreditar nelas.",
-"Afasta de mim o susto, o pesadelo e a insônia.",
-"Põe os teus anjos ao redor da nossa casa.",
-"E, se eu acordar de madrugada, que o meu primeiro pensamento seja que tu estás aqui. Boa noite, Pai. Amém."
-],
-"tempos": {}
-},
-{
-"id": "noite_03",
-"periodo": "noite",
-"tema": null,
-"titulo": "Perdão desta noite",
-"frases": [
-"Pai, antes de dormir eu quero ser sincero. Hoje eu falhei.",
-"Talvez no tom de voz, talvez num pensamento, talvez no bem que eu podia ter feito e não fiz. Perdoa-me.",
-"Eu também quero perdoar quem me feriu hoje, mesmo que ainda doa.",
-"Não deixes o sol se pôr sobre a minha raiva.",
-"Lava o meu coração, para que amanhã ele acorde limpo.",
+"Deus, hoje eu tenho algo importante para enfrentar, e o meu coração sabe disso.",
+"Acalma o meu corpo.",
+"Traz à memória o que eu aprendi.",
+"Que eu faça a minha parte com dedicação e deixe o resultado contigo.",
+"Aconteça o que acontecer, o teu amor por mim não vai mudar no fim do dia.",
 "Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "noite_04",
-"periodo": "noite",
+"id": "manha_49",
+"periodo": "manha",
 "tema": null,
-"titulo": "Três motivos",
+"titulo": "Pelos doentes",
 "frases": [
-"Deus de amor, eu paro agora para lembrar do que foi bom hoje.",
-"Uma conversa, um sorriso, uma comida gostosa, um perigo que não aconteceu.",
-"Talvez o dia tenha sido pesado, mas tu escondeste nele alguma delicadeza.",
-"Abre os meus olhos para encontrá-la.",
-"Eu te agradeço por três coisas, e digo cada uma no silêncio do meu coração.",
-"Obrigado, Senhor.",
-"Que eu durma com gratidão. Amém."
-],
-"tempos": {}
-},
-{
-"id": "noite_05",
-"periodo": "noite",
-"tema": null,
-"titulo": "Pelos que não dormem",
-"frases": [
-"Senhor, enquanto eu me deito, há gente acordada.",
-"O enfermeiro no plantão, a mãe com o bebê no colo, o motorista na estrada, quem espera notícia num corredor de hospital.",
-"Fica com cada um deles esta noite.",
-"Visita também quem dorme na rua e quem chora escondido no travesseiro.",
-"E, se amanhã eu puder ajudar alguém assim, não me deixes passar direto.",
+"Senhor, eu te apresento quem acordou hoje num hospital ou numa cama em casa.",
+"Alivia a dor, orienta os médicos, dá força a quem cuida.",
+"Que o tratamento faça efeito e que o medo diminua.",
+"Entra em cada quarto com a tua paz.",
+"Tu és o Deus que cura e que fica ao lado.",
 "Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "noite_06",
-"periodo": "noite",
+"id": "manha_50",
+"periodo": "manha",
 "tema": null,
-"titulo": "Mente quieta",
+"titulo": "Raízes fundas",
 "frases": [
-"Pai, o meu corpo está deitado, mas a minha cabeça continua correndo.",
-"Ela repete conversas, calcula contas e inventa problemas.",
-"Vem aquietar os meus pensamentos, como Jesus acalmou o vento e o mar.",
-"Um por um, eu entrego cada pensamento nas tuas mãos. Eu solto. Eu respiro. Eu descanso.",
-"Amanhã a gente cuida do que for preciso.",
-"Agora é hora de dormir. Amém."
-],
-"tempos": {}
-},
-{
-"id": "noite_07",
-"periodo": "noite",
-"tema": null,
-"titulo": "Guarda a nossa casa",
-"frases": [
-"Senhor, abençoa cada cômodo desta casa.",
-"Abençoa a porta, para que o mal não entre.",
-"Abençoa a mesa, para que nunca falte pão nem conversa.",
-"Abençoa os quartos, para que haja descanso e respeito.",
-"Guarda quem dorme aqui e quem hoje dorme longe.",
-"Se houve briga, traz reconciliação antes do amanhecer.",
-"Que esta casa seja tua, hoje e sempre.",
+"Pai, eu não quero uma fé que cai com qualquer vento.",
+"Faz as minhas raízes crescerem para baixo, onde ninguém vê.",
+"Que eu te busque também quando está tudo bem, e não só no aperto.",
+"Alimenta-me com a tua palavra.",
+"Assim, quando a seca chegar, eu ainda vou ter folhas verdes.",
 "Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "noite_08",
-"periodo": "noite",
+"id": "manha_51",
+"periodo": "manha",
 "tema": null,
-"titulo": "Quando o dia foi difícil",
+"titulo": "Alguém para ajudar",
 "frases": [
-"Deus de consolo, hoje não foi fácil.",
-"Houve momentos em que eu quis desistir.",
-"Eu não entendo tudo o que aconteceu, e não vou fingir que entendo.",
-"Mas eu cheguei ao fim do dia, e sei que não cheguei sem ninguém.",
-"Recolhe as minhas lágrimas.",
-"Cuida da parte de mim que está machucada.",
-"O choro pode durar uma noite, mas a alegria vem pela manhã.",
-"Eu espero por ela contigo. Amém."
-],
-"tempos": {}
-},
-{
-"id": "noite_09",
-"periodo": "noite",
-"tema": null,
-"titulo": "Pelos meus pais",
-"frases": [
-"Pai do céu, eu te peço pelos meus pais e por todos os que cuidaram de mim.",
-"Se estão comigo, dá-lhes saúde, companhia e noites tranquilas.",
-"Se já partiram, obrigado pela marca que deixaram na minha vida.",
-"Se houve feridas entre nós, começa a curá-las.",
-"Ensina-me a honrar a minha história e a ser cuidado para quem vem depois de mim.",
+"Deus, coloca no meu caminho alguém que eu possa ajudar hoje.",
+"Pode ser com dinheiro, com tempo, com um ouvido atento ou com um simples bom dia.",
+"Tira de mim a desculpa de que é pouco.",
+"Nas tuas mãos, cinco pães alimentaram uma multidão.",
+"Usa o pouco que eu tenho.",
 "Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "noite_10",
-"periodo": "noite",
+"id": "manha_52",
+"periodo": "manha",
 "tema": null,
-"titulo": "Sombra do Altíssimo",
+"titulo": "Quando nada anima",
 "frases": [
-"Eu descanso, Senhor, à sombra das tuas asas.",
-"Tu és o meu refúgio e a minha fortaleza, o meu Deus, em quem eu confio.",
-"Não preciso ter medo do que assusta de noite, nem da notícia que pode chegar de dia.",
-"Cobre-me com o teu cuidado.",
-"Cobre também aqueles que eu amo, cada um pelo nome.",
-"Esta noite eu durmo debaixo da tua proteção. Amém."
-],
-"tempos": {}
-},
-{
-"id": "noite_11",
-"periodo": "noite",
-"tema": null,
-"titulo": "Soltar o controle",
-"frases": [
-"Senhor, eu gosto de ter tudo nas minhas mãos, e isso me cansa tanto.",
-"Esta noite eu abro as mãos.",
-"Solto o que eu não posso mudar.",
-"Solto a opinião dos outros.",
-"Solto a resposta que ainda não veio.",
-"O mundo vai continuar girando enquanto eu durmo, porque ele nunca dependeu de mim. Depende de ti.",
-"Que alívio é saber disso.",
-"Boa noite, meu Deus. Amém."
-],
-"tempos": {}
-},
-{
-"id": "noite_12",
-"periodo": "noite",
-"tema": null,
-"titulo": "Obrigado por hoje",
-"frases": [
-"Obrigado, Jesus, por este dia que não volta mais.",
-"Obrigado pelas pessoas que cruzaram o meu caminho.",
-"Obrigado pelo trabalho, pelo descanso, pelo que eu aprendi.",
-"Obrigado até pelo que não deu certo, porque talvez tu estivesses me protegendo.",
-"Guarda o que foi bom na minha memória e leva embora o que só faz peso.",
-"Eu fecho este dia nas tuas mãos. Amém."
-],
-"tempos": {}
-},
-{
-"id": "noite_13",
-"periodo": "noite",
-"tema": null,
-"titulo": "Pela cura",
-"frases": [
-"Deus que cura, esta noite eu te apresento quem está doente.",
-"Tu conheces o nome e o lugar da dor.",
-"Alivia o sofrimento, dá sono tranquilo e guia a mão de quem cuida.",
-"Se a cura demorar, que não demore a tua presença.",
-"Fortalece a família que acompanha e sente medo em silêncio.",
-"E cuida também das feridas que nenhum exame mostra.",
-"Nós confiamos em ti.",
+"Senhor, hoje eu levantei sem vontade nenhuma.",
+"Eu não vou fingir para ti.",
+"Peço só o bastante para as próximas horas.",
+"Um pouco de ânimo, um pouco de luz, um motivo para continuar.",
+"Se for preciso, manda alguém para caminhar do meu lado.",
+"Eu confio que tu trabalhas até nos dias sem cor.",
 "Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "noite_14",
-"periodo": "noite",
+"id": "manha_53",
+"periodo": "manha",
 "tema": null,
-"titulo": "Silêncio com Deus",
+"titulo": "Mãos dadas",
 "frases": [
-"Senhor, eu falei tanto hoje.",
-"Agora eu só quero ficar perto de ti.",
-"Sem pedir nada por um instante.",
-"Eu respiro devagar e lembro que tu estás aqui.",
-"Tu me conheces, tu me vês, tu me amas.",
-"Não preciso provar nada.",
-"Não preciso ser melhor antes de chegar perto.",
-"Fica comigo neste silêncio, até o sono chegar.",
-"O teu amor é o meu lugar de descanso. Amém."
+"Pai, eu não quero caminhar na tua frente, nem ficar para trás.",
+"Quero andar de mãos dadas contigo.",
+"Quando eu apertar o passo por ansiedade, puxa-me de volta.",
+"Quando eu travar de medo, encoraja-me.",
+"Que no fim deste dia eu possa olhar para trás e ver que tu estavas em tudo.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "noite_15",
-"periodo": "noite",
+"id": "manha_54",
+"periodo": "manha",
 "tema": null,
-"titulo": "Pelo amanhã",
+"titulo": "Gratidão pelo corpo",
 "frases": [
-"Pai, amanhã já me preocupa um pouco.",
-"Mas tu já estás lá, preparando o que eu ainda não vejo.",
+"Deus, obrigado por este corpo que me trouxe até aqui.",
+"Pelos olhos que ainda veem alguma beleza, pelas mãos que trabalham, pelo coração que bate sem eu mandar.",
+"Perdoa-me quando eu falo mal dele.",
+"Ensina-me a cuidar bem do que tu fizeste.",
+"Hoje eu quero me tratar com carinho.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "manha_55",
+"periodo": "manha",
+"tema": null,
+"titulo": "Resposta mansa",
+"frases": [
+"Senhor, é possível que hoje alguém me provoque.",
+"Prepara desde já a minha resposta.",
+"A tua palavra diz que a resposta mansa acalma a ira.",
+"Que eu respire antes de falar e pense antes de mandar a mensagem.",
+"Que ninguém tire de mim a paz que tu me deste.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "manha_56",
+"periodo": "manha",
+"tema": null,
+"titulo": "Pelos meus amigos",
+"frases": [
+"Pai, obrigado pelos amigos que tu me deste.",
+"Pelos que estão perto e pelos que a vida levou para longe.",
+"Abençoa cada um hoje.",
+"Socorre quem está sofrendo e não me contou.",
+"Faz de mim um amigo que escuta, que guarda segredo e que aparece.",
+"E traz de volta as amizades que valem a pena.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "manha_57",
+"periodo": "manha",
+"tema": null,
+"titulo": "Livre da culpa",
+"frases": [
+"Deus, há um erro antigo que ainda me visita de manhã.",
+"Eu já pedi perdão, e tu já me perdoaste.",
+"Ajuda-me a acreditar nisso.",
+"Onde eu puder consertar, dá-me humildade.",
+"Onde não houver mais conserto, dá-me paz.",
+"Eu quero viver como quem foi perdoado de verdade.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "manha_58",
+"periodo": "manha",
+"tema": null,
+"titulo": "Alegria de criança",
+"frases": [
+"Senhor, devolve-me a alegria simples que eu tinha quando era criança.",
+"Aquela que se encantava com pouco.",
+"Que hoje eu consiga rir de alguma coisa, brincar com alguém, olhar o céu por um momento.",
+"A vida é séria, mas tu também fizeste as flores.",
+"Obrigado pela beleza que não serve para nada além de alegrar.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "manha_59",
+"periodo": "manha",
+"tema": null,
+"titulo": "No teu ritmo",
+"frases": [
+"Pai, tu fizeste o mundo com dia e noite, com trabalho e descanso.",
+"Eu é que esqueço de parar.",
+"Mostra-me hoje a hora de insistir e a hora de respirar.",
+"Que eu não troque a minha saúde nem a minha família por pressa.",
+"O que é teu para mim não vai fugir.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "manha_60",
+"periodo": "manha",
+"tema": null,
+"titulo": "Uma nova chance",
+"frases": [
+"Deus, obrigado porque a tua misericórdia se renova hoje cedo, antes mesmo de eu acordar.",
+"Ontem ficou para trás.",
+"Este dia está limpo, ainda sem nenhum erro.",
+"Eu quero escrever nele alguma coisa boa.",
+"Conduz a minha mão.",
+"E se eu borrar a página, ensina-me a continuar.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "manha_61",
+"periodo": "manha",
+"tema": null,
+"titulo": "Pela minha cidade",
+"frases": [
+"Senhor, abençoa a cidade onde eu moro.",
+"Abençoa quem varre a rua, quem dirige o ônibus, quem atende no posto de saúde, quem abre o comércio.",
+"Guarda os bairros esquecidos.",
+"Tira os jovens do caminho da violência.",
+"Dá justiça aos que governam.",
+"E que eu também seja parte da resposta desta oração.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "manha_62",
+"periodo": "manha",
+"tema": null,
+"titulo": "Ouvidos atentos",
+"frases": [
+"Pai, eu peço muito e escuto pouco.",
+"Hoje eu quero fazer diferente.",
+"Fala comigo pela tua palavra, por um conselho, por um silêncio, até por uma criança.",
+"Dá-me ouvidos atentos e um coração que obedece.",
+"Quando a tua voz for diferente da minha vontade, ajuda-me a escolher a tua voz.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "manha_63",
+"periodo": "manha",
+"tema": null,
+"titulo": "Firme no deserto",
+"frases": [
+"Deus, há fases que parecem um deserto.",
+"O caminho é longo e a sombra é pouca.",
+"Mas foi no deserto que tu mandaste o pão do céu e fizeste água sair da rocha.",
+"Então eu não vou desistir aqui no meio.",
+"Dá-me o sustento deste dia.",
+"Amanhã eu volto e peço outra vez.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "manha_64",
+"periodo": "manha",
+"tema": null,
+"titulo": "Honrar quem me criou",
+"frases": [
+"Senhor, obrigado por quem cuidou de mim quando eu não sabia cuidar de mim.",
+"Abençoa essa pessoa hoje, esteja onde estiver.",
+"Se houve feridas, cura com calma.",
+"Se há distância, mostra um caminho.",
+"E se já partiu, obrigado por tudo de bom que ficou em mim.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "manha_65",
+"periodo": "manha",
+"tema": null,
+"titulo": "Dinheiro no lugar certo",
+"frases": [
+"Pai, cuida da minha relação com o dinheiro.",
+"Dá-me o necessário, sabedoria para gastar e alegria para repartir.",
+"Livra-me da dívida que tira o sono e da ganância que nunca se satisfaz.",
+"Que eu use as coisas e ame as pessoas, nunca o contrário.",
+"A minha segurança está em ti.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "manha_66",
+"periodo": "manha",
+"tema": null,
+"titulo": "Fé do tamanho certo",
+"frases": [
+"Deus, a minha fé hoje parece pequena.",
+"Mas Jesus falou de um grão de mostarda, e isso me consola.",
+"Eu trago o que tenho.",
+"Pega esse pouquinho e planta.",
+"Que ele cresça diante de cada dificuldade, até virar sombra para outras pessoas também.",
+"Eu creio, ajuda-me a crer mais.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "manha_67",
+"periodo": "manha",
+"tema": null,
+"titulo": "Roupa nova por dentro",
+"frases": [
+"Senhor, eu escolho a roupa que vou usar, mas também quero escolher como vou por dentro.",
+"Veste-me de bondade, de humildade e de paciência.",
+"Tira de mim o orgulho que aperta e a raiva que pesa.",
+"E, por cima de tudo, coloca o amor, que combina com qualquer dia.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "manha_68",
+"periodo": "manha",
+"tema": null,
+"titulo": "Quando eu não entendo",
+"frases": [
+"Pai, há coisas na minha vida que eu não entendo.",
+"Eu já perguntei muitas vezes por quê.",
+"Hoje eu quero perguntar de outro jeito: o que tu queres fazer em mim no meio disso.",
+"Eu não preciso de todas as respostas para te seguir.",
+"Basta que tu fiques comigo.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "manha_69",
+"periodo": "manha",
+"tema": null,
+"titulo": "Bênção sobre a semana",
+"frases": [
+"Deus, abençoa cada dia desta semana.",
+"Os compromissos marcados e as surpresas que eu não esperava.",
+"Dá-me disciplina para o que é importante e leveza para o que não é.",
+"Que eu chegue ao final com menos coisas feitas pela metade e mais momentos vividos por inteiro.",
 "Vai na minha frente.",
-"Prepara as conversas, abre os caminhos e adoça os corações.",
-"Que eu acorde com disposição e sem medo.",
-"E, se amanhã eu esquecer desta oração, tu não te esqueças de mim.",
-"Eu sei que tu não esqueces.",
-"Por isso eu durmo em paz.",
 "Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "noite_16",
-"periodo": "noite",
+"id": "manha_70",
+"periodo": "manha",
 "tema": null,
-"titulo": "Coração agradecido",
+"titulo": "Teu amor me basta",
 "frases": [
-"Bendize ao Senhor, ó minha alma, e não te esqueças de nenhum dos seus benefícios.",
-"Ele perdoa, ele cura, ele levanta.",
-"Esta noite eu olho para trás e vejo quantas vezes tu me sustentaste sem eu perceber.",
-"Quantas portas tu fechaste para o meu bem.",
-"Perdoa a minha pressa em reclamar.",
-"Ensina a minha alma a lembrar.",
-"Obrigado por seres fiel até quando eu não sou. Amém."
-],
-"tempos": {}
-},
-{
-"id": "noite_17",
-"periodo": "noite",
-"tema": null,
-"titulo": "Reconciliação",
-"frases": [
-"Deus de paz, há uma pessoa com quem eu não estou bem.",
-"Tu sabes quem é e sabes o que aconteceu.",
-"Eu não quero dormir com o coração fechado.",
-"Se eu errei, mostra-me e dá-me coragem para pedir desculpas.",
-"Se eu fui ferido, cura-me sem pressa e ensina-me a colocar limites sem amargura.",
-"Abençoa essa pessoa esta noite.",
-"E faz em nós o que nós não conseguimos fazer. Amém."
-],
-"tempos": {}
-},
-{
-"id": "noite_18",
-"periodo": "noite",
-"tema": null,
-"titulo": "Luz na escuridão",
-"frases": [
-"Jesus, tu és a luz do mundo.",
-"Quando a noite cai aqui fora e às vezes também aqui dentro, acende a tua luz em mim.",
-"Clareia os cantos onde eu escondo a tristeza.",
-"Mostra-me que a escuridão não te assusta e não te afasta.",
-"Para ti, a noite brilha como o dia.",
-"Fica comigo até amanhecer, Senhor.",
-"E, quando o sol nascer, que eu ainda te encontre perto. Amém."
-],
-"tempos": {}
-},
-{
-"id": "noite_19",
-"periodo": "noite",
-"tema": null,
-"titulo": "Força renovada",
-"frases": [
-"Senhor, o meu corpo está sem forças e a minha alma também pede descanso.",
-"Tu prometeste renovar as forças de quem espera em ti. Eu espero.",
-"Enquanto eu durmo, refaz o que o dia gastou.",
-"Restaura a minha paciência, a minha fé e o meu bom humor.",
-"Que o sono desta noite seja presente das tuas mãos.",
-"Amanhã eu quero levantar voo como a águia, um pouco mais leve. Amém."
-],
-"tempos": {}
-},
-{
-"id": "noite_20",
-"periodo": "noite",
-"tema": null,
-"titulo": "Pelos amigos",
-"frases": [
-"Pai, obrigado pelos amigos que tu colocaste na minha vida.",
-"Pelos que ficaram e também pelos que passaram e deixaram algo bom.",
-"Cuida de cada um nesta noite.",
-"Se algum deles está sofrendo calado, mostra-me, para que eu mande uma mensagem, faça uma visita, dê um abraço.",
-"E, se eu ando sem companhia, aproxima de mim gente sincera.",
-"Ninguém foi feito para caminhar só. Amém."
-],
-"tempos": {}
-},
-{
-"id": "noite_21",
-"periodo": "noite",
-"tema": null,
-"titulo": "Confissão da fé",
-"frases": [
-"Senhor, eu creio.",
-"E, quando a dúvida aparece, eu peço: ajuda a minha falta de fé.",
-"Eu creio que tu me ouves, mesmo quando o céu parece calado.",
-"Creio que o teu amor é maior do que o meu erro.",
-"Creio que a última palavra sobre a minha vida é tua.",
-"Hoje eu não tenho todas as respostas, mas eu tenho a ti.",
-"E é nesta certeza que eu descanso.",
+"Senhor, eu gasto tanta força tentando agradar todo mundo.",
+"E no fim do dia ainda acho que falhei.",
+"Lembra-me de que eu já sou amado.",
+"Eu não preciso provar nada para ti.",
+"Que eu faça o bem por amor, e não por medo de ser deixado de lado.",
+"O teu amor me basta.",
 "Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "noite_22",
-"periodo": "noite",
+"id": "manha_71",
+"periodo": "manha",
 "tema": null,
-"titulo": "Pelas crianças",
+"titulo": "Pelos professores",
 "frases": [
-"Jesus, amigo das crianças, visita esta noite cada menino e cada menina.",
-"Os que dormem em cama quente e os que dormem com fome.",
-"Os que ouviram uma história antes de dormir e os que ouviram uma briga.",
-"Protege a infância deles.",
-"Dá coragem aos adultos para cuidarem como devem.",
-"E sara a criança que ainda existe dentro de mim.",
-"Que todos nós durmamos no teu colo. Amém."
-],
-"tempos": {}
-},
-{
-"id": "noite_23",
-"periodo": "noite",
-"tema": null,
-"titulo": "Fim de semana",
-"frases": [
-"Senhor, mais uma etapa se completa, e eu paro para respirar.",
-"Tu também descansaste e viste que tudo era bom.",
-"Ensina-me a descansar sem culpa.",
-"Obrigado pelo que foi vencido e pelo que ainda está em construção.",
-"Que os próximos dias tragam encontros à mesa, riso solto e um tempo contigo na tua Palavra.",
-"Eu entrego a ti o que passou.",
-"E espero com alegria o que vem. Amém."
-],
-"tempos": {}
-},
-{
-"id": "noite_24",
-"periodo": "noite",
-"tema": null,
-"titulo": "Livra-me da solidão",
-"frases": [
-"Deus presente, à noite a casa fica quieta, e às vezes o silêncio dói.",
-"Tu disseste que nunca me deixarias nem me abandonarias.",
-"Faz-me sentir isso agora.",
-"Senta-te aqui na beira da minha cama.",
-"Lembra-me das pessoas a quem eu posso ligar amanhã.",
-"Cura em mim a sensação de que ninguém se importa. Tu te importas.",
-"Eu descanso na tua companhia.",
+"Pai, eu oro hoje pelas escolas.",
+"Abençoa os professores que ensinam com cansaço e mesmo assim não desistem.",
+"Abençoa os alunos, principalmente os que chegam com fome ou com medo.",
+"Que cada criança encontre alguém que acredite nela.",
+"E dá também a mim vontade de aprender, em qualquer idade.",
 "Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "noite_25",
-"periodo": "noite",
+"id": "manha_72",
+"periodo": "manha",
 "tema": null,
-"titulo": "Pelos que sofrem",
+"titulo": "Água para a sede",
 "frases": [
-"Pai, o mundo sofre, e eu vejo tudo isso nas notícias.",
-"Esta noite eu não quero apenas assistir. Eu quero orar.",
-"Consola quem perdeu alguém hoje.",
-"Abriga quem perdeu a casa.",
-"Faz calar as armas.",
-"Levanta pessoas boas no lugar certo.",
-"E não deixes o meu coração se acostumar com a dor dos outros.",
-"Venha a nós o teu Reino, Senhor.",
-"Vem depressa, com a tua paz. Amém."
+"Deus, a minha alma tem sede.",
+"Eu já procurei em muitos lugares, na distração, na tela, na opinião dos outros.",
+"A sede sempre volta.",
+"Tu és a água viva.",
+"Enche-me hoje de um jeito que transborde.",
+"Que eu não viva de gole em gole, mas ligado à fonte.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "noite_26",
-"periodo": "noite",
+"id": "manha_73",
+"periodo": "manha",
 "tema": null,
-"titulo": "Mãos vazias",
+"titulo": "A verdade que liberta",
 "frases": [
-"Senhor, eu venho a ti de mãos vazias.",
-"Não trago grandes feitos, só um dia comum e um coração que tenta.",
-"E sei que tu gostas de encher mãos vazias.",
-"Enche as minhas de paciência, de esperança e de amor.",
-"Recebe o pouco que eu fiz e faz render, como tu fizeste com aqueles cinco pães.",
-"Nada do que é entregue a ti se perde.",
-"Boa noite, Senhor. Amém."
+"Senhor, dá-me coragem de viver na verdade.",
+"Livra-me da mentira pequena, do elogio falso, da desculpa inventada.",
+"Mostra-me também as mentiras que eu conto para mim, quando digo que não tenho valor ou que nada vai mudar.",
+"A tua verdade liberta.",
+"Eu quero andar nela hoje.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "noite_27",
-"periodo": "noite",
+"id": "manha_74",
+"periodo": "manha",
 "tema": null,
-"titulo": "Sono de confiança",
+"titulo": "Manso e forte",
 "frases": [
-"Jesus, tu dormiste no barco enquanto a tempestade rugia.",
-"Tu não dormias por descuido.",
-"Dormias porque confiavas no Pai.",
-"Dá-me esta noite um pouco desse sono.",
-"A minha tempestade ainda não passou, mas eu sei quem está comigo no barco.",
-"Diz ao vento dentro de mim: acalma-te.",
-"E, quando o barulho parar, que eu descubra que o tempo todo tu estavas aqui. Amém."
+"Pai, ensina-me que ser manso não é ser fraco.",
+"Jesus era manso e enfrentou a tempestade.",
+"Dá-me firmeza para dizer não quando for preciso e doçura para dizer sim com alegria.",
+"Que eu defenda quem não consegue se defender.",
+"Que a minha força nunca sirva para ferir.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "noite_28",
-"periodo": "noite",
+"id": "manha_75",
+"periodo": "manha",
 "tema": null,
-"titulo": "Cura das lembranças",
+"titulo": "O dia do outro",
 "frases": [
-"Deus que conhece todos os meus dias, algumas lembranças voltam sempre de noite.",
-"Tu sabes quais são.",
-"Eu não consigo apagá-las, mas posso colocá-las na tua frente.",
-"Entra comigo nelas.",
-"Onde houve culpa, traz perdão.",
-"Onde houve dor, traz cuidado.",
-"Dá-me coragem para procurar ajuda quando o peso for demais.",
-"O passado não é maior do que tu.",
-"Eu descanso em quem faz novas todas as coisas. Amém."
+"Deus, cada pessoa que eu encontrar hoje carrega uma luta que eu não conheço.",
+"O motorista impaciente, a atendente calada, o vizinho difícil.",
+"Dá-me um olhar que não julga depressa.",
+"Que eu seja gentil sem esperar nada em troca.",
+"Talvez a minha gentileza seja a resposta da oração de alguém.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "noite_29",
-"periodo": "noite",
+"id": "manha_76",
+"periodo": "manha",
 "tema": null,
-"titulo": "Abraço do Pai",
+"titulo": "Reconstruir",
 "frases": [
-"Pai, eu penso naquele filho que voltou para casa com um discurso pronto, e o pai nem deixou que ele terminasse.",
-"Correu e o abraçou.",
-"É assim que eu quero dormir hoje, dentro desse abraço.",
-"Mesmo que eu tenha ido longe, mesmo que eu volte com vergonha.",
-"Obrigado por veres em mim um filho, e não apenas os meus erros.",
-"Eu estou em casa.",
-"Eu posso descansar. Amém."
+"Senhor, algumas coisas na minha vida caíram.",
+"Eu olho para os pedaços e não sei por onde começar.",
+"Neemias reconstruiu os muros pedra por pedra, com uma mão no trabalho e o coração em ti.",
+"Mostra-me a primeira pedra de hoje.",
+"Eu coloco a mão, e tu dás a força.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "noite_30",
-"periodo": "noite",
+"id": "manha_77",
+"periodo": "manha",
 "tema": null,
-"titulo": "Última palavra",
+"titulo": "Santo dia comum",
 "frases": [
-"Senhor, que a última palavra deste dia seja o teu nome.",
-"Não a preocupação, não a briga, não a notícia ruim. O teu nome. Pai, eu te amo.",
-"Jesus, eu confio em ti.",
-"Espírito Santo, fica comigo.",
-"Guarda o meu sono, a minha família e o meu amanhã.",
-"Se eu acordar, viverei para ti.",
-"E em cada momento, eu sou teu.",
-"Que a graça do Senhor repouse sobre nós. Amém."
+"Pai, talvez hoje não aconteça nada extraordinário.",
+"A mesma rua, a mesma louça, as mesmas tarefas.",
+"Ensina-me a te encontrar no dia comum.",
+"Jesus passou anos numa carpintaria antes de fazer o primeiro milagre.",
+"Que eu faça as coisas pequenas com amor grande.",
+"Isso também é te servir.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "paz_1",
-"periodo": "qualquer",
-"tema": "paz",
-"titulo": "Paz no meio do barulho",
+"id": "manha_78",
+"periodo": "manha",
+"tema": null,
+"titulo": "Meu nome na tua mão",
 "frases": [
-"Senhor, eu preciso de paz.",
-"Não aquela que depende de tudo estar resolvido, mas a tua, que excede todo entendimento.",
-"Há barulho em volta de mim e há barulho dentro de mim.",
-"Entra e aquieta.",
-"Mostra-me o que eu posso largar hoje.",
-"Que eu fale mais baixo, respire mais fundo e confie mais.",
-"Jesus, tu disseste: a minha paz vos dou.",
-"Eu recebo essa paz agora. Amém."
+"Deus, a tua palavra diz que o meu nome está gravado na palma das tuas mãos.",
+"Que lugar seguro para morar.",
+"Quando alguém me esquecer hoje, tu não vais me esquecer.",
+"Quando eu me sentir invisível, tu continuas me vendo.",
+"Eu começo o dia descansando nisso.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "paz_2",
-"periodo": "qualquer",
-"tema": "paz",
-"titulo": "Um lugar quieto",
+"id": "manha_79",
+"periodo": "manha",
+"tema": null,
+"titulo": "Menos peso",
 "frases": [
-"Pai, leva-me a um lugar quieto junto de ti.",
-"Eu tenho corrido tanto que esqueci como é ficar em silêncio.",
-"Tira das minhas costas a pressa e a cobrança.",
-"Se existe um conflito perto de mim, faz de mim alguém que acalma, e não alguém que incendeia.",
-"Que a minha casa, a minha mente e o meu sono sejam lugares da tua paz.",
-"Fica aqui, Senhor. Amém."
+"Senhor, revisa comigo a bagagem que eu carrego.",
+"Quantas coisas não são minhas.",
+"A culpa que não me pertence, o problema que eu não posso resolver, a expectativa que colocaram em mim.",
+"Ajuda-me a deixar no chão o que não é para hoje.",
+"Eu quero andar com menos peso e mais fé.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "ansiedade_1",
-"periodo": "qualquer",
-"tema": "ansiedade",
-"titulo": "Quando o coração acelera",
+"id": "manha_80",
+"periodo": "manha",
+"tema": null,
+"titulo": "Esperança teimosa",
 "frases": [
-"Senhor, o meu coração está acelerado.",
-"A minha mente corre para o pior final possível.",
-"Eu paro e respiro.",
-"Tu estás aqui, neste exato momento.",
-"A tua Palavra me convida a lançar sobre ti toda a minha ansiedade, porque tu cuidas de mim. Então eu lanço.",
-"O medo do amanhã, eu entrego.",
-"O que eu não controlo, eu entrego.",
-"Fica comigo, uma respiração de cada vez. Amém."
+"Pai, dá-me uma esperança teimosa.",
+"Daquelas que continuam de pé quando todo mundo já desistiu.",
+"Não uma ilusão, mas a certeza de que tu ainda não terminaste a tua obra.",
+"Eu olho para trás e vejo de quantas coisas tu já me livraste.",
+"Por que duvidar agora?",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "ansiedade_2",
-"periodo": "qualquer",
-"tema": "ansiedade",
-"titulo": "Hoje é o bastante",
+"id": "manha_81",
+"periodo": "manha",
+"tema": null,
+"titulo": "Pelos que cuidam",
 "frases": [
-"Pai, a ansiedade me faz viver mil dias em um só.",
-"Traz-me de volta para hoje.",
-"Hoje eu tenho ar, tenho chão e tenho a ti.",
-"Ajuda-me a fazer uma coisa por vez.",
-"Dá-me coragem para contar a alguém o que eu sinto e para buscar cuidado, se eu precisar.",
-"Isso não é falta de fé.",
-"Tu cuidas de mim também através das pessoas.",
-"Acalma o meu coração. Amém."
+"Deus, abençoa quem passa o dia cuidando de alguém.",
+"A mãe que não dorme, a filha que cuida do pai idoso, a enfermeira, o cuidador.",
+"Quase ninguém pergunta como eles estão.",
+"Pergunta tu, Senhor.",
+"Dá descanso, reconhecimento e ajuda prática.",
+"E que eu também estenda a mão.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "medo_1",
-"periodo": "qualquer",
-"tema": "medo",
-"titulo": "Não temas",
+"id": "manha_82",
+"periodo": "manha",
+"tema": null,
+"titulo": "Decisão com calma",
 "frases": [
-"Deus, eu estou com medo.",
-"Digo assim mesmo, sem enfeite, porque tu já sabes.",
-"A tua voz atravessa a Bíblia inteira repetindo: não temas, porque eu estou contigo.",
-"Diz isso para mim agora.",
-"Eu não te peço que o medo suma de uma vez.",
-"Peço que ele não decida por mim.",
-"Segura a minha mão direita, sustenta os meus passos e vai na frente.",
-"Contigo eu atravesso. Amém."
+"Senhor, hoje eu preciso decidir sem me deixar levar pela emoção do momento.",
+"Dá-me clareza para pesar cada lado, humildade para pedir conselho e paz para seguir em frente.",
+"Se eu estiver prestes a errar, coloca um freio no meu caminho.",
+"Guia-me pela mão.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "medo_2",
-"periodo": "qualquer",
-"tema": "medo",
-"titulo": "Tu és o meu abrigo",
+"id": "manha_83",
+"periodo": "manha",
+"tema": null,
+"titulo": "Dormi, acordei",
 "frases": [
-"Senhor, tu és a minha luz e a minha salvação.",
-"Quando a noite parece grande demais, eu corro para ti como quem corre para casa.",
-"Esconde-me debaixo das tuas asas.",
-"Guarda quem eu amo.",
-"Dá-me prudência para evitar o perigo e pessoas de confiança para me ajudar.",
-"Que eu enxergue o tamanho do meu Deus antes de medir o tamanho do meu problema.",
-"Eu confio em ti. Amém."
+"Pai, eu me deitei e dormi, e acordei porque tu me sustentaste.",
+"Quanta coisa tu fizeste enquanto eu nem percebia.",
+"Obrigado pela noite, pelo descanso, pela chance de recomeçar.",
+"Que eu viva este dia como o presente que ele é.",
+"E que eu não o gaste com o que não importa.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "tristeza_1",
-"periodo": "qualquer",
-"tema": "tristeza",
-"titulo": "Senta comigo",
+"id": "manha_84",
+"periodo": "manha",
+"tema": null,
+"titulo": "Semear em lágrimas",
 "frases": [
-"Jesus, tu também choraste.",
-"Por isso eu não preciso esconder de ti a minha tristeza.",
-"Senta aqui comigo.",
-"Não precisa explicar nada agora. Só fica.",
-"Recolhe cada lágrima, como a tua Palavra diz que tu fazes.",
-"Perto está o Senhor de quem tem o coração quebrantado, e o meu está.",
-"Coloca no meu caminho um abraço sincero.",
-"E, no tempo certo, devolve-me a alegria. Amém."
-],
-"tempos": {}
-},
-{
-"id": "tristeza_2",
-"periodo": "qualquer",
-"tema": "tristeza",
-"titulo": "Um fio de luz",
-"frases": [
-"Pai, está tudo meio cinza hoje.",
-"As coisas que eu gostava perderam a cor.",
-"Eu te peço um fio de luz, só um, para eu seguir por ele.",
-"Ajuda-me a levantar, a tomar um banho, a comer alguma coisa, a atender alguém que me quer bem.",
-"Se essa tristeza demorar, dá-me coragem para pedir ajuda.",
-"Eu não quero atravessar isso só. Tu és comigo. Amém."
-],
-"tempos": {}
-},
-{
-"id": "cansaco_1",
-"periodo": "qualquer",
-"tema": "cansaco",
-"titulo": "Vinde a mim",
-"frases": [
-"Jesus, tu disseste: vinde a mim, todos os que estais cansados e sobrecarregados, e eu vos aliviarei. Eu venho.",
-"Trago o corpo pesado e a alma também.",
-"Tira dos meus ombros o que nunca foi meu para carregar.",
-"Ensina-me a dizer não sem culpa.",
-"Dá-me um sono que descansa de verdade.",
-"Eu não sou uma máquina, sou teu filho.",
-"E, no teu colo, eu posso parar. Amém."
-],
-"tempos": {}
-},
-{
-"id": "cansaco_2",
-"periodo": "qualquer",
-"tema": "cansaco",
-"titulo": "Forças novas",
-"frases": [
-"Senhor, eu cuidei de tanta coisa que acabei me esquecendo de mim.",
-"A minha força chegou ao fim, mas a tua não chega.",
-"Tu dás vigor a quem não tem nenhum.",
-"Refaz-me aos poucos, sem pressa.",
-"Mostra-me quem pode dividir este peso comigo.",
-"Que eu descanse sem me sentir em dívida com o mundo.",
-"E, quando eu me levantar, que seja no teu ritmo, e não no do desespero. Amém."
-],
-"tempos": {}
-},
-{
-"id": "forca_1",
-"periodo": "qualquer",
-"tema": "forca",
-"titulo": "Levanta-me",
-"frases": [
-"Deus, eu cheguei no meu limite.",
-"Mas a tua Palavra diz que eu posso todas as coisas em Cristo, que me fortalece.",
-"Não na minha teimosia, mas em ti.",
-"Levanta-me outra vez.",
-"Põe firmeza nos meus joelhos e esperança nos meus olhos.",
-"Lembra-me das batalhas que nós já vencemos juntos.",
-"Se hoje eu só conseguir dar um passo, que esse passo seja contigo.",
-"Isso já é vitória. Amém."
-],
-"tempos": {}
-},
-{
-"id": "forca_2",
-"periodo": "qualquer",
-"tema": "forca",
-"titulo": "Rocha firme",
-"frases": [
-"Senhor, tu és a minha rocha e a minha fortaleza.",
-"Em volta de mim tudo balança, mas tu não balanças.",
-"Eu firmo os meus pés em ti.",
-"Dá-me coragem para enfrentar o que eu venho adiando.",
-"Dá-me resistência para os dias longos e humildade para aceitar uma mão estendida.",
-"Ser forte não é nunca cair.",
-"É deixar que tu me levantes todas as vezes.",
-"Levanta-me, Senhor. Amém."
-],
-"tempos": {}
-},
-{
-"id": "fe_1",
-"periodo": "qualquer",
-"tema": "fe",
-"titulo": "Ajuda a minha falta de fé",
-"frases": [
-"Senhor, eu creio, mas às vezes a minha fé fica do tamanho de um grão de mostarda.",
-"E tu disseste que esse tamanho basta.",
-"Então eu te trago esse pouquinho.",
-"Rega, protege e faz crescer.",
-"Quando eu não sentir nada, que eu ainda assim confie.",
-"Quando eu tiver perguntas, que eu as faça a ti, e não longe de ti.",
-"Caminha comigo até a dúvida virar encontro. Amém."
-],
-"tempos": {}
-},
-{
-"id": "fe_2",
-"periodo": "qualquer",
-"tema": "fe",
-"titulo": "Confiar sem ver",
-"frases": [
-"Pai, confiar é difícil quando eu não vejo.",
-"Tomé também quis tocar para acreditar, e Jesus não o mandou embora.",
-"Obrigado por teres paciência comigo.",
-"Hoje eu escolho confiar no teu caráter, mesmo sem entender o teu plano.",
-"Tu foste fiel ontem.",
-"Tu serás fiel amanhã.",
-"Abre a tua Palavra para mim e fala ao meu coração.",
-"Que a minha fé tenha raízes, e não apenas emoção. Amém."
-],
-"tempos": {}
-},
-{
-"id": "trabalho_1",
-"periodo": "qualquer",
-"tema": "trabalho",
-"titulo": "Portas abertas",
-"frases": [
-"Senhor, tu conheces a minha necessidade de trabalho.",
-"Conheces os currículos enviados e as respostas que não vieram.",
-"Guarda-me do desânimo e da vergonha.",
-"O meu valor não está num crachá.",
-"Guia-me à porta certa, na hora certa, e prepara-me para entrar por ela.",
-"Enquanto isso, multiplica o que temos e dá-me criatividade para buscar o sustento com honestidade.",
-"Eu entrego a ti o meu caminho. Amém."
-],
-"tempos": {}
-},
-{
-"id": "trabalho_2",
-"periodo": "qualquer",
-"tema": "trabalho",
-"titulo": "O trabalho das minhas mãos",
-"frases": [
-"Deus, confirma a obra das minhas mãos.",
-"Que o meu trabalho seja honesto, bem feito e útil para alguém.",
-"Dá-me calma com a pressão e sabedoria com quem me lidera ou depende de mim.",
-"Livra-me da injustiça e também de cometê-la.",
-"Que eu cresça sem pisar em ninguém.",
-"E que, no fim do dia, eu ainda tenha energia e carinho para quem me espera em casa. Amém."
-],
-"tempos": {}
-},
-{
-"id": "dinheiro_1",
-"periodo": "qualquer",
-"tema": "dinheiro",
-"titulo": "O sustento desta casa",
-"frases": [
-"Pai, as contas tiram o meu sono.",
-"Tu sabes quanto entra e quanto falta.",
-"Eu te peço o pão desta semana e a paz desta noite.",
-"Dá-me clareza para organizar, coragem para cortar o que não é preciso e humildade para negociar e pedir ajuda.",
-"Livra-me da dívida fácil e da promessa de dinheiro rápido.",
-"Tu cuidas dos passarinhos.",
-"Eu creio que também cuidas de nós. Amém."
-],
-"tempos": {}
-},
-{
-"id": "dinheiro_2",
-"periodo": "qualquer",
-"tema": "dinheiro",
-"titulo": "Contentamento",
-"frases": [
-"Senhor, ensina-me a viver com pouco e a viver com muito sem perder o coração.",
-"Que a falta não me deixe com amargura e que a sobra não me deixe com egoísmo.",
-"Abençoa o que eu ganho com o meu suor.",
-"Mostra-me novas oportunidades e dá-me disciplina para cuidar bem delas.",
-"Meu Deus suprirá as nossas necessidades.",
-"Eu trabalho, eu planejo e eu descanso nessa promessa. Amém."
-],
-"tempos": {}
-},
-{
-"id": "familia_1",
-"periodo": "qualquer",
-"tema": "familia",
-"titulo": "Une a nossa casa",
-"frases": [
-"Deus, olha para a minha família.",
-"Nós nos amamos, mas às vezes nos ferimos.",
-"Cura o que foi dito com raiva e o que nunca foi dito por orgulho.",
-"Traz de volta a conversa à mesa.",
-"Protege as crianças, honra os mais velhos e fortalece quem carrega a casa nas costas.",
-"Que o perdão entre pela nossa porta antes da mágoa criar raiz.",
-"Eu e a minha casa serviremos ao Senhor. Amém."
-],
-"tempos": {}
-},
-{
-"id": "familia_2",
-"periodo": "qualquer",
-"tema": "familia",
-"titulo": "Por quem está longe",
-"frases": [
-"Pai, há gente da minha família longe de mim.",
-"Longe pela distância ou longe pelo coração.",
-"Eu não consigo alcançar cada um, mas tu consegues.",
-"Vai até onde eles estão.",
-"Livra do vício, da violência e das más escolhas.",
-"Dá saudade boa de voltar para casa.",
-"E prepara-me para receber sem cobrar, como aquele pai que correu para abraçar o filho.",
-"Une o que se separou. Amém."
-],
-"tempos": {}
-},
-{
-"id": "relacionamento_1",
-"periodo": "qualquer",
-"tema": "relacionamento",
-"titulo": "Amor que constrói",
-"frases": [
-"Senhor, o amor é paciente, o amor é bondoso.",
-"Eu leio isso e vejo o quanto ainda preciso aprender.",
-"Abençoa o meu relacionamento.",
-"Ensina-nos a escutar antes de responder e a cuidar um do outro nos dias comuns.",
-"Afasta a mentira, o ciúme e o desrespeito.",
-"Que o nosso amor seja um lugar seguro para os dois.",
-"E que tu sejas a corda de três dobras que não se rompe fácil. Amém."
-],
-"tempos": {}
-},
-{
-"id": "relacionamento_2",
-"periodo": "qualquer",
-"tema": "relacionamento",
-"titulo": "Discernir o amor",
-"frases": [
-"Deus, dá-me sabedoria para amar bem.",
-"Se este relacionamento me faz crescer, fortalece-o.",
-"Se ele me machuca, abre os meus olhos e dá-me coragem e ajuda para me proteger.",
-"Amor não humilha e não dá medo.",
-"Se eu espero por alguém, que eu espere sem desespero e sem me diminuir.",
-"Que eu saiba o meu valor em ti antes de procurá-lo nos braços de outra pessoa. Amém."
-],
-"tempos": {}
-},
-{
-"id": "perdao_1",
-"periodo": "qualquer",
-"tema": "perdao",
-"titulo": "Ensina-me a perdoar",
-"frases": [
-"Jesus, na cruz tu disseste: Pai, perdoa-lhes.",
-"Eu ainda não consigo dizer isso com o coração inteiro.",
-"O que me fizeram doeu, e tu viste.",
-"Eu não quero fingir que não foi nada.",
-"Mas também não quero carregar esse peso para sempre.",
-"Começa em mim o trabalho do perdão, no ritmo que eu consigo.",
-"Guarda-me com sabedoria e limites.",
-"E liberta o meu coração da amargura. Amém."
-],
-"tempos": {}
-},
-{
-"id": "perdao_2",
-"periodo": "qualquer",
-"tema": "perdao",
-"titulo": "Perdoa-me, Senhor",
-"frases": [
-"Pai, eu errei. Não vou dar desculpas.",
-"Tu conheces a minha falta e também o meu arrependimento.",
-"Tem misericórdia de mim, segundo o teu grande amor.",
-"Lava-me por dentro.",
-"Dá-me coragem para reparar o que for possível e para pedir perdão a quem eu feri.",
-"E ajuda-me a receber o teu perdão, sem me castigar outra vez pelo que tu já perdoaste.",
-"Cria em mim um coração puro. Amém."
-],
-"tempos": {}
-},
-{
-"id": "recomeco_1",
-"periodo": "qualquer",
-"tema": "recomeco",
-"titulo": "Coisa nova",
-"frases": [
-"Senhor, tu disseste: eis que faço uma coisa nova.",
-"Eu quero ver essa novidade brotar na minha vida.",
-"O capítulo que terminou deixou marcas, e eu te agradeço pelo que aprendi.",
-"Agora ajuda-me a virar a página.",
-"Dá-me coragem para o primeiro passo e paciência com o que ainda é pequeno.",
-"Que eu não compare o meu começo com o meio do caminho dos outros.",
-"Vamos de novo, Senhor. Amém."
-],
-"tempos": {}
-},
-{
-"id": "recomeco_2",
-"periodo": "qualquer",
-"tema": "recomeco",
-"titulo": "Depois da queda",
-"frases": [
-"Deus de segundas chances, eu caí, mas não quero morar no chão.",
-"Pedro também falhou, e Jesus o esperou na praia com o café pronto.",
-"Espera por mim também.",
-"Cura a vergonha que me faz me esconder.",
-"Aproxima quem acredita em mim.",
-"Que o meu passado vire testemunho, e não prisão.",
-"Eu aceito recomeçar hoje, do ponto em que eu estou, com o que eu tenho e contigo ao meu lado. Amém."
-],
-"tempos": {}
-},
-{
-"id": "esperanca_1",
-"periodo": "qualquer",
-"tema": "esperanca",
-"titulo": "Esperança acesa",
-"frases": [
-"Pai, a minha esperança está fraquinha, como uma vela no vento.",
-"Protege essa chama com as tuas mãos.",
-"Tu disseste que tens planos de paz, e não de mal, para nos dar um futuro e uma esperança.",
+"Deus, há dias em que eu trabalho chorando por dentro.",
+"A tua palavra promete que quem semeia com lágrimas vai colher com alegria.",
 "Eu me agarro a isso.",
-"Mesmo sem ver a saída, eu creio que tu enxergas o que eu não vejo.",
-"Sopra vida outra vez nos meus ossos secos.",
-"Eu ainda espero em ti. Amém."
+"Continuo plantando o bem, mesmo sem ver o fruto.",
+"Guarda cada lágrima e cada semente.",
+"A colheita está nas tuas mãos.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "esperanca_2",
+"id": "manha_85",
+"periodo": "manha",
+"tema": null,
+"titulo": "Pela paz entre nós",
+"frases": [
+"Senhor, eu te peço paz entre as pessoas que se afastaram.",
+"Irmãos que não se falam, casais em silêncio, amigos magoados.",
+"Amolece os corações, começando pelo meu.",
+"Mostra quem deve dar o primeiro passo.",
+"Se for eu, tira o meu orgulho do caminho.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "manha_86",
+"periodo": "manha",
+"tema": null,
+"titulo": "Domínio próprio",
+"frases": [
+"Pai, tu conheces aquilo que me vence com facilidade.",
+"O impulso, o vício, o hábito que eu prometo largar toda segunda-feira.",
+"Eu não quero lutar sozinho.",
+"Dá-me domínio próprio hoje, só por hoje.",
+"E coragem para pedir ajuda a alguém de confiança.",
+"Cada dia livre é uma vitória tua em mim.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "manha_87",
+"periodo": "manha",
+"tema": null,
+"titulo": "Janela para o céu",
+"frases": [
+"Deus, no meio do dia cheio, abre para mim uma janela para o céu.",
+"Um minuto que seja.",
+"Lembra-me de olhar para cima, de respirar, de dizer obrigado.",
+"Que a oração não seja só o começo do meu dia, mas uma conversa que continua até a noite.",
+"Eu quero a tua companhia.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "manha_88",
+"periodo": "manha",
+"tema": null,
+"titulo": "Bom ânimo",
+"frases": [
+"Senhor Jesus, tu disseste que no mundo a gente teria aflições, mas que era para ter bom ânimo, porque tu venceste o mundo.",
+"Eu recebo essa palavra hoje.",
+"A aflição é real, mas não é a última palavra.",
+"A última palavra é tua.",
+"Então eu levanto a cabeça e vou.",
+"Em teu nome, amém."
+],
+"tempos": {}
+},
+{
+"id": "manha_89",
+"periodo": "manha",
+"tema": null,
+"titulo": "Olhar para dentro",
+"frases": [
+"Pai, antes de apontar o erro de alguém, ajuda-me a olhar para dentro.",
+"Mostra com amor o que precisa mudar em mim.",
+"Eu não quero me condenar, quero crescer.",
+"Poda o que está seco e cuida do broto novo.",
+"Que hoje eu seja um pouco mais parecido com Jesus.",
+"Em nome dele, amém."
+],
+"tempos": {}
+},
+{
+"id": "manha_90",
+"periodo": "manha",
+"tema": null,
+"titulo": "Este é o dia",
+"frases": [
+"Deus, este é o dia que tu fizeste.",
+"Não o de ontem, nem o de amanhã. Este.",
+"Eu quero estar inteiro nele.",
+"Presente nas conversas, atento aos detalhes, grato pelo que é simples.",
+"Que a alegria que vem de ti seja a minha força do começo ao fim.",
+"Vamos juntos, Senhor.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_31",
+"periodo": "noite",
+"tema": null,
+"titulo": "Desligar as luzes",
+"frases": [
+"Pai, eu vou desligando as luzes da casa e quero desligar também o barulho de dentro.",
+"O que ficou por fazer pode esperar.",
+"Tu continuas acordado, cuidando de tudo.",
+"Entra em cada cômodo com a tua paz.",
+"Que esta casa descanse segura, e que eu descanse em ti.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_32",
+"periodo": "noite",
+"tema": null,
+"titulo": "O que me fez sorrir",
+"frases": [
+"Senhor, antes de dormir eu procuro na memória alguma coisa boa de hoje.",
+"Um sorriso, uma comida gostosa, uma mensagem, um momento de silêncio.",
+"Obrigado por esse presente.",
+"Ele estava ali no meio da correria, e veio de ti.",
+"Ensina-me a guardar as coisas boas com a mesma força com que guardo as ruins.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_33",
+"periodo": "noite",
+"tema": null,
+"titulo": "Travesseiro molhado",
+"frases": [
+"Deus, se hoje houve lágrimas, tu viste cada uma.",
+"Eu não preciso explicar por que dói.",
+"Fica aqui na beira da cama até eu pegar no sono.",
+"O choro pode durar uma noite, mas a alegria vem pela manhã.",
+"Eu me agarro a essa promessa e fecho os olhos.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_34",
+"periodo": "noite",
+"tema": null,
+"titulo": "As conversas de hoje",
+"frases": [
+"Pai, eu repasso as conversas deste dia.",
+"Onde eu fui duro, perdoa-me e mostra como consertar.",
+"Onde me feriram, tira o espinho antes que ele inflame.",
+"Abençoa cada pessoa com quem eu falei.",
+"Que amanhã a gente se encontre com mais paciência.",
+"Agora eu entrego tudo e descanso.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_35",
+"periodo": "noite",
+"tema": null,
+"titulo": "Mãos abertas",
+"frases": [
+"Senhor, eu passei o dia segurando muita coisa com força.",
+"Agora eu abro as mãos.",
+"Solto o que eu queria controlar, solto o que eu não consegui mudar.",
+"Podes pegar tudo.",
+"Eu durmo de mãos vazias para acordar pronto para receber o que tu tens para mim.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_36",
+"periodo": "noite",
+"tema": null,
+"titulo": "Estrelas contadas",
+"frases": [
+"Deus, tu contas as estrelas e chamas cada uma pelo nome.",
+"E ainda assim te importas comigo, com o meu dia, com o meu cansaço.",
+"Isso é grande demais para eu entender.",
+"Então eu só agradeço.",
+"Debaixo do mesmo céu que tu sustentas, eu também me deixo sustentar.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_37",
+"periodo": "noite",
+"tema": null,
+"titulo": "Pelos que trabalham à noite",
+"frases": [
+"Pai, enquanto eu me deito, muita gente está começando a trabalhar.",
+"Abençoa quem está no hospital, na portaria, na estrada, na padaria.",
+"Dá atenção, segurança e força.",
+"Que as suas famílias durmam protegidas.",
+"Obrigado por cada pessoa que cuida do mundo enquanto eu descanso.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_38",
+"periodo": "noite",
+"tema": null,
+"titulo": "Sem dívida com o dia",
+"frases": [
+"Senhor, eu não fiz tudo o que queria, e está tudo bem.",
+"O dia tem só vinte e quatro horas, e eu tenho limites.",
+"Livra-me da sensação de que estou sempre devendo.",
+"Tu não me amas pelo tanto que eu produzo.",
+"O descanso também é obediência.",
+"Eu paro agora, em paz.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_39",
+"periodo": "noite",
+"tema": null,
+"titulo": "Respirar devagar",
+"frases": [
+"Deus, eu respiro devagar e sinto o meu corpo pesar no colchão.",
+"A cada respiração, eu lembro que foi o teu sopro que me deu a vida.",
+"Solta os meus ombros, a minha testa, as minhas mãos.",
+"Aquieta o meu coração.",
+"Não há nada para resolver agora.",
+"Só estar aqui, contigo.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_40",
+"periodo": "noite",
+"tema": null,
+"titulo": "Sonhos bons",
+"frases": [
+"Pai, guarda os meus sonhos nesta noite.",
+"Afasta o pesadelo e a lembrança ruim que aparece no escuro.",
+"Coloca na minha mente imagens de paz.",
+"Se quiseres, fala comigo enquanto durmo, como falaste com José.",
+"E que eu acorde com o coração leve.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_41",
+"periodo": "noite",
+"tema": null,
+"titulo": "Quem está longe",
+"frases": [
+"Senhor, eu penso em quem eu amo e não está perto.",
+"A distância aperta mais à noite.",
+"Tu estás aqui comigo e lá com essa pessoa ao mesmo tempo.",
+"Dá a ela um bom descanso e a certeza de que é amada.",
+"Cuida do nosso reencontro.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_42",
+"periodo": "noite",
+"tema": null,
+"titulo": "O bem que eu não vi",
+"frases": [
+"Deus, com certeza tu fizeste hoje por mim coisas que eu nem percebi.",
+"O perigo que não chegou, a palavra que veio na hora certa, a porta que se fechou para o meu bem.",
+"Obrigado pelo cuidado escondido.",
+"Eu durmo sabendo que tu trabalhas até onde eu não enxergo.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_43",
+"periodo": "noite",
+"tema": null,
+"titulo": "Paz para o casal",
+"frases": [
+"Pai, abençoa os casais nesta noite.",
+"Os que estão felizes e os que se deitaram de costas um para o outro.",
+"Não deixes o sol se pôr sobre a mágoa.",
+"Traz de volta a conversa, o respeito, o carinho simples.",
+"E consola quem dorme sozinho e sente falta de alguém.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_44",
+"periodo": "noite",
+"tema": null,
+"titulo": "Preocupação na gaveta",
+"frases": [
+"Senhor, há uma preocupação que insiste em deitar comigo.",
+"Eu já pensei nela o dia inteiro.",
+"Agora eu coloco esse assunto nas tuas mãos, como quem guarda um papel na gaveta.",
+"Amanhã a gente olha juntos.",
+"Nesta noite, a única tarefa que eu tenho é descansar.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_45",
+"periodo": "noite",
+"tema": null,
+"titulo": "Fidelidade no escuro",
+"frases": [
+"Deus, tu és o mesmo de dia e de noite.",
+"Quando está claro eu te vejo com facilidade.",
+"No escuro eu preciso confiar.",
+"Então eu confio.",
+"Tu foste fiel ontem, foste fiel hoje e já estás no meu amanhã.",
+"A noite não te assusta, e por isso não precisa me assustar.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_46",
+"periodo": "noite",
+"tema": null,
+"titulo": "Pelos idosos",
+"frases": [
+"Pai, eu oro pelos idosos nesta noite.",
+"Pelos que têm dor e não dormem, pelos que esperam uma visita, pelos que se sentem esquecidos.",
+"Tu prometeste carregar os teus até os cabelos brancos.",
+"Cumpre isso com ternura.",
+"E lembra-me de ligar, de visitar, de ouvir a mesma história outra vez.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_47",
+"periodo": "noite",
+"tema": null,
+"titulo": "Aprendi hoje",
+"frases": [
+"Senhor, mostra-me o que este dia veio me ensinar.",
+"Talvez a ter mais calma, talvez a falar menos, talvez a acreditar mais em mim.",
+"Que nenhum erro seja desperdiçado.",
+"Tu usas até o que deu errado para me fazer crescer.",
+"Eu recebo a lição sem me castigar.",
+"Amanhã eu tento de novo.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_48",
+"periodo": "noite",
+"tema": null,
+"titulo": "Casa em silêncio",
+"frases": [
+"Deus, a casa ficou em silêncio.",
+"Nesse silêncio às vezes eu sinto solidão, mas hoje eu quero sentir presença. Tu estás aqui.",
+"Não preciso ligar a televisão nem pegar o celular para fugir.",
+"Senta comigo mais um pouco.",
+"O teu silêncio também me abraça.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_49",
+"periodo": "noite",
+"tema": null,
+"titulo": "Livra o meu sono",
+"frases": [
+"Pai, o sono anda difícil.",
+"Eu viro de um lado para o outro e a mente não para.",
+"A tua palavra diz que tu dás o sono aos teus amados.",
+"Eu me coloco entre esses amados.",
+"Desacelera os meus pensamentos, um por um.",
+"E se eu acordar no meio da noite, que eu te encontre ali.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_50",
+"periodo": "noite",
+"tema": null,
+"titulo": "Boa noite, Jesus",
+"frases": [
+"Jesus, eu vim te dar boa noite.",
+"Obrigado por caminhares comigo hoje, mesmo quando eu esqueci de falar contigo.",
+"Obrigado pela cruz, pela paciência, pelo amor que não cansa.",
+"Fica com a minha família.",
+"Fica com quem ninguém lembrou de abençoar hoje. E fica comigo.",
+"Boa noite, meu Senhor. Amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_51",
+"periodo": "noite",
+"tema": null,
+"titulo": "Perdoar antes de dormir",
+"frases": [
+"Senhor, eu não quero levar mágoa para a cama.",
+"Tu sabes o nome que veio à minha mente agora.",
+"Eu escolho perdoar, mesmo que o sentimento ainda demore.",
+"Solta esse nó dentro de mim.",
+"Cuida dessa pessoa e cuida da minha ferida.",
+"Que eu acorde com mais espaço no coração.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_52",
+"periodo": "noite",
+"tema": null,
+"titulo": "Gratidão pela mesa",
+"frases": [
+"Deus, obrigado pela comida que chegou à minha mesa hoje.",
+"Muita gente trabalhou para isso, na terra, na estrada, na cozinha.",
+"Abençoa essas mãos.",
+"Lembra-te de quem está indo dormir com fome, e incomoda o meu coração para repartir.",
+"Que nunca falte pão, nem gratidão.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_53",
+"periodo": "noite",
+"tema": null,
+"titulo": "Debaixo das asas",
+"frases": [
+"Pai, a tua palavra fala de um abrigo debaixo das tuas asas.",
+"É para lá que eu quero ir agora.",
+"Lá o vento não machuca e o medo perde a voz.",
+"Cobre a mim e a todos os meus.",
+"Que nenhuma aflição passe pela porta desta casa.",
+"Eu descanso no teu calor.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_54",
+"periodo": "noite",
+"tema": null,
+"titulo": "O amanhã não chegou",
+"frases": [
+"Senhor, eu já estava começando a viver o dia de amanhã, com todos os problemas dele.",
+"Mas ele ainda não chegou.",
+"Tu disseste que basta a cada dia o seu próprio mal.",
+"O de hoje já passou.",
+"O de amanhã já está nas tuas mãos.",
+"Eu fico só com esta noite, e ela é tranquila.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_55",
+"periodo": "noite",
+"tema": null,
+"titulo": "Pelos presos e esquecidos",
+"frases": [
+"Deus, tu vês os lugares onde quase ninguém olha.",
+"Eu oro por quem está preso, por quem dorme na rua, por quem fugiu do seu país.",
+"Dá abrigo, justiça e uma nova chance.",
+"Protege quem é inocente e transforma quem errou.",
+"Ninguém é longe demais para o teu amor.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_56",
+"periodo": "noite",
+"tema": null,
+"titulo": "Coração examinado",
+"frases": [
+"Pai, examina o meu coração com a tua luz suave.",
+"O que foi bom, faz crescer.",
+"O que foi ruim, limpa.",
+"Eu não me escondo de ti, porque tu me conheces e ficas.",
+"Como é bom dormir sem segredo nenhum entre nós.",
+"Renova em mim um espírito firme.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_57",
+"periodo": "noite",
+"tema": null,
+"titulo": "A fé dos meus avós",
+"frases": [
+"Senhor, obrigado por quem orou antes de mim.",
+"Por uma avó de joelhos, por uma vizinha que me abençoou, por alguém que falou de ti quando eu ainda era criança.",
+"Eu colho hoje o que essas pessoas plantaram.",
+"Que a minha oração desta noite também alcance quem vem depois.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_58",
+"periodo": "noite",
+"tema": null,
+"titulo": "Tempestade lá fora",
+"frases": [
+"Deus, há uma tempestade acontecendo na minha vida, e o barulho é grande.",
+"Jesus dormiu no barco porque confiava no Pai.",
+"Eu quero aprender esse sono.",
+"As ondas ainda estão aí, mas tu estás no barco comigo. Isso muda tudo.",
+"Fala ao vento, Senhor, e fala também dentro de mim.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_59",
+"periodo": "noite",
+"tema": null,
+"titulo": "Pelos jovens",
+"frases": [
+"Pai, eu te peço pelos jovens nesta noite.",
+"Eles carregam mais pressão do que mostram.",
+"Guarda cada um do vício, da má companhia e do desespero.",
+"Que encontrem adultos em quem confiar.",
+"Que descubram que a vida deles tem valor antes de qualquer conquista.",
+"Chama cada um pelo nome.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_60",
+"periodo": "noite",
+"tema": null,
+"titulo": "Meu porto",
+"frases": [
+"Senhor, o dia foi um mar agitado, e agora eu chego ao porto.",
+"Amarro o meu barco em ti.",
+"Aqui eu posso tirar a armadura, posso ser fraco, posso não saber.",
+"Obrigado por seres o lugar para onde eu sempre posso voltar.",
+"Eu lanço a âncora e durmo.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_61",
+"periodo": "noite",
+"tema": null,
+"titulo": "Entre um dia e outro",
+"frases": [
+"Deus, entre um dia e outro tu colocaste a noite, como quem põe uma vírgula.",
+"Obrigado por essa pausa.",
+"Eu precisava dela.",
+"Restaura no meu corpo o que o dia gastou.",
+"Restaura na minha alma o que a pressa levou.",
+"E amanhã, com calma, a gente continua a história.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_62",
+"periodo": "noite",
+"tema": null,
+"titulo": "Quando eu me sinto pequeno",
+"frases": [
+"Pai, hoje eu me senti pequeno diante de tanta coisa.",
+"Talvez eu seja mesmo, e tudo bem.",
+"Tu escolheste Davi, o menor dos irmãos.",
+"Escolheste um menino com cinco pães.",
+"Nas tuas mãos, o pequeno não é pouco.",
+"Eu descanso no tamanho que tu tens.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_63",
+"periodo": "noite",
+"tema": null,
+"titulo": "Pela minha saúde",
+"frases": [
+"Senhor, enquanto eu durmo, trabalha no meu corpo.",
+"Tu conheces cada célula, cada exame, cada incômodo que eu nem contei a ninguém.",
+"Cura o que está doente, fortalece o que está fraco.",
+"Dá-me juízo para me cuidar e procurar ajuda sem adiar.",
+"A minha vida está nas tuas mãos.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_64",
+"periodo": "noite",
+"tema": null,
+"titulo": "Uma luz acesa",
+"frases": [
+"Deus, deixa uma luz acesa em mim nesta noite.",
+"A luz da esperança, aquela que não depende do interruptor.",
+"Há áreas da minha vida que ainda estão escuras, mas tu és o Deus que disse haja luz.",
+"Eu durmo esperando a tua manhã. Ela sempre vem.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_65",
+"periodo": "noite",
+"tema": null,
+"titulo": "Bênção sobre os filhos",
+"frases": [
+"Pai, eu te entrego as crianças e os filhos desta família.",
+"Passa a mão sobre a cabeça de cada um enquanto dormem.",
+"Guarda do mal, da doença e das palavras que ferem.",
+"Dá sonhos bonitos e um futuro cheio da tua presença.",
+"E ajuda os pais a acertarem mais do que erram.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_66",
+"periodo": "noite",
+"tema": null,
+"titulo": "Sem máscaras",
+"frases": [
+"Senhor, passei o dia dizendo que estava tudo bem.",
+"Contigo eu posso tirar a máscara.",
+"Nem tudo está bem.",
+"Tu já sabias, e mesmo assim esperaste eu te contar.",
+"Escuta o que eu não consigo dizer em voz alta.",
+"Só de estar aqui sem fingir, eu já me sinto mais leve.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_67",
+"periodo": "noite",
+"tema": null,
+"titulo": "Domingo no coração",
+"frases": [
+"Deus, põe um pouco de domingo no meu coração, mesmo que seja meio de semana.",
+"Aquele descanso de quem não precisa correr.",
+"Tu descansaste depois de criar tudo, e chamaste isso de santo.",
+"Que o meu descanso desta noite também seja um jeito de te adorar.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_68",
+"periodo": "noite",
+"tema": null,
+"titulo": "As contas do mês",
+"frases": [
+"Pai, tu conheces os números que me preocupam.",
+"Eu fiz as contas e elas não fecham com facilidade.",
+"Mas tu cuidas dos passarinhos, e eu valho mais do que eles para ti.",
+"Mostra saídas, dá-me sabedoria e abre portas de trabalho.",
+"Hoje a conta que importa é esta: tu nunca me deixaste.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_69",
+"periodo": "noite",
+"tema": null,
+"titulo": "Reconhecer o caminho",
+"frases": [
+"Senhor, quando eu olho para um ano atrás, percebo quanto caminho já andei.",
+"Teve pedra, teve queda, e teve a tua mão me levantando.",
+"Eu ainda não cheguei onde quero, mas já não estou onde estava.",
+"Obrigado por não desistires de mim.",
+"Eu durmo grato pelo percurso.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_70",
+"periodo": "noite",
+"tema": null,
+"titulo": "Pelos que perderam alguém",
+"frases": [
+"Deus, consola quem vai dormir hoje com um lugar vazio na casa.",
+"A saudade fala mais alto quando tudo se cala.",
+"Senta ao lado dessa pessoa e segura a sua mão.",
+"Dá lembranças boas e a esperança do reencontro.",
+"Tu és o Deus de toda consolação.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_71",
+"periodo": "noite",
+"tema": null,
+"titulo": "Rendição",
+"frases": [
+"Pai, eu lutei contigo o dia inteiro, tentando fazer do meu jeito.",
+"Agora eu me rendo.",
+"Não como quem perde, mas como quem finalmente encontra descanso.",
+"Seja feita a tua vontade na minha casa, no meu trabalho, nos meus sentimentos.",
+"Tu sabes mais do que eu.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_72",
+"periodo": "noite",
+"tema": null,
+"titulo": "O teu olhar",
+"frases": [
+"Senhor, obrigado porque o teu olhar me acompanhou hoje.",
+"Não um olhar que vigia para castigar, mas o de um pai que vê o filho aprendendo a andar.",
+"Quando eu caí, tu não foste embora.",
+"Quando eu acertei, tu te alegraste.",
+"Eu durmo debaixo desse olhar de amor.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_73",
+"periodo": "noite",
+"tema": null,
+"titulo": "Noite de chuva",
+"frases": [
+"Deus, tu mandas a chuva sobre a terra seca, e ela responde com verde.",
+"Manda a tua chuva também sobre mim.",
+"Rega os sonhos que eu achei que tinham morrido.",
+"Lava a poeira deste dia.",
+"Que eu acorde como o campo depois da chuva, com cheiro de vida nova.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_74",
+"periodo": "noite",
+"tema": null,
+"titulo": "Guardar o coração",
+"frases": [
+"Pai, eu vi e ouvi muita coisa hoje, e nem tudo me fez bem.",
+"Limpa o que entrou pelos meus olhos e ouvidos.",
+"Guarda o meu coração, porque dele saem as fontes da vida.",
+"Que as últimas palavras a ecoar em mim nesta noite sejam as tuas.",
+"Tu me amas, e isso é verdade.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_75",
+"periodo": "noite",
+"tema": null,
+"titulo": "Um passo atrás",
+"frases": [
+"Senhor, ajuda-me a olhar este dia com um passo atrás.",
+"O que parecia enorme ao meio-dia já ficou menor.",
+"Assim é com quase tudo o que me aflige.",
+"Dá-me os teus olhos, que veem a história inteira.",
+"E perdoa-me por ter esquecido, mais de uma vez, que tu estás no controle.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_76",
+"periodo": "noite",
+"tema": null,
+"titulo": "Pelos que voltam tarde",
+"frases": [
+"Deus, acompanha quem ainda está a caminho de casa.",
+"Quem espera o ônibus no escuro, quem dirige com sono, quem anda por ruas perigosas.",
+"Coloca os teus anjos ao redor.",
+"E acalma quem está na janela, esperando ouvir a chave na porta.",
+"Que todos cheguem bem.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_77",
+"periodo": "noite",
+"tema": null,
+"titulo": "Descanso para quem lidera",
+"frases": [
+"Pai, muita gente depende de mim, e às vezes isso pesa.",
+"Quem cuida também precisa de cuidado.",
+"Nesta noite, eu deixo de ser forte por algumas horas e sou apenas teu filho.",
+"Leva o peso das decisões.",
+"Renova a minha paciência.",
+"Amanhã eu volto a servir, com a tua força.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_78",
+"periodo": "noite",
+"tema": null,
+"titulo": "Aleluia baixinho",
+"frases": [
+"Senhor, eu digo um aleluia baixinho, só para ti. Tu és bom.",
+"Tu és bom nos dias fáceis e nos difíceis.",
+"A tua misericórdia dura para sempre, muito mais do que os meus problemas.",
+"Que este louvor simples seja a última coisa nos meus lábios antes do sono.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_79",
+"periodo": "noite",
+"tema": null,
+"titulo": "Entre lençóis de paz",
+"frases": [
+"Deus, estende sobre mim a tua paz, como quem cobre uma criança.",
+"Ajeita o que ficou torto por dentro.",
+"Eu não preciso merecer esse cuidado, só preciso recebê-lo.",
+"Quantas noites eu dormi preocupado à toa.",
+"Hoje eu quero dormir confiando.",
+"Fica por perto, Pai.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_80",
+"periodo": "noite",
+"tema": null,
+"titulo": "O bom combate",
+"frases": [
+"Pai, hoje eu lutei.",
+"Talvez ninguém tenha percebido, mas tu percebeste.",
+"Resisti a uma vontade ruim, levantei quando queria ficar deitado, continuei quando queria parar.",
+"Obrigado por cada pequena vitória.",
+"Onde eu perdi, levanta-me.",
+"Amanhã é outro dia do bom combate, e tu lutas por mim.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_81",
+"periodo": "noite",
+"tema": null,
+"titulo": "Amizade com Deus",
+"frases": [
+"Senhor, eu não quero falar contigo só para pedir.",
+"Hoje eu vim conversar como se conversa com um amigo.",
+"Tu sabes o que me alegrou, o que me irritou, o que me deu medo.",
+"Obrigado por teres tempo para mim.",
+"O universo inteiro para cuidar, e mesmo assim tu me escutas.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_82",
+"periodo": "noite",
+"tema": null,
+"titulo": "Memória das bênçãos",
+"frases": [
+"Deus, a minha memória é curta para as bênçãos.",
+"Então eu lembro agora, de propósito.",
+"Tu já curaste, já abriste porta, já mandaste ajuda na última hora.",
+"Já enxugaste tantas lágrimas.",
+"Se fizeste antes, podes fazer outra vez.",
+"Eu durmo com a memória cheia da tua bondade.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_83",
+"periodo": "noite",
+"tema": null,
+"titulo": "Fechar o ciclo",
+"frases": [
+"Pai, há coisas que terminaram e eu ainda não aceitei.",
+"Ajuda-me a fechar esse ciclo com respeito e gratidão.",
+"O que foi bom, eu guardo.",
+"O que feriu, tu saras.",
+"Eu não quero viver olhando para uma porta fechada enquanto tu abres outra.",
+"Dá-me paz com o fim, e fé no começo.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_84",
+"periodo": "noite",
+"tema": null,
+"titulo": "Voz mansa",
+"frases": [
+"Senhor, tu não estavas no vento forte, nem no terremoto, nem no fogo.",
+"Falaste com Elias numa voz mansa e suave.",
+"Abaixa o volume de tudo, para que eu te escute.",
+"O que tu queres me dizer antes de eu dormir?",
+"Eu fico um instante em silêncio.",
+"Obrigado por falares ao meu coração.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_85",
+"periodo": "noite",
+"tema": null,
+"titulo": "Pelo mundo inteiro",
+"frases": [
+"Deus, enquanto aqui é noite, do outro lado do mundo já é manhã.",
+"Tu cuidas de todos ao mesmo tempo.",
+"Derrama a tua paz sobre as nações.",
+"Consola as mães que choram, protege as crianças em perigo, desarma os corações violentos.",
+"Venha o teu reino, também aqui, também em mim.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_86",
+"periodo": "noite",
+"tema": null,
+"titulo": "Nas mãos do oleiro",
+"frases": [
+"Pai, eu sou barro, e tu és o oleiro.",
+"Às vezes a roda gira rápido e eu não entendo a forma que está surgindo.",
+"Mas as tuas mãos nunca me soltaram.",
+"Onde eu rachei, molda de novo.",
+"Não tenho pressa de ficar pronto.",
+"Eu confio em quem está me fazendo.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_87",
+"periodo": "noite",
+"tema": null,
+"titulo": "A última página",
+"frases": [
+"Senhor, eu viro agora a última página deste dia.",
+"Houve linhas bonitas e outras que eu preferia apagar.",
+"Tu és o autor que sabe aproveitar cada frase.",
+"Escreve por cima dos meus erros a tua graça.",
+"E prepara para amanhã um capítulo novo.",
+"Eu deixo a caneta contigo.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_88",
+"periodo": "noite",
+"tema": null,
+"titulo": "Coragem para pedir ajuda",
+"frases": [
+"Deus, eu costumo dizer que dou conta de tudo.",
+"Mas há pesos que não foram feitos para uma pessoa só.",
+"Dá-me coragem para pedir ajuda, para contar a verdade a alguém de confiança.",
+"Tu também cuidas de mim por meio de pessoas.",
+"Amanhã eu vou dar esse passo.",
+"Hoje eu descanso.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_89",
+"periodo": "noite",
+"tema": null,
+"titulo": "Paz como um rio",
+"frases": [
+"Pai, faz a tua paz correr dentro de mim como um rio.",
+"Que ela leve embora o entulho deste dia, a palavra mal dita, o susto, a pressa.",
+"Que ela chegue às partes secas da minha alma.",
+"E que siga adiante, até as pessoas que moram comigo.",
+"Eu me deixo levar por essas águas mansas.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "noite_90",
+"periodo": "noite",
+"tema": null,
+"titulo": "Até amanhã, Senhor",
+"frases": [
+"Senhor, até amanhã.",
+"Eu fecho os olhos sabendo que tu não fechas os teus.",
+"Se eu acordar, será contigo.",
+"Obrigado por este dia inteiro, do jeito que ele foi.",
+"Obrigado pelo ar, pelo teto, pela fé que ainda resiste aqui dentro.",
+"Guarda-me até a luz voltar.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "paz_3",
+"periodo": "qualquer",
+"tema": "paz",
+"titulo": "Aquieta a minha casa",
+"frases": [
+"Senhor, falta paz dentro da minha casa.",
+"Há palavras duras, portas batidas e silêncios que machucam.",
+"Entra aqui como entraste na sala onde os discípulos estavam com medo, e diz outra vez: paz seja convosco.",
+"Que essa paz comece por mim.",
+"Dá-me calma para não responder com a mesma moeda.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "paz_4",
+"periodo": "qualquer",
+"tema": "paz",
+"titulo": "Paz que não depende",
+"frases": [
+"Pai, eu sempre penso que vou ter paz quando aquilo se resolver.",
+"E quando se resolve, aparece outra coisa.",
+"Ensina-me a paz que não depende das circunstâncias.",
+"A paz de quem sabe em quem confia.",
+"Eu coloco a mão no peito e recebo o teu descanso agora, no meio de tudo.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "ansiedade_3",
+"periodo": "qualquer",
+"tema": "ansiedade",
+"titulo": "Um pensamento de cada vez",
+"frases": [
+"Deus, os meus pensamentos correm todos ao mesmo tempo.",
+"Eu entrego a ti um de cada vez.",
+"O que me preocupa no trabalho.",
+"O que me preocupa em casa.",
+"O que talvez nem aconteça.",
+"Tu dás conta de cada um.",
+"Desacelera o meu coração e firma os meus pés neste momento.",
+"Aqui, contigo, eu estou em segurança.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "ansiedade_4",
+"periodo": "qualquer",
+"tema": "ansiedade",
+"titulo": "Lançar o peso",
+"frases": [
+"Senhor, tu me convidas a lançar sobre ti toda a minha ansiedade, porque tu tens cuidado de mim.",
+"Eu tenho dificuldade de soltar.",
+"Então ajuda até nisso.",
+"Abre os meus dedos devagar.",
+"Mostra-me quem pode caminhar comigo nesta fase, porque eu não preciso passar por isso em segredo.",
+"Eu respiro, e confio.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "medo_3",
+"periodo": "qualquer",
+"tema": "medo",
+"titulo": "Mais alto que o medo",
+"frases": [
+"Pai, o medo fala alto dentro de mim.",
+"Ele inventa finais ruins para histórias que nem começaram.",
+"Que a tua voz seja mais alta.",
+"Tu és a minha luz e a minha salvação, de quem eu terei medo?",
+"Eu não preciso sentir coragem para dar o próximo passo.",
+"Preciso só da tua mão.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "medo_4",
+"periodo": "qualquer",
+"tema": "medo",
+"titulo": "Luz no corredor",
+"frases": [
+"Deus, quando eu era criança, bastava uma luz no corredor para o medo diminuir.",
+"Sê essa luz para mim agora.",
+"Eu ainda não vejo o que vem pela frente, mas vejo que tu estás aqui.",
+"Protege a mim e a quem eu amo.",
+"Troca o susto por confiança, pouco a pouco.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "tristeza_3",
+"periodo": "qualquer",
+"tema": "tristeza",
+"titulo": "Deus que chora comigo",
+"frases": [
+"Jesus, tu choraste diante do túmulo do teu amigo.",
+"Então eu sei que não desprezas as minhas lágrimas.",
+"Hoje eu estou triste, e não quero ouvir que preciso ser forte. Só fica aqui.",
+"Com o tempo, coloca cor de novo nos meus dias.",
+"E dá-me coragem de contar a alguém como eu estou.",
+"Em teu nome, amém."
+],
+"tempos": {}
+},
+{
+"id": "tristeza_4",
+"periodo": "qualquer",
+"tema": "tristeza",
+"titulo": "O céu vai abrir",
+"frases": [
+"Pai, parece que há uma nuvem parada em cima de mim.",
+"Eu sei que o sol continua lá, mesmo sem ver.",
+"Segura-me até o céu abrir.",
+"Ajuda-me nas coisas pequenas de hoje, tomar um banho, comer direito, responder quem me ama.",
+"Um dia de cada vez, contigo.",
+"A tristeza não vai ter a última palavra.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "cansaco_3",
+"periodo": "qualquer",
+"tema": "cansaco",
+"titulo": "Debaixo da árvore",
+"frases": [
+"Senhor, Elias se cansou tanto que se deitou debaixo de uma árvore e quis desistir.",
+"Tu não brigaste com ele.",
+"Tu o deixaste dormir e mandaste comida.",
+"Trata de mim assim também.",
+"Dá-me sono bom, alimento e uma pausa sem culpa.",
+"Depois a gente volta ao caminho, porque ele ainda não acabou.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "cansaco_4",
+"periodo": "qualquer",
+"tema": "cansaco",
+"titulo": "Quando a força acaba",
+"frases": [
+"Deus, eu dei tudo o que tinha e agora não sobrou quase nada.",
+"A tua palavra diz que tu dás força ao cansado.",
+"Eu sou esse cansado.",
+"Mostra-me o que eu posso deixar de carregar, e quem pode dividir o peso comigo.",
+"Que eu aprenda a parar antes de quebrar.",
+"Renova-me, Senhor.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "fe_3",
+"periodo": "qualquer",
+"tema": "fe",
+"titulo": "Fé no meio da dúvida",
+"frases": [
+"Pai, eu tenho perguntas que não sei responder, e às vezes a dúvida me envergonha.",
+"Mas Tomé também duvidou, e Jesus foi ao encontro dele.",
+"Vem ao meu encontro do mesmo jeito.",
+"Eu não quero uma fé de aparência.",
+"Quero te conhecer de verdade.",
+"Fica comigo enquanto eu procuro.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "fe_4",
+"periodo": "qualquer",
+"tema": "fe",
+"titulo": "Andar sobre as águas",
+"frases": [
+"Senhor, tu me chamaste para fora do barco, e eu dei alguns passos.",
+"Depois olhei para as ondas e comecei a afundar.",
+"Estende a tua mão como fizeste com Pedro.",
+"Que os meus olhos fiquem em ti, e não no tamanho do problema.",
+"Mesmo com medo, eu prefiro estar na água contigo.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "forca_3",
+"periodo": "qualquer",
+"tema": "forca",
+"titulo": "De pé outra vez",
+"frases": [
+"Deus, eu já caí e já me levantei tantas vezes.",
+"Hoje eu preciso levantar de novo.",
+"Segura-me debaixo dos braços até as minhas pernas firmarem.",
+"Eu não luto sozinho.",
+"A mesma força que ressuscitou Jesus trabalha em mim.",
+"Então eu respiro fundo, levanto a cabeça e dou mais um passo.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "forca_4",
+"periodo": "qualquer",
+"tema": "forca",
+"titulo": "Suportar com esperança",
+"frases": [
+"Pai, esta luta está durando mais do que eu imaginava.",
+"Dá-me força para hoje, só para hoje.",
+"Não aquela que finge que não dói, mas a que continua apesar da dor.",
+"Coloca pessoas boas ao meu redor.",
+"E que, no final, eu saia daqui mais firme, e não mais amargo.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "dinheiro_3",
+"periodo": "qualquer",
+"tema": "dinheiro",
+"titulo": "Contas na mesa",
+"frases": [
+"Senhor, eu abro as contas na mesa e abro também o meu coração.",
+"Tu sabes quanto falta e quanto isso me tira o sono.",
+"Dá-me cabeça fria para organizar, coragem para negociar e trabalho para as minhas mãos.",
+"Livra-me de promessas de dinheiro fácil.",
+"Tu és o meu sustento, e eu espero em ti.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "dinheiro_4",
+"periodo": "qualquer",
+"tema": "dinheiro",
+"titulo": "O necessário de cada dia",
+"frases": [
+"Pai nosso, o pão nosso de cada dia nos dá hoje.",
+"Eu oro essas palavras pensando na minha casa.",
+"Supre o que é necessário.",
+"Ensina-me a viver com o que tenho sem perder a dignidade nem a alegria.",
+"E quando sobrar, que eu lembre de quem está passando pelo que eu passei.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "familia_3",
+"periodo": "qualquer",
+"tema": "familia",
+"titulo": "Reunir de novo",
+"frases": [
+"Deus, a minha família já foi mais unida.",
+"A vida, o orgulho e a distância foram abrindo espaço entre nós.",
+"Junta outra vez o que se espalhou.",
+"Dá um motivo para uma ligação, um almoço, um abraço.",
+"Que ninguém precise de um velório para se reencontrar.",
+"Usa a mim para dar o primeiro passo.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "familia_4",
+"periodo": "qualquer",
+"tema": "familia",
+"titulo": "Por um filho que preocupa",
+"frases": [
+"Pai, há alguém da minha família que tira o meu sono.",
+"Eu já falei, já aconselhei, já chorei.",
+"Agora eu entrego a ti.",
+"Tu amas essa pessoa mais do que eu.",
+"Alcança onde a minha voz não chega.",
+"Guarda a sua vida, abre os seus olhos e traz de volta para casa.",
+"Dá-me paciência enquanto espero.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "trabalho_3",
+"periodo": "qualquer",
+"tema": "trabalho",
+"titulo": "Dia difícil no trabalho",
+"frases": [
+"Senhor, o meu trabalho tem me consumido.",
+"Há cobrança demais, reconhecimento de menos e gente difícil no caminho.",
+"Protege o meu coração do veneno da reclamação.",
+"Dá-me sabedoria para falar e para calar.",
+"Se for tempo de ficar, sustenta-me.",
+"Se for tempo de sair, abre a porta certa.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "trabalho_4",
+"periodo": "qualquer",
+"tema": "trabalho",
+"titulo": "Uma oportunidade",
+"frases": [
+"Deus, eu preciso de uma oportunidade.",
+"Tu conheces a minha vontade de trabalhar e os talentos que colocaste em mim.",
+"Leva o meu nome até as pessoas certas.",
+"Prepara-me para a entrevista, para o cliente, para o desafio.",
+"E enquanto a porta não abre, guarda a minha esperança e a minha autoestima.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "relacionamento_3",
+"periodo": "qualquer",
+"tema": "relacionamento",
+"titulo": "Conversar sem ferir",
+"frases": [
+"Pai, a gente se ama, mas anda se machucando.",
+"As conversas viram discussão por qualquer coisa.",
+"Ensina-nos a escutar para entender, e não para responder.",
+"Traz de volta o respeito, o riso e o carinho dos dias simples.",
+"Mostra a cada um a própria parte.",
+"E dá sabedoria para buscar ajuda, se for preciso.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "relacionamento_4",
+"periodo": "qualquer",
+"tema": "relacionamento",
+"titulo": "Amor que faz bem",
+"frases": [
+"Senhor, dá-me um amor que faz bem.",
+"Que respeita, que protege, que não controla nem humilha.",
+"Se eu estou vivendo isso, ajuda-me a cuidar com carinho.",
+"Se estou vivendo o contrário, abre os meus olhos e dá-me coragem e apoio para me proteger.",
+"Tu queres o meu bem, nunca a minha dor.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "perdao_3",
+"periodo": "qualquer",
+"tema": "perdao",
+"titulo": "Soltar a pedra",
+"frases": [
+"Deus, eu carrego uma pedra na mão há muito tempo, esperando a hora de atirar.",
+"Ela só tem machucado a mim.",
+"Ajuda-me a soltar.",
+"Perdoar não é dizer que foi certo, nem voltar para onde me ferem.",
+"É parar de beber esse veneno.",
+"Faz justiça do teu jeito, e cura o meu coração.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "perdao_4",
+"periodo": "qualquer",
+"tema": "perdao",
+"titulo": "Perdoar a mim",
+"frases": [
+"Pai, eu consigo perdoar os outros, mas não consigo me perdoar.",
+"Fico voltando àquele dia, àquela escolha.",
+"Tu já lançaste o meu pecado no fundo do mar.",
+"Por que eu continuo mergulhando para buscar?",
+"Ajuda-me a aceitar o teu perdão por inteiro.",
+"O que eu puder reparar, eu vou reparar.",
+"O resto é graça.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "recomeco_3",
+"periodo": "qualquer",
+"tema": "recomeco",
+"titulo": "Página em branco",
+"frases": [
+"Senhor, eu quero recomeçar.",
+"Não sei exatamente como, só sei que não quero continuar do mesmo jeito.",
+"Tu fazes novas todas as coisas.",
+"Dá-me uma página em branco e a coragem de escrever diferente.",
+"Afasta-me do que me puxa para trás.",
+"Que o meu passado me ensine, mas não me prenda.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "recomeco_4",
+"periodo": "qualquer",
+"tema": "recomeco",
+"titulo": "Do pó outra vez",
+"frases": [
+"Deus, eu perdi muita coisa e agora estou no chão, olhando para o pó.",
+"Mas foi do pó que tu formaste a vida.",
+"Então o chão não é o fim.",
+"Sopra outra vez sobre mim.",
+"Mostra o primeiro passo desta nova fase, um passo que eu consiga dar hoje.",
+"Contigo, recomeçar é possível em qualquer idade.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "esperanca_3",
 "periodo": "qualquer",
 "tema": "esperanca",
-"titulo": "A manhã vem",
+"titulo": "Ainda há tempo",
 "frases": [
-"Senhor, a noite tem sido comprida.",
-"Mas eu nunca vi uma noite que não terminasse.",
-"Ajuda-me a esperar como quem espera o amanhecer, com a certeza de que ele vem.",
-"Enquanto isso, dá-me sinais pequenos: uma ligação, uma música, um versículo que fala comigo.",
-"Que eu não tome decisões definitivas num momento passageiro.",
-"Tu ainda não terminaste a minha história.",
-"Eu fico aqui, contigo, até clarear. Amém."
+"Pai, às vezes eu acho que já passou da hora.",
+"Que o sonho envelheceu junto comigo.",
+"Mas tu deste um filho a Abraão quando todo mundo ria da ideia.",
+"Para ti não existe tarde demais.",
+"Reacende em mim o que eu deixei apagar.",
+"Eu volto a esperar, com os pés no chão e os olhos em ti.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "decisao_1",
+"id": "esperanca_4",
+"periodo": "qualquer",
+"tema": "esperanca",
+"titulo": "Broto na árvore cortada",
+"frases": [
+"Senhor, a tua palavra diz que até a árvore cortada tem esperança, porque ao cheiro da água ela brota de novo.",
+"Eu me sinto assim, cortado.",
+"Traz a tua água.",
+"Que um broto pequeno apareça onde só havia tronco seco.",
+"Eu vou cuidar dele com paciência.",
+"Contigo, a vida insiste.",
+"Em nome de Jesus, amém."
+],
+"tempos": {}
+},
+{
+"id": "decisao_3",
 "periodo": "qualquer",
 "tema": "decisao",
-"titulo": "Mostra o caminho",
+"titulo": "Sabedoria para escolher bem",
 "frases": [
-"Senhor, eu estou numa encruzilhada.",
-"Cada caminho tem um ganho e uma perda.",
-"A tua Palavra me ensina a confiar em ti de todo o coração e a não me apoiar só no meu entendimento.",
-"Então eu paro antes de escolher. Tira a pressa.",
-"Tira o medo de decepcionar os outros.",
-"Dá-me conselheiros sinceros e um coração em paz.",
-"E, quando eu decidir, caminha comigo. Amém."
+"Deus, tu prometes dar sabedoria a quem pede, sem reclamar de quem pede.",
+"Eu estou pedindo.",
+"Tenho uma decisão pela frente e cada caminho me assusta de um jeito.",
+"Tira a pressa e tira o medo da conversa.",
+"Mostra os fatos com clareza.",
+"Coloca bons conselheiros perto de mim.",
+"E dá-me paz no caminho certo.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "decisao_2",
+"id": "decisao_4",
 "periodo": "qualquer",
 "tema": "decisao",
-"titulo": "Um passo de cada vez",
+"titulo": "Na encruzilhada",
 "frases": [
-"Deus, eu queria um mapa completo, mas tu me dás uma lâmpada para os pés. Está bem.",
-"Mostra-me só o próximo passo.",
-"Ajuda-me a separar o que é vontade minha, o que é medo e o que é direção tua.",
-"Se for para esperar, dá-me paciência.",
-"Se for para ir, dá-me coragem.",
-"E, se eu errar, que eu lembre que tu sabes me encontrar em qualquer estrada. Amém."
+"Pai, eu estou numa encruzilhada.",
+"Já fiz listas, já pedi opinião, já perdi o sono.",
+"Agora eu paro e te escuto.",
+"Que eu não escolha só pelo dinheiro, nem só pela vontade dos outros.",
+"Se eu errar, sei que tu continuas comigo e me ajudas a voltar.",
+"Isso me dá liberdade para dar o passo.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "proposito_1",
+"id": "proposito_3",
 "periodo": "qualquer",
 "tema": "proposito",
-"titulo": "Para que eu nasci",
+"titulo": "Para que tu me chamaste",
 "frases": [
-"Pai, às vezes eu me pergunto para que eu estou aqui.",
-"Vejo os outros brilhando e me sinto no lugar errado.",
-"Mas tu me teceste no ventre da minha mãe, e nada em ti é por acaso.",
-"Mostra-me os dons que eu tenho desprezado.",
-"Usa-me nas coisas simples: um cuidado, uma escuta, um trabalho bem feito.",
-"Que eu pare de procurar aplauso e comece a servir com alegria. Amém."
+"Senhor, eu quero que a minha vida faça sentido.",
+"Não preciso de fama, preciso de direção.",
+"Mostra-me o que eu tenho nas mãos e que pode servir a alguém.",
+"Aquilo que me faz esquecer a hora, aquilo que me dói ver errado no mundo.",
+"Talvez ali esteja o teu chamado. Eis-me aqui.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "proposito_2",
+"id": "proposito_4",
 "periodo": "qualquer",
 "tema": "proposito",
-"titulo": "Boa obra",
+"titulo": "Sonho no teu tempo",
 "frases": [
-"Senhor, eu confio que tu, que começaste em mim uma boa obra, vais completá-la.",
-"Nem sempre eu percebo o que tu estás fazendo.",
-"Às vezes parece demora, às vezes parece desvio.",
-"Mas o oleiro conhece o barro. Molda-me.",
-"Tira o que sobra e fortalece o que falta.",
-"Que a minha vida, mesmo discreta, aponte para o teu amor.",
-"E que hoje eu seja fiel no pouco. Amém."
+"Deus, tu conheces o sonho que mora em mim.",
+"José também sonhou, e passou pelo poço e pela prisão antes de ver acontecer.",
+"Não deixes que a demora apague a minha fé.",
+"Trabalha o meu caráter enquanto o sonho não chega.",
+"E se houver um sonho melhor, dá-me coração para trocar o meu pelo teu.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "solidao_1",
+"id": "solidao_3",
 "periodo": "qualquer",
 "tema": "solidao",
-"titulo": "Tu estás comigo",
+"titulo": "Alguém pensa em mim",
 "frases": [
-"Senhor, hoje a solidão pesa.",
-"Há gente em volta, e mesmo assim eu sinto que ninguém me vê.",
-"Mas tu és o Deus que me vê.",
-"Tu conheces quando eu me sento e quando eu me levanto.",
-"Fica comigo nesta hora.",
-"E dá-me um pouco de coragem para mandar uma mensagem, aceitar um convite, bater numa porta.",
-"Aproxima de mim pessoas boas.",
-"Eu não nasci para caminhar só. Amém."
+"Pai, há dias em que o celular não toca e parece que ninguém sentiria a minha falta.",
+"Mas tu pensas em mim.",
+"Os teus pensamentos sobre mim são mais do que os grãos de areia.",
+"Que verdade boa.",
+"Traz para perto pessoas de verdade, e dá-me coragem de mandar a primeira mensagem.",
+"Eu não estou só.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "solidao_2",
+"id": "solidao_4",
 "periodo": "qualquer",
 "tema": "solidao",
-"titulo": "Família de Deus",
+"titulo": "Um lugar à mesa",
 "frases": [
-"Pai, a tua Palavra diz que tu fazes o solitário habitar em família.",
-"Eu te peço isso.",
-"Dá-me amigos sinceros, uma comunidade que acolhe, uma mesa onde haja lugar para mim.",
-"Cura as rejeições que me ensinaram a me fechar.",
-"E, enquanto eu espero, usa-me para quebrar a solidão de outra pessoa.",
-"Talvez ela more aqui perto e também esteja esperando.",
-"Jesus, tu me chamaste de amigo. Obrigado. Amém."
+"Jesus, tu te sentavas à mesa com quem ninguém convidava.",
+"Guarda um lugar para mim também.",
+"Cura em mim a dor de ter sido deixado de fora.",
+"Mostra uma comunidade onde eu possa chegar do jeito que sou.",
+"E que eu, conhecendo essa dor, saiba puxar uma cadeira para quem está sozinho.",
+"Em teu nome, amém."
 ],
 "tempos": {}
 },
 {
-"id": "amor_sofrimento_1",
+"id": "amor_sofrimento_3",
 "periodo": "qualquer",
 "tema": "amor_sofrimento",
-"titulo": "Coração partido",
+"titulo": "Quando o amor acaba",
 "frases": [
-"Senhor, o meu coração está partido.",
-"Eu sinto falta de quem se foi e também de quem eu era ao lado dessa pessoa.",
-"Tu saras os quebrantados de coração e cuidas das suas feridas. Cuida da minha.",
-"Livra-me de me humilhar e de me culpar por tudo.",
-"Ajuda-me a atravessar os dias em que a saudade aperta.",
-"O amor que eu dei não foi em vão.",
-"E eu continuo sendo muito amado por ti. Amém."
+"Senhor, eu amei, e acabou.",
+"Ainda procuro essa pessoa nas pequenas coisas do dia.",
+"Dói no peito de verdade.",
+"Cura-me sem pressa.",
+"Livra-me de implorar por quem não quer ficar, e de fechar o coração para sempre.",
+"Lembra-me do valor que eu tenho aos teus olhos.",
+"Um dia eu vou olhar para trás em paz.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "amor_sofrimento_2",
+"id": "amor_sofrimento_4",
 "periodo": "qualquer",
 "tema": "amor_sofrimento",
-"titulo": "Voltar a inteirar",
+"titulo": "Juntar os pedaços",
 "frases": [
-"Deus de ternura, junta os meus pedaços.",
-"Eu coloquei a minha paz nas mãos de alguém, e agora a peço de volta para colocá-la nas tuas.",
-"Ensina-me a soltar sem odiar.",
-"Devolve-me o gosto pelas coisas simples, pelos amigos, pelos meus sonhos.",
-"Que eu não tenha pressa de preencher o vazio com qualquer coisa.",
-"Com o tempo e contigo, eu vou voltar a sorrir. Eu creio nisso. Amém."
+"Deus, alguém quebrou a minha confiança, e agora eu desconfio até da minha própria sombra.",
+"Junta os pedaços com a tua paciência de artesão.",
+"Não deixes que a traição de uma pessoa defina todas as outras, nem defina quem eu sou.",
+"Protege-me, ensina-me e refaz-me.",
+"O teu amor nunca me enganou.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "fase_dificil_1",
+"id": "fase_dificil_3",
 "periodo": "qualquer",
 "tema": "fase_dificil",
-"titulo": "No meio da tempestade",
+"titulo": "Dentro da fornalha",
 "frases": [
-"Jesus, a tempestade está forte, e às vezes parece que tu dormes no barco.",
-"Mas tu estás no barco, e isso muda tudo.",
-"Eu não te peço que me expliques o vento.",
-"Peço que não me deixes afundar.",
-"Dá-me o suficiente para hoje: força, gente boa por perto e um pouco de descanso.",
-"No mundo teremos aflições, mas tu venceste o mundo.",
-"Eu me seguro em ti. Amém."
+"Pai, três jovens foram lançados na fornalha, e havia um quarto homem com eles no meio do fogo.",
+"Entra na minha fornalha também.",
+"Eu queria que tu apagasses o fogo agora.",
+"Mas, se eu ainda tiver que atravessar, não me deixes atravessar só.",
+"Que eu saia daqui sem nem cheiro de fumaça.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "fase_dificil_2",
+"id": "fase_dificil_4",
 "periodo": "qualquer",
 "tema": "fase_dificil",
-"titulo": "Vai passar",
+"titulo": "Um dia por vez",
 "frases": [
-"Pai, eu estou numa fase pesada, daquelas em que tudo acontece junto.",
-"Tu disseste: quando passares pelas águas, eu estarei contigo. Passares.",
-"Então eu não vou morar aqui, eu estou passando.",
-"Ajuda-me a não me afastar de quem me ama e a pedir ajuda sem vergonha.",
-"Mostra-me o que resolver primeiro.",
-"E, quando isso terminar, que eu saia mais humano e mais perto de ti. Amém."
+"Senhor, quando eu penso em tudo o que ainda falta passar, eu desanimo.",
+"Então eu te peço só por hoje.",
+"Pão para hoje, paciência para hoje, coragem para hoje.",
+"Tu já me sustentaste em dias que eu achei que não ia suportar.",
+"Eu ainda estou aqui, e isso é obra tua.",
+"Vamos juntos até a noite.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "luto_1",
+"id": "luto_3",
 "periodo": "qualquer",
 "tema": "luto",
-"titulo": "Saudade",
+"titulo": "Cadeira vazia",
 "frases": [
-"Senhor, a saudade dói.",
-"A cadeira vazia, a voz que eu não escuto mais, o telefone que não toca.",
-"Jesus, tu choraste diante do túmulo do teu amigo Lázaro, então tu entendes.",
-"Acolhe a minha dor sem me apressar.",
-"Obrigado pela vida de quem eu amo e pelo tempo que tivemos.",
-"Guarda em mim as lembranças boas.",
-"E sustenta a minha esperança na vida que não termina. Amém."
+"Deus, a cadeira continua vazia, e o meu coração ainda não aprendeu a viver assim.",
+"Eu sinto falta da voz, do jeito, das coisas mais simples.",
+"Obrigado pelo tempo que tivemos.",
+"Não me apresses nessa dor.",
+"Segura-me nos dias de data marcada e nas noites sem aviso.",
+"Um dia tu vais enxugar toda lágrima.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "luto_2",
+"id": "luto_4",
 "periodo": "qualquer",
 "tema": "luto",
-"titulo": "Consolo",
+"titulo": "O amor que ficou",
 "frases": [
-"Deus de todo consolo, há dias em que eu fico bem e há dias em que a dor volta inteira.",
-"Fica comigo nos dois.",
-"Tira de mim a culpa pelo que eu não disse ou não fiz.",
-"Cuida de toda a nossa família, porque cada um chora do seu jeito.",
-"Manda pessoas que saibam ficar em silêncio ao nosso lado.",
-"Tu prometeste enxugar dos olhos toda lágrima.",
-"Nós esperamos por esse dia. Amém."
+"Pai, a pessoa que eu amo partiu, mas o amor ficou.",
+"Ensina-me o que fazer com ele.",
+"Que eu possa transformar a saudade em cuidado com quem ainda está aqui.",
+"Perdoa o que eu não disse a tempo.",
+"Consola os outros que também choram.",
+"E guarda em mim a esperança de que a morte não venceu.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "gratidao_1",
+"id": "gratidao_3",
 "periodo": "qualquer",
 "tema": "gratidao",
-"titulo": "Obrigado, Senhor",
+"titulo": "Contar as bênçãos",
 "frases": [
-"Senhor, hoje eu não venho pedir.",
-"Venho agradecer.",
-"Obrigado pela vida, pela cama, pela comida, por quem me ama do jeito que sabe.",
-"Obrigado pelas orações que tu respondeste e eu até esqueci.",
-"Obrigado pelas que tu não respondeste do meu jeito, e que me livraram.",
-"Que a gratidão mude o meu olhar, a minha voz e o meu dia.",
-"Tudo o que eu tenho de bom vem de ti. Amém."
+"Senhor, hoje eu não vim pedir nada.",
+"Vim contar as bênçãos.",
+"Pela vida, obrigado.",
+"Por quem me ama, obrigado.",
+"Pelo que eu tenho e pelo que tu não deixaste acontecer, obrigado.",
+"Até pelas portas fechadas, que me levaram por um caminho melhor.",
+"O meu coração transborda, e transborda para ti.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "gratidao_2",
+"id": "gratidao_4",
 "periodo": "qualquer",
 "tema": "gratidao",
-"titulo": "Louvor sincero",
+"titulo": "Resposta que chegou",
 "frases": [
-"Deus fiel, eu te louvo.",
-"Louvo nos dias de festa e quero aprender a louvar nos dias comuns.",
-"Olho para trás e vejo as tuas marcas no meu caminho.",
-"Onde eu achei que era o fim, tu abriste uma curva.",
-"Recebe a minha alegria como oferta.",
-"E ajuda-me a transformar a gratidão em gesto: repartir, elogiar, visitar, cuidar.",
-"Este é o dia que o Senhor fez.",
-"Eu me alegro nele. Amém."
+"Deus, eu pedi tanto, e agora a resposta chegou.",
+"Eu quero ser como aquele que voltou para agradecer, quando os outros nove foram embora.",
+"Obrigado, Senhor.",
+"Que eu não me acostume com o milagre.",
+"Que eu conte a alguém o que tu fizeste, para que outra pessoa também volte a ter esperança.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "aproximar_de_deus_1",
+"id": "aproximar_de_deus_3",
 "periodo": "qualquer",
 "tema": "aproximar_de_deus",
-"titulo": "Quero voltar",
+"titulo": "De volta para casa",
 "frases": [
 "Pai, eu me afastei.",
-"Não foi de uma vez, foi aos poucos, um dia sem oração e depois outro.",
-"Hoje eu sinto falta de ti.",
-"Obrigado por não teres saído do lugar.",
-"Eu volto sem discurso, só com vontade.",
-"Reacende em mim o primeiro amor.",
-"Dá-me fome da tua Palavra e alegria em falar contigo.",
-"Chegai-vos a Deus, e ele se chegará a vós.",
-"Eu estou chegando, Senhor. Amém."
+"Não foi de uma vez, foi aos poucos, um dia sem oração, depois outro.",
+"Hoje eu quero voltar para casa.",
+"Eu ensaiei um discurso, mas tu já vens correndo ao meu encontro.",
+"Recebe-me como o pai recebeu o filho.",
+"Eu só quero ficar perto de ti de novo.",
+"Em nome de Jesus, amém."
 ],
 "tempos": {}
 },
 {
-"id": "aproximar_de_deus_2",
+"id": "aproximar_de_deus_4",
 "periodo": "qualquer",
 "tema": "aproximar_de_deus",
-"titulo": "Sede de Deus",
+"titulo": "Conhecer a tua voz",
 "frases": [
-"Como a corça anseia por águas correntes, a minha alma anseia por ti, ó Deus.",
-"Eu já tentei matar essa sede em muitos lugares.",
-"Agora eu venho à fonte.",
-"Ensina-me a orar do meu jeito, com as minhas palavras.",
-"Mostra-te a mim no silêncio, na natureza, no rosto de quem precisa.",
-"Eu não quero apenas saber coisas sobre ti.",
-"Eu quero te conhecer. Fica perto. Amém."
+"Jesus, tu disseste que as tuas ovelhas conhecem a tua voz.",
+"Eu quero conhecer a tua entre tantas outras.",
+"Dá-me fome da tua palavra e prazer na oração.",
+"Que falar contigo seja tão natural quanto respirar.",
+"Tira o que me distrai de ti.",
+"E que eu te ame não só pelo que fazes, mas por quem tu és.",
+"Em teu nome, amém."
 ],
 "tempos": {}
 }

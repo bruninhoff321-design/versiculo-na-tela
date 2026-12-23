@@ -1,9 +1,9 @@
 name: Gravar orações
 on:
   push:
-    branches: [ vozes/oracoes ]
+    branches: [ vozes/novas ]
 concurrency:
-  group: oracoes
+  group: novas
   cancel-in-progress: true
 permissions:
   contents: write
@@ -15,12 +15,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - { voz: homem, parte: 0 }
-          - { voz: mulher, parte: 2 }
-          - { voz: mulher, parte: 3 }
-          - { voz: mulher, parte: 5 }
-          - { voz: mulher, parte: 6 }
+        voz: [ homem, mulher ]
+        parte: [ 0, 1, 2, 3, 4, 5, 6, 7 ]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -42,9 +38,15 @@ jobs:
     steps:
       - uses: actions/download-artifact@v4
         with: { path: saida, merge-multiple: true }
-      - uses: actions/download-artifact@v4
-        with: { path: saida, merge-multiple: true, run-id: '51165711441', github-token: '${{ github.token }}' }
+      - env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          export GH_REPO=${{ github.repository }}
+          gh release view conteudo >/dev/null 2>&1 || gh release create conteudo --latest=false --prerelease --title "Conteúdo do app" --notes "Orações em áudio e novidades do app Bíblia e Oração."
+          mkdir -p envio
+          for v in homem mulher; do for f in saida/oracoes/$v/*.m4a; do mv "$f" "envio/$v-$(basename $f)"; done; done
+          rm -rf saida/oracoes
+          ls envio/*.m4a | xargs -n 20 sh -c 'gh release upload conteudo --clobber "$@" || (sleep 60; gh release upload conteudo --clobber "$@")' _
       - run: |
-          cd saida && git init -q -b audio/oracoes && git add .
+          cd saida && git init -q -b audio/novas && git add .
           git -c user.name=robo -c user.email=robo@users.noreply.github.com commit -qm "Orações gravadas"
-          git push -f https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} audio/oracoes
+          git push -f https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} audio/novas
