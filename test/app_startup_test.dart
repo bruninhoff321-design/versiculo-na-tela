@@ -112,6 +112,9 @@ class _Store extends AppLocalStore {
 }
 
 class _Widget extends WidgetSyncService {
+  @override
+  Future<void> syncPreferences(
+      {required AppSettings settings, List<String> needs = const []}) async {}
   final Future<void> Function() initialize;
   _Widget(this.initialize);
   int syncs = 0;

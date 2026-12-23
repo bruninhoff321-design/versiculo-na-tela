@@ -73,6 +73,9 @@ class _Store extends AppLocalStore {
 
 class _Widget extends WidgetSyncService {
   @override
+  Future<void> syncPreferences(
+      {required AppSettings settings, List<String> needs = const []}) async {}
+  @override
   Future<void> init() async {}
   @override
   Future<String?> readCurrentVerseId() async => null;
