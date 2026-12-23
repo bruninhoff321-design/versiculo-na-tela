@@ -1,9 +1,9 @@
-name: Gravar orações
+name: Gravar respiração
 on:
   push:
-    branches: [ vozes/consertos ]
+    branches: [ vozes/respire ]
 concurrency:
-  group: consertos
+  group: respire
   cancel-in-progress: true
 permissions:
   contents: write
@@ -28,7 +28,7 @@ jobs:
           pip install -q qwen-tts soundfile faster-whisper num2words
           sudo fallocate -l 12G /mnt/sw && sudo chmod 600 /mnt/sw && sudo mkswap /mnt/sw && sudo swapon /mnt/sw
       - env: { MALLOC_ARENA_MAX: 2 }
-        run: python ferramentas/voz/oracoes.py ${{ matrix.voz }} ${{ matrix.parte }} 8
+        run: python ferramentas/voz/respire.py ${{ matrix.voz }}
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "oracoes-${{ matrix.voz }}-${{ matrix.parte }}", path: saida }
@@ -40,6 +40,6 @@ jobs:
       - uses: actions/download-artifact@v4
         with: { path: saida, merge-multiple: true }
       - run: |
-          cd saida && git init -q -b audio/consertos && git add .
+          cd saida && git init -q -b audio/respire && git add .
           git -c user.name=robo -c user.email=robo@users.noreply.github.com commit -qm "Orações gravadas"
-          git push -f https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} audio/consertos
+          git push -f https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} audio/respire
