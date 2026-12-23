@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../ajustes/ajustes_screen.dart';
+import '../../domain/models/app_settings.dart';
 import '../cuidado/desabafo_screen.dart';
 import '../favoritos/favoritos_screen.dart';
 import '../historico/historico_screen.dart';
@@ -64,12 +65,17 @@ class MaisScreen extends StatelessWidget {
         ),
         ListTile(
           leading: Icon(Icons.widgets_rounded, color: gold),
-          title: const Text('Versículo na tela do celular (widget)'),
-          subtitle: Text(app.currentVerse?.reference ?? ''),
+          title: const Text('Palavra na tela do celular'),
+          subtitle: Text('Mostra: ${app.settings.widgetContent.label.toLowerCase()}'),
           trailing: IconButton(
-            tooltip: 'Trocar o versículo do widget',
+            tooltip: 'Trocar agora',
             icon: const Icon(Icons.refresh_rounded),
-            onPressed: app.requestNewVerse,
+            onPressed: () async {
+              final messenger = ScaffoldMessenger.of(context);
+              await app.changeWidgetNow();
+              messenger.showSnackBar(const SnackBar(
+                  content: Text('Palavra trocada na tela do celular.')));
+            },
           ),
           onTap: () => addWidgetToHome(context),
         ),

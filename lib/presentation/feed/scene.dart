@@ -86,14 +86,14 @@ class ScenePainter extends CustomPainter {
 
     switch (scene) {
       case Scene.dawn:
-        stars(26, .3);
+        stars(24, .24);
         glow(Offset(w * (.3 + rnd.nextDouble() * .4), h * .86), w * .75,
             const Color(0x88FFD9A0));
         hill(.86, .022, const Color(0x99402E4E));
         hill(.915, .02, const Color(0xCC271F3B));
         hill(.965, .014, const Color(0xFF15142A));
       case Scene.night:
-        stars(110, .72);
+        stars(60, .34);
         final moon = Offset(w * (.72 + rnd.nextDouble() * .12), h * .13);
         glow(moon, w * .34, const Color(0x44DCE6FF));
         canvas.drawCircle(moon, w * .045, Paint()..color = const Color(0xFFE9EDFA));
@@ -111,13 +111,13 @@ class ScenePainter extends CustomPainter {
         hill(.89, .02, const Color(0xAA2A4B36));
         hill(.94, .014, const Color(0xFF12291F));
         final stem = Paint()
-          ..color = const Color(0xFF0C1D16)
+          ..color = const Color(0x990C1D16)
           ..strokeWidth = 1.6
           ..style = PaintingStyle.stroke
           ..strokeCap = StrokeCap.round;
-        for (var i = 0; i < 34; i++) {
+        for (var i = 0; i < 26; i++) {
           final x = rnd.nextDouble() * w;
-          final tall = h * (.03 + rnd.nextDouble() * .05);
+          final tall = h * (.004 + rnd.nextDouble() * .02);
           final lean = (rnd.nextDouble() - .5) * 16;
           final top = Offset(x + lean, h * .97 - tall);
           canvas.drawPath(
@@ -127,7 +127,7 @@ class ScenePainter extends CustomPainter {
               stem);
           canvas.drawOval(
               Rect.fromCenter(center: top, width: 3.4, height: 9),
-              Paint()..color = const Color(0xFF0C1D16));
+              Paint()..color = const Color(0x990C1D16));
         }
       case Scene.rays:
         final source = Offset(w * (.15 + rnd.nextDouble() * .7), -h * .05);

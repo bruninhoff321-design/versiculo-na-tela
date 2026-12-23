@@ -340,10 +340,10 @@ void main() {
       value: app,
       child: const MaterialApp(home: Scaffold(body: AjustesScreen())),
     ));
-    await tester.tap(find.text('Aparência do widget'));
+    await tester.tap(find.text('Palavra na tela do celular'));
     await tester.pumpAndSettle();
-    expect(find.textContaining('Fundo transparente'), findsOneWidget);
-    expect(find.textContaining('só o versículo e a referência'), findsOneWidget);
+    expect(find.text('Transparente'), findsOneWidget);
+    expect(find.text('Frases'), findsOneWidget);
     expect(find.text('Papel'), findsNothing);
     expect(find.text('Comprar Premium'), findsNothing);
     expect(find.text('Restaurar compra'), findsNothing);
