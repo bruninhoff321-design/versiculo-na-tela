@@ -221,7 +221,7 @@ class _BreathingScreenState extends State<BreathingScreen>
   }
 }
 
-class _SessionChips extends StatelessWidget {
+class _SessionChips extends StatefulWidget {
   final List<BreathingSession> sessions;
   final String current;
   final void Function(String id) onPick;
@@ -229,17 +229,45 @@ class _SessionChips extends StatelessWidget {
       {required this.sessions, required this.current, required this.onPick});
 
   @override
+  State<_SessionChips> createState() => _SessionChipsState();
+}
+
+class _SessionChipsState extends State<_SessionChips> {
+  final _selected = GlobalKey();
+
+  @override
+  void initState() {
+    super.initState();
+    _reveal();
+  }
+
+  @override
+  void didUpdateWidget(_SessionChips old) {
+    super.didUpdateWidget(old);
+    if (old.current != widget.current) _reveal();
+  }
+
+  /// Traz a sessão escolhida para dentro da tela.
+  void _reveal() => WidgetsBinding.instance.addPostFrameCallback((_) {
+        final target = _selected.currentContext;
+        if (!mounted || target == null) return;
+        unawaited(Scrollable.ensureVisible(target,
+            alignment: .5, duration: const Duration(milliseconds: 350)));
+      });
+
+  @override
   Widget build(BuildContext context) => SingleChildScrollView(
         scrollDirection: Axis.horizontal,
         padding: const EdgeInsets.fromLTRB(20, 4, 20, 8),
         child: Row(
           children: [
-            for (final s in sessions)
+            for (final s in widget.sessions)
               Padding(
+                key: s.id == widget.current ? _selected : null,
                 padding: const EdgeInsets.only(right: 8),
                 child: ChoiceChip(
                   showCheckmark: false,
-                  selected: s.id == current,
+                  selected: s.id == widget.current,
                   backgroundColor: Colors.white.withOpacity(.06),
                   selectedColor: _mint,
                   side: BorderSide(color: Colors.white.withOpacity(.12)),
@@ -248,10 +276,10 @@ class _SessionChips extends StatelessWidget {
                       fontFamily: 'Manrope',
                       fontSize: 14,
                       fontWeight: FontWeight.w600,
-                      color: s.id == current
+                      color: s.id == widget.current
                           ? const Color(0xFF0F3534)
                           : _ink.withOpacity(.85)),
-                  onSelected: (_) => onPick(s.id),
+                  onSelected: (_) => widget.onPick(s.id),
                 ),
               ),
           ],

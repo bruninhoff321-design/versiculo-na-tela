@@ -130,6 +130,7 @@ void main() {
       {Future<void> Function()? before,
       double textScale = 1,
       Size size = const Size(780, 1688)}) async {
+    rootBundle.evict('assets/respire.json');
     tester.view.physicalSize = size;
     tester.view.devicePixelRatio = 2;
     addTearDown(tester.view.reset);
