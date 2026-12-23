@@ -1,0 +1,56 @@
+
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/breathing_session_test.dart: cada sessão tem um minuto de respiração e áudio nas duas vozes
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/breathing_session_test.dart: as fases seguem a ordem inspira, segura, solta
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/breathing_session_test.dart: todo tema leva a uma sessão que existe
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/prayer_book_test.dart: a oração do dia não se repete em 90 dias, mesmo reabrindo o app
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/prayer_book_test.dart: depois da meia-noite ainda vale a noite de ontem
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/prayer_book_test.dart: por necessidade, só repete depois de passar por todas
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/prayer_book_test.dart: cada necessidade tem mais de uma oração, e os textos são únicos
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/prayer_book_test.dart: o catálogo completa as orações da nuvem e traz novas
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/prayer_book_test.dart: toda oração tem áudio e tempos nas duas vozes
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/cuidado_test.dart: desabafo "Tô sem dinheiro e as contas estão atrasadas" -> dinheiro
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/cuidado_test.dart: desabafo "meu marido me traiu e foi embora" -> amor_sofrimento
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/cuidado_test.dart: desabafo "Minha mãe faleceu semana passada" -> luto
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/cuidado_test.dart: desabafo "não consigo dormir de tanta preocupação" -> ansiedade
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/cuidado_test.dart: desabafo "Fui demitido ontem" -> trabalho
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/cuidado_test.dart: desabafo "me sinto muito sozinha, ninguém me procura" -> solidao
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/cuidado_test.dart: desabafo "estou exausta, não dou conta de tudo" -> cansaco
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/cuidado_test.dart: desabafo "tenho medo da cirurgia" -> medo
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/cuidado_test.dart: desabafo "não consigo perdoar minha irmã" -> perdao
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/cuidado_test.dart: desabafo "me afastei de Deus e quero voltar" -> aproximar_de_deus
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/cuidado_test.dart: desabafo "hoje só quero agradecer, consegui o que pedi" -> gratidao
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/cuidado_test.dart: desabafo "preciso tomar uma decisão e não sei o que fazer" -> decisao
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/cuidado_test.dart: desabafo "estou muito triste, só choro" -> tristeza
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/cuidado_test.dart: desabafo risco de vida mostra ajuda humana
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/cuidado_test.dart: desabafo violência é reconhecida
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/cuidado_test.dart: desabafo texto sem pista não inventa tema
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/cuidado_test.dart: o que a pessoa vive hoje pesa mais do que o de um mês atrás
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/cuidado_test.dart: Palavra do dia por 38 dias nenhum versículo, frase ou atitude se repete
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/cuidado_test.dart: Palavra do dia fala mais do que a pessoa está vivendo
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/cuidado_test.dart: Palavra do dia todo texto cabe num cartão
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/cuidado_test.dart: a tela do celular só recebe textos curtos e completos
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/bible_index_test.dart: monta livros na ordem com testamento e quantidade de capítulos
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/bible_index_test.dart: devolve os versículos de um capítulo
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/bible_index_test.dart: busca ignora acentos e maiúsculas e esconde livros pedidos
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/app_startup_test.dart: lembrete só liga com permissão e mantém a escolha salva
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/app_startup_test.dart: oração começa desligada e só liga após permissão
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/app_startup_test.dart: preferência de leitura maior permanece entre aberturas
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/app_startup_test.dart: tema de oração permanece entre aberturas e pode voltar a variar
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/app_startup_test.dart: lembrete começa desligado e reflexões ficam salvas por versículo
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/app_startup_test.dart: abre e conclui onboarding enquanto serviços nativos estão pendentes
+::group::✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/app_startup_test.dart: falhas das notificações e agendamento não impedem o widget ou o app
+Não foi possível atualizar agendamento do widget: Bad state: Serviço indisponível
+Não foi possível atualizar notificações: Bad state: Serviço indisponível
+Não foi possível atualizar notificações: Bad state: Serviço indisponível
+::endgroup::
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/pick_next_verse_test.dart: PickNextVerseUseCase — seção 7 do briefing (não repetir) nunca repete um versículo dentro da janela de não-repetição
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/pick_next_verse_test.dart: PickNextVerseUseCase — seção 7 do briefing (não repetir) com base pequena, relaxa a regra em vez de travar (nunca fica sem conteúdo)
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/pick_next_verse_test.dart: PickNextVerseUseCase — seção 7 do briefing (não repetir) desativado (noRepeatCount = 0) pode repetir imediatamente, exceto o atual
+::group::✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/app_startup_test.dart: serviços sem resposta expiram sem bloquear o aplicativo
+Não foi possível atualizar widget: TimeoutException after 0:00:10.000000: Future not completed
+Não foi possível atualizar agendamento do widget: TimeoutException after 0:00:10.000000: Future not completed
+Não foi possível atualizar notificações: TimeoutException after 0:00:10.000000: Future not completed
+::endgroup::
+✅ /home/runner/work/versiculo-na-tela/versiculo-na-tela/test/app_startup_test.dart: widget Android informa fundo transparente e não oferece compra
+
+🎉 45 tests passed.

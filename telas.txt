@@ -1,0 +1,32 @@
+
+✅ hoje
+✅ biblia
+✅ palavra
+✅ orar
+✅ mais
+✅ hoje rolada
+✅ hoje letra grande
+✅ leitor
+✅ leitor sepia
+✅ oracao
+✅ respire_inicio
+✅ respire_inspire
+✅ respire_solte
+✅ respire_grande
+✅ respire_fim
+✅ respire_fim_grande
+✅ respire pequeno
+✅ palavra_verso
+✅ palavra_verso_grande
+✅ palavra_frase
+✅ palavra_conforto
+✅ palavra_ato
+✅ palavra_pergunta
+✅ palavra_quiz
+✅ palavra_oracao
+✅ desabafo
+✅ hoje cuidado
+✅ hoje volta
+✅ tema
+
+🎉 29 tests passed.
