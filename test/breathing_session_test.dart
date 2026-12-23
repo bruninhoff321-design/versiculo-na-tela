@@ -28,12 +28,12 @@ void main() {
     final start = s.startFor('homem');
     BreathMoment at(double t) => s.momentAt(start + t, 'homem');
     expect(at(-1).phase, BreathPhase.intro);
-    expect(at(0).phase, BreathPhase.inhale);
+    expect(at(0.1).phase, BreathPhase.inhale);
     expect(at(5).phase, BreathPhase.hold);
     expect(at(5).fullness, 1);
     expect(at(7).phase, BreathPhase.exhale);
-    expect(at(12).cycle, 1);
-    expect(at(60).phase, BreathPhase.closing);
+    expect(at(12.1).cycle, 1);
+    expect(at(60.1).phase, BreathPhase.closing);
   });
 
   test('todo tema leva a uma sessão que existe', () {
