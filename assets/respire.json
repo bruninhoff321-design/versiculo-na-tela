@@ -28,7 +28,17 @@
     "Solte bem devagar."
    ]
   ],
-  "fim": "Jesus disse: minha paz vos dou. Leve essa paz com você."
+  "fim": "Jesus disse: minha paz vos dou. Leve essa paz com você.",
+  "tempos": {
+   "homem": [
+    9.88,
+    80.44
+   ],
+   "mulher": [
+    8.45,
+    78.37
+   ]
+  }
  },
  {
   "id": "descanso",
@@ -59,7 +69,17 @@
     "Solte bem devagar."
    ]
   ],
-  "fim": "Eu deitarei, e dormirei em paz. Boa noite. Deus cuida de você."
+  "fim": "Eu deitarei, e dormirei em paz. Boa noite. Deus cuida de você.",
+  "tempos": {
+   "homem": [
+    8.2,
+    79.7
+   ],
+   "mulher": [
+    8.07,
+    79.73
+   ]
+  }
  },
  {
   "id": "coragem",
@@ -90,7 +110,17 @@
     "Solte bem devagar."
    ]
   ],
-  "fim": "Deus diz: não temas, porque eu estou contigo. Siga em frente com Ele."
+  "fim": "Deus diz: não temas, porque eu estou contigo. Siga em frente com Ele.",
+  "tempos": {
+   "homem": [
+    8.19,
+    79.41
+   ],
+   "mulher": [
+    7.41,
+    77.5
+   ]
+  }
  },
  {
   "id": "consolo",
@@ -121,7 +151,17 @@
     "Solte bem devagar."
    ]
   ],
-  "fim": "O Senhor está perto de quem tem o coração partido. Ele não solta a sua mão."
+  "fim": "O Senhor está perto de quem tem o coração partido. Ele não solta a sua mão.",
+  "tempos": {
+   "homem": [
+    7.14,
+    78.23
+   ],
+   "mulher": [
+    7.37,
+    77.0
+   ]
+  }
  },
  {
   "id": "gratidao",
@@ -152,6 +192,16 @@
     "Solte bem devagar."
    ]
   ],
-  "fim": "Agradeça ao Senhor, porque ele é bom. Leve essa gratidão para o seu dia."
+  "fim": "Agradeça ao Senhor, porque ele é bom. Leve essa gratidão para o seu dia.",
+  "tempos": {
+   "homem": [
+    7.64,
+    78.32
+   ],
+   "mulher": [
+    7.16,
+    77.14
+   ]
+  }
  }
 ]
