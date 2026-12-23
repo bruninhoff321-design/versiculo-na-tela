@@ -1,0 +1,21 @@
+name: Publicar catálogo
+on:
+  push:
+    branches: [ conteudo/catalogo ]
+permissions:
+  contents: write
+concurrency:
+  group: catalogo
+  cancel-in-progress: true
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env: { GH_TOKEN: '${{ github.token }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for i in $(seq 340); do git ls-remote origin audio/novas | grep -q . && break; sleep 60; done
+          git clone -q --depth 1 -b audio/novas https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} audio
+          python3 ferramentas/catalogo.py
+          gh release upload conteudo catalogo.json --clobber
